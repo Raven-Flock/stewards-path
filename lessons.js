@@ -1,4 +1,4 @@
-// Lesson data transcribed from content/M01-NOTICE-THE-PLACE.md and content/M02-ONE-SMALL-STEWARDSHIP-ACT.md.
+// Lesson data transcribed from content/M01-NOTICE-THE-PLACE.md and content/M02-ONE-SMALL-STEWARDSHIP-ACT.md, content/M03-KEEP-A-LIGHT-RHYTHM.md.
 // Keep wording faithful to the bodies; bodies are the source of truth.
 const F = (id, label) => ({ id, label });
 const MODULES = {
@@ -125,5 +125,58 @@ M02: {
       { k: "Optional fresh look", text: "Has the place changed since? (optional)", fields: [F("fresh","Fresh look")] }
     ],
     fb: ["", "Glance at the spot again next visit."] }
+  }
+},
+M03: {
+  title: "Keep a light rhythm",
+  map: `<b>Keep a light rhythm</b> — come back to your place on a calm interval.<ol><li>Why a revisit helps</li><li>Pick a light interval</li><li>A plain visit log</li><li>Return after a break</li></ol>then, after a real wait: <b>Recall before you open notes</b><br>About 10–15 minutes at a time. Stop whenever you like — no streak to keep.`,
+  days: [["Day 1", ["L1","L2"]], ["Day 2", ["L3","L4"]], ["Day ~3–7", ["P1"]]],
+  lessons: {
+  L1: { title: "Why a revisit helps", atom: "rhythm.why_space", gapHook: "m03.rhythm.gap", doneHook: "m03.why_space.candidate",
+    ak: "Already clear on why short returns beat one long cram? Skip — we'll check lightly later.",
+    steps: [
+      { k: "Do", text: "Think of your place. Name one thing that might look different if you came back in a few days.", fields: [F("diff","One thing")] },
+      { k: "Learn", text: "Coming back after a little time lets you notice change and remember what you already saw — better than one long sit that tries to catch everything. <b>Short returns beat one long cram for noticing and remembering.</b>" },
+      { k: "Explain back", text: "In your own words: why come back later instead of doing it all today?", fields: [F("why","Why come back later")], check: { min: 4 } }
+    ],
+    fb: ["“The drain might clog again” — that's a reason to look twice.", "Keep it about the place, not about “staying on track.”"],
+    easier: "Finish the stem: “A revisit helps because ___.”",
+    stretch: "Teach-a-neighbor: one sentence, said out loud as if to a friend.", stretchField: "teach" },
+  L2: { title: "Pick a light interval", atom: "rhythm.choose", gapHook: "m03.choose.gap", doneHook: "m03.choose.candidate", setHook: "m03.rhythm.set",
+    ak: "Already picked a return rhythm you use elsewhere? Skip — you'll just name it.",
+    steps: [
+      { k: "Do", text: "When could you next stand at this spot for two minutes?", fields: [F("next","When")] },
+      { k: "Learn", text: "Pick an interval that fits <i>your</i> days — not a streak. Common light options: <b>tomorrow</b> · <b>in about 3 days</b> · <b>in about a week</b>. Never a required calendar entry; if life shifts, pick again." },
+      { k: "Choose", text: "Pick one — or write your own if none fit. “Done for today” is just as fine.", options: ["tomorrow", "in about 3 days", "in about a week"], fields: [F("interval","My interval"), F("first","First return (date or plain phrase)")], check: { min: 1 } }
+    ],
+    fb: ["“About 3 days” — light, and you named a first return.", "If life shifts, pick again — no penalty."],
+    easier: "Pick from the suggested intervals only — tap one, then name a first return.",
+    stretch: "Optionally note two revisits on a calendar <i>you</i> choose — still an offer, never required.", stretchField: "calendar" },
+  L3: { title: "A plain visit log", atom: "rhythm.log_light", gapHook: "m03.log.gap", doneHook: "m03.log_light.candidate", lightLog: true,
+    steps: [
+      { k: "Do", text: "Start a tiny log: today's date + one word about the place.", fields: [F("date","Date"), F("word","One word")], check: { field: "word", min: 1 } },
+      { k: "Learn", text: "A <b>light log</b> is presence only — a date (or ✓) and maybe one change you noticed. A weekly visit count is fine. No streaks, nothing about missed days." },
+      { k: "Do", text: "Add one change line for this visit (optional if the one word says it).", fields: [F("change","One change")] },
+      { k: "Remember", closed: true, text: "Without looking: what did you put in the log just now?", fields: [F("r","What I logged")], check: { min: 1 } }
+    ],
+    fb: ["Date + “grate clear” — enough.", "One line is plenty."],
+    easier: "Date only — or just a ✓ for today.",
+    stretch: "Note one change each visit (just for you).", stretchField: "change2" },
+  L4: { title: "Return after a break", atom: "rhythm.return", gapHook: "m03.park", returnPath: true,
+    steps: [
+      { k: "Do", text: "You're here again. Name one thing you notice before opening old notes.", fields: [F("now","What I notice")], check: { min: 1 } },
+      { k: "Learn", text: "Gaps happen. Coming back is the skill — not keeping a perfect calendar. Ready when you are." },
+      { k: "Warm recall", closed: true, text: "(a) What did you last do or notice here? (b) What might have changed?", fields: [F("last","Last did / noticed"), F("changed","What might have changed")], check: { any: 1 } }
+    ],
+    fb: ["You named the grate and wondered about leaves — that's a return.", "Glance once more before you go."],
+    easier: "One question only: what do you notice right now?",
+    stretch: "Compare to your last log line (below, after the recall).", stretchField: "compare" },
+  P1: { title: "Recall before you open notes", probe: true, atoms: ["revisit.recall"], probeHook: "m03.probe.delay", delayGate: true,
+    steps: [
+      { k: "From memory", closed: true, text: "Notes stay closed. Stand at the spot or window if you can. Before opening anything: your last observation here, and your last action (or plan). No hints.", fields: [F("obs","Last observation"), F("act","Last action or plan")] },
+      { k: "Compare", showNotes: ["L3","L4"], text: "Now open your log and notes (below). What did memory keep?", fields: [F("kept","What memory kept")] },
+      { k: "Optional fresh look", text: "One fresh notice for the light log (optional).", fields: [F("fresh","Fresh notice")] }
+    ],
+    fb: ["", "Pick one thing to watch next visit."] }
   }
 }};

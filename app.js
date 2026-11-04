@@ -18,7 +18,7 @@ function hook(h, atom, outcome, source, aks, extra = {}) {
   const all = JSON.parse(localStorage.getItem(EVKEY) || "[]"); all.push(ev); localStorage.setItem(EVKEY, JSON.stringify(all));
   console.debug("[hook]", ev);
 }
-const isCand = (h) => /mastery|candidate/.test(h);
+const isCand = (e) => e.source !== "probe" && /mastery|candidate/.test(e.hook);
 const firstNote = (n) => n && Object.entries(n).find(([k, v]) => typeof v === "string" && v.trim() && k !== "keepLaterNote")?.[1];
 window.progressLog = (f = "recent") => {
   const all = JSON.parse(localStorage.getItem(EVKEY) || "[]").slice().reverse();
@@ -27,9 +27,9 @@ window.progressLog = (f = "recent") => {
   const fmt = (t) => new Date(t).toLocaleString("en-US", { timeZone: "America/Los_Angeles", dateStyle: "medium", timeStyle: "short" }) + " PT";
   $(`<h1>Progress log</h1><p class="kind">${since ? "Last checked " + fmt(since) : "Not checked yet"}</p>
   ${btns([["Recent 30", "progressLog('recent')", f !== "recent"], ["Open parks", "progressLog('parks')", f !== "parks"], ["Since last check", "progressLog('since')", f !== "since"]])}
-  ${rows.length ? rows.map((e) => `<div class="card" style="${isCand(e.hook) ? "opacity:.6" : ""}"><div class="kind">${fmt(e.ts)} · ${esc(e.mod || "—")} · ${esc(e.lesson || "—")}${isCand(e.hook) ? " · candidate (display only)" : ""}</div>
+  ${rows.length ? rows.map((e) => `<div class="card" style="${isCand(e) ? "opacity:.6" : ""}"><div class="kind">${fmt(e.ts)} · ${esc(e.mod || "—")} · ${esc(e.lesson || "—")}${isCand(e) ? " · candidate (display only)" : ""}</div>
   <p><b>${esc(e.outcome || "—")}</b> · ${esc(e.atom || "")} · ${esc(e.source)}${e.adapt_choice ? " · " + esc(e.adapt_choice) : ""}${e.parked ? " · parked" : ""}${e.keep_later ? " · kept for later" : ""}${e.already_know_skip ? " · already-know" : ""}</p>
-  ${e.keep_later_note ? `<p>Kept: “${esc(e.keep_later_note)}”</p>` : ""}${e.learner_note ? `<p>Note: “${esc(e.learner_note)}”</p>` : ""}<p class="kind">${esc(e.hook)}</p></div>`).join("") : `<p>Nothing here yet.</p>`}
+  ${e.keep_later_note ? `<p>Kept: “${esc(e.keep_later_note)}”</p>` : ""}${e.learner_note ? `<p>Learner note saved</p>` : ""}<p class="kind">${esc(e.hook)}</p></div>`).join("") : `<p>Nothing here yet.</p>`}
   ${btns([["Mark checked", "S.logCheckedAt=new Date().toISOString();save();progressLog('since')"], ["Back to start", "home()", true]])}`);
 };
 const prefix = (mod) => mod.toLowerCase();
@@ -42,7 +42,7 @@ window.doneToday = () => { if (S.cur?.mod) { const L = MODULES[S.cur.mod].lesson
 window.home = () => {
   S.cur = null; save();
   $(`<h1>Stewards Path</h1><h2>Calm lessons for noticing and caring for a place — outside or from a window.</h2>
-  ${["M01", "M02"].map((m) => { const n = Object.keys(M(m).done).length; return `<div class="card"><div class="kind">${m}</div><h1>${MODULES[m].title}</h1><p>${n ? `${n} of ${order(m).length} sittings walked.` : ""}</p>${btns([["Open", `openMod('${m}')`]])}</div>`; }).join("")}
+  ${["M01", "M02", "M03"].map((m) => { const n = Object.keys(M(m).done).length; return `<div class="card"><div class="kind">${m}</div><h1>${MODULES[m].title}</h1><p>${n ? `${n} of ${order(m).length} sittings walked.` : ""}</p>${btns([["Open", `openMod('${m}')`]])}</div>`; }).join("")}
   <p class="kind" style="margin-top:30px"><a href="#" onclick="progressLog();return false">Progress log</a> · <a href="#" onclick="if(confirm('Clear everything saved on this device?')){localStorage.removeItem('${KEY}');localStorage.removeItem('${EVKEY}');S={};home()}return false">Start fresh on this device</a></p>`);
 };
 
@@ -51,9 +51,14 @@ window.openMod = (mod) => {
     S.warnM02 = true; save();
     return $(`<div class="card"><p>Your M01 notes are still fresh — want a 5-minute look back at your spot first?</p>${btns([["Look back", "lookBack()"], ["Go on", "modMap('M02')"], DONE])}</div>`);
   }
+  // M03 soft warn once: steward.act still settling (M02 L4 not walked or M02 P1 not Success).
+  if (mod === "M03" && !S.warnM03 && !(M("M02").done.L4 && M("M02").probe?.["steward.reflect"] === "Success")) {
+    S.warnM03 = true; save();
+    return $(`<div class="card"><p>Your small act is still settling — want a short look back at the spot first?</p>${btns([["Look back", "lookBack('M02','M03')"], ["Go on", "modMap('M03')"], DONE])}</div>`);
+  }
   modMap(mod);
 };
-window.lookBack = () => $(`<div class="card"><h1>Look back at your spot</h1><p>Read your notes, then take a short look at the same spot or window.</p>${notesHtml("M01")}${btns([["Go on", "modMap('M02')"], DONE])}</div>`);
+window.lookBack = (from = "M01", to = "M02") => $(`<div class="card"><h1>Look back at your spot</h1><p>Read your notes, then take a short look at the same spot or window.</p>${notesHtml(from)}${btns([["Go on", `modMap('${to}')`], DONE])}</div>`);
 
 window.modMap = (mod) => {
   const m = M(mod), D = MODULES[mod];
@@ -65,7 +70,8 @@ window.modMap = (mod) => {
   const next = order(mod).find((l) => !m.done[l]) || order(mod)[0];
   $(`<p><a href="#" onclick="home();return false">← Start</a></p><div class="kind">${mod}</div><div class="card"><blockquote>${D.map}</blockquote></div>${extra}
   ${D.days.map(([d, ls]) => `<div class="card"><div class="kind">${d}</div>${ls.map((l) => `<p><button class="quiet" onclick="startLesson('${mod}','${l}')">${l === "P1" ? "" : l + " · "}${D.lessons[l].title}</button> ${m.done[l] ? "· walked" : m.park[l] ? "· saved for next time" : m.ak[D.lessons[l].atom] ? "· skipped for now" : ""}</p>`).join("")}</div>`).join("")}
-  ${btns([[`Begin: ${D.lessons[next].title}`, `startLesson('${mod}','${next}')`], DONE])}`);
+  ${btns([[`Begin: ${D.lessons[next].title}`, `startLesson('${mod}','${next}')`], DONE])}
+  <p class="kind" style="margin-top:20px"><a href="#" onclick="progressLog();return false">Progress log</a></p>`);
 };
 
 function notesHtml(mod, only) {
@@ -79,7 +85,11 @@ function notesHtml(mod, only) {
 // ---- lesson runner ----
 window.startLesson = (mod, lid) => {
   const L = MODULES[mod].lessons[lid], m = M(mod);
-  S.cur = { mod, lid, step: 0, tries: 0 }; m.notes[lid] ||= {}; m.park[lid] = false; save();
+  if (L.delayGate) { const t = m.l14At ? Date.parse(m.l14At) : 0;
+    if (!t || Date.now() - t < DAY) return $(`<div class="card"><h1>${L.title}</h1><p>${t ? "This one works best after a real wait — about a day or more since your last sitting, ideally 3–7 days. Memory is part of it." : "This one comes after you've walked all four sittings and had a real wait."} Ready when you are.</p>${btns([["Back to the map", `modMap('${mod}')`], DONE])}</div>`); }
+  S.cur = { mod, lid, step: 0, tries: 0 }; m.notes[lid] ||= {}; m.park[lid] = false;
+  if (L.returnPath) { const last = Math.max(m.lastAct ? Date.parse(m.lastAct) : 0, m.rhythmSetAt ? Date.parse(m.rhythmSetAt) : 0); S.cur.longGap = !!last && Date.now() - last >= 7 * DAY; }
+  save();
   if (L.ak && !m.akAsked[L.atom]) {
     return $(`<div class="kind">${mod} · ${lid}</div><h1>${L.title}</h1><div class="card"><p>${L.ak}</p>${btns([["Skip", "akSkip()"], ["Show me", "akShow()"], DONE])}</div>`);
   }
@@ -88,6 +98,7 @@ window.startLesson = (mod, lid) => {
 window.akSkip = () => { const { mod, lid } = S.cur, L = MODULES[mod].lessons[lid], m = M(mod); m.akAsked[L.atom] = true; m.ak[L.atom] = true; save(); hook(`${prefix(mod)}.already_know`, L.atom, null, "learning", true); endLesson(true); };
 window.akShow = () => { const { mod, lid } = S.cur, L = MODULES[mod].lessons[lid]; M(mod).akAsked[L.atom] = true; save(); renderStep(); };
 
+const DAY = 864e5;
 function cur() { const { mod, lid, step } = S.cur; const L = MODULES[mod].lessons[lid]; return { mod, lid, L, s: L.steps[step], m: M(mod) }; }
 function fieldsHtml(s, vals) { return (s.fields || []).map((f) => `<label>${esc(f.label)}</label><textarea id="f_${f.id}" rows="2">${esc(vals[f.id] || "")}</textarea>`).join(""); }
 
@@ -97,6 +108,7 @@ window.renderStep = (note) => {
   if (s.cloze) { const ks = ["ground", "plants", "water", "animals", "human"]; S.cur.hide ??= ks[Math.floor(Math.random() * 5)]; save();
     body = `<ul>${ks.filter((k) => k !== S.cur.hide).map((k) => `<li>${k === "human" ? "Human marks" : k[0].toUpperCase() + k.slice(1)}: ${esc(n[k] || "none seen")}</li>`).join("")}</ul>` + body; }
   if (s.showNotes) body += s.showNotes[0] === "M01" ? notesHtml("M01") : notesHtml(mod, s.showNotes);
+  if (s.options) body += btns(s.options.map((o) => [o, `document.getElementById('f_interval').value='${o}'`, true]));
   if (s.closed) body = `<p class="kind">Notes closed</p>` + body;
   let acts;
   if (s.actGate) acts = btns([["It's done", "actDone()"], ["It didn't happen", "actMissed()"], DONE]);
@@ -175,9 +187,13 @@ function endLesson(skipped) {
   const { mod, lid, L, m } = cur();
   if (!skipped) {
     m.done[lid] = true; save();
-    if (L.doneHook) hook(L.doneHook, L.atom, "Success", "learning", m.ak[L.atom]);
+    if (mod === "M03") { m.lastAct = new Date().toISOString(); if (["L1","L2","L3","L4"].every((l) => m.done[l]) && !m.l14At) m.l14At = m.lastAct; save(); }
+    if (L.setHook) { m.rhythmSetAt = new Date().toISOString(); save(); hook(L.setHook, L.atom, "Success", "learning", m.ak[L.atom], { learner_note: m.notes[lid].interval || null }); }
+    if (L.lightLog) { (m.log ||= []).push({ date: m.notes[lid].date || new Date().toLocaleDateString("en-US", { timeZone: "America/Los_Angeles" }), word: m.notes[lid].word || "✓" }); save(); }
+    if (L.returnPath) hook(S.cur.longGap ? "m03.long_gap.return" : "m03.return.candidate", L.atom, S.cur.longGap ? null : "Success", "learning", false); // never dual-fire
+    else if (L.doneHook) hook(L.doneHook, L.atom, "Success", "learning", m.ak[L.atom]);
     else if (mod === "M01") hook("m01.observe.mastery", L.atom, "Success", "learning"); // Familiar candidate only; probes move buckets
-  } else { m.done[lid] = true; save(); }
+  } else { m.done[lid] = true; if (mod === "M03") { m.lastAct = new Date().toISOString(); if (["L1","L2","L3","L4"].every((l) => m.done[l]) && !m.l14At) m.l14At = m.lastAct; } save(); }
   const fb = skipped ? `<p>Skipped for now — a light check comes later.</p>` : `<div class="fb">${esc(L.fb[0])}<br><i>Try next:</i> ${esc(L.fb[1])}</div>`;
   const st = !skipped && L.stretch ? `<p class="kind" style="margin-top:14px">Want more?</p><p>${L.stretch}</p>` : "";
   $(`<div class="card"><div class="kind">${L.title}</div>${fb}${st}${btns([...(st ? [["Try the stretch", "stretch()"]] : []), ["Continue", `nextAfter('${mod}','${lid}')`], DONE])}</div>`);
@@ -201,18 +217,21 @@ function finishProbe() {
   if (mod === "M01") {
     res["observe.layers"] = grade(["ground", "plants", "water", "animals", "human"].filter(has).length, 4, 2);
     res["fieldnote.three_line"] = grade(["what", "where", "question"].filter(has).length, 3, 2);
-  } else res["steward.reflect"] = grade(["why", "changed", "diff"].filter(has).length, 3, 2);
+  } else if (mod === "M03") res["revisit.recall"] = grade(["obs", "act"].filter(has).length, 2, 1);
+  else res["steward.reflect"] = grade(["why", "changed", "diff"].filter(has).length, 3, 2);
   m.probe = res; m.done.P1 = true; save();
   for (const [atom, out] of Object.entries(res)) {
     const aks = !!m.ak[atom];
     hook(`${p}.probe.delay`, atom, out, "probe", aks);
     if (out === "Success" && mod === "M01") hook("m01.observe.mastery", atom, out, "probe", aks);
+    if (atom === "revisit.recall") hook(out === "Success" ? "m03.revisit.done" : "m03.recall.gap", atom, out, "probe", aks, out === "Success" ? {} : { review_in: "~1d" });
     if (out === "Success" && atom === "steward.reflect") hook("m02.reflect.mastery", atom, out, "probe");
     if (out === "Miss" && aks) { m.ak[atom] = false; m.akAsked[atom] = true; const back = Object.entries(MODULES[mod].lessons).find(([, l]) => l.atom === atom); if (back) { m.done[back[0]] = false; hook(`${p}.revisit`, atom, out, "probe", true); } }
   }
   if (mod === "M01") { // sample skipped M01/M02 atoms too
     ["observe.change"].forEach((a) => { if (m.ak[a]) hook("m01.probe.delay", a, "Partial", "probe", true); });
-  } else ["steward.small_reversible", "steward.plan"].forEach((a) => { if (m.ak[a]) hook("m02.probe.delay", a, words(n.did) ? "Success" : "Partial", "probe", true); });
+  } else if (mod === "M03") ["rhythm.why_space", "rhythm.choose"].forEach((a) => { if (m.ak[a]) { hook("m03.probe.delay", a, res["revisit.recall"], "probe", true); if (res["revisit.recall"] === "Miss") { m.ak[a] = false; const back = Object.entries(MODULES.M03.lessons).find(([, l]) => l.atom === a); if (back) m.done[back[0]] = false; } } });
+  else ["steward.small_reversible", "steward.plan"].forEach((a) => { if (m.ak[a]) hook("m02.probe.delay", a, words(n.did) ? "Success" : "Partial", "probe", true); });
   save();
   const kept = n.kept ? `“${esc(n.kept)}”` : "Some of it stayed, some will come back with another look.";
   const gate = mod === "M01" ? res["observe.layers"] === "Success" && res["fieldnote.three_line"] === "Success" : null;
