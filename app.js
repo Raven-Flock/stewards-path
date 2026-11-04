@@ -7,25 +7,43 @@ const REV = new Set(); // revisit hook debounce (once per session per lesson)
 function load() { try { return JSON.parse(localStorage.getItem(KEY)) || {}; } catch { return {}; } }
 function save() { localStorage.setItem(KEY, JSON.stringify(S)); }
 function M(id) { S[id] ||= { done: {}, notes: {}, ak: {}, akAsked: {}, park: {}, pos: null }; return S[id]; }
-// Payload: { hook, atom, outcome, source, already_know_skip? } — internal only, never shown.
-function hook(h, atom, outcome, source, aks) {
+// Payload: { hook, atom, outcome, source(learning|probe|baseline), ts, mod?, lesson?, adapt_choice, parked?, keep_later_note?, learner_note?, already_know_skip? }
+// bucket_before/bucket_after/revisit_due intentionally omitted until Phase D.
+function hook(h, atom, outcome, source, aks, extra = {}) {
   const ev = { hook: h, atom, outcome, source, ts: new Date().toISOString() };
   if (aks) ev.already_know_skip = true;
+  if (S.cur?.mod) { ev.mod = S.cur.mod; ev.lesson = S.cur.lid; }
+  ev.adapt_choice = null;
+  Object.assign(ev, extra);
   const all = JSON.parse(localStorage.getItem(EVKEY) || "[]"); all.push(ev); localStorage.setItem(EVKEY, JSON.stringify(all));
   console.debug("[hook]", ev);
 }
+const isCand = (h) => /mastery|candidate/.test(h);
+const firstNote = (n) => n && Object.entries(n).find(([k, v]) => typeof v === "string" && v.trim() && k !== "keepLaterNote")?.[1];
+window.progressLog = (f = "recent") => {
+  const all = JSON.parse(localStorage.getItem(EVKEY) || "[]").slice().reverse();
+  const since = S.logCheckedAt;
+  let rows = f === "parks" ? all.filter((e) => e.parked && !(e.mod && M(e.mod).done[e.lesson])) : f === "since" ? all.filter((e) => !since || e.ts > since) : all.slice(0, 30);
+  const fmt = (t) => new Date(t).toLocaleString("en-US", { timeZone: "America/Los_Angeles", dateStyle: "medium", timeStyle: "short" }) + " PT";
+  $(`<h1>Progress log</h1><p class="kind">${since ? "Last checked " + fmt(since) : "Not checked yet"}</p>
+  ${btns([["Recent 30", "progressLog('recent')", f !== "recent"], ["Open parks", "progressLog('parks')", f !== "parks"], ["Since last check", "progressLog('since')", f !== "since"]])}
+  ${rows.length ? rows.map((e) => `<div class="card" style="${isCand(e.hook) ? "opacity:.6" : ""}"><div class="kind">${fmt(e.ts)} · ${esc(e.mod || "—")} · ${esc(e.lesson || "—")}${isCand(e.hook) ? " · candidate (display only)" : ""}</div>
+  <p><b>${esc(e.outcome || "—")}</b> · ${esc(e.atom || "")} · ${esc(e.source)}${e.adapt_choice ? " · " + esc(e.adapt_choice) : ""}${e.parked ? " · parked" : ""}${e.keep_later ? " · kept for later" : ""}${e.already_know_skip ? " · already-know" : ""}</p>
+  ${e.keep_later_note ? `<p>Kept: “${esc(e.keep_later_note)}”</p>` : ""}${e.learner_note ? `<p>Note: “${esc(e.learner_note)}”</p>` : ""}<p class="kind">${esc(e.hook)}</p></div>`).join("") : `<p>Nothing here yet.</p>`}
+  ${btns([["Mark checked", "S.logCheckedAt=new Date().toISOString();save();progressLog('since')"], ["Back to start", "home()", true]])}`);
+};
 const prefix = (mod) => mod.toLowerCase();
 const order = (mod) => MODULES[mod].days.flatMap((d) => d[1]);
 const dayOf = (mod, lid) => MODULES[mod].days.find((d) => d[1].includes(lid))[0];
 const btns = (list) => `<div class="row">${list.map(([t, f, q]) => `<button class="${q ? "quiet" : ""}" onclick="${f}">${t}</button>`).join("")}</div>`;
 const DONE = ["Done for today", "doneToday()"];
-window.doneToday = () => { S.cur = null; save(); $(`<div class="card"><h1>Done for today</h1><p>Your place will still be there. Everything you wrote is saved on this device.</p>${btns([["Back to start", "home()"]])}</div>`); };
+window.doneToday = () => { if (S.cur?.mod) { const L = MODULES[S.cur.mod].lessons[S.cur.lid]; hook(`${prefix(S.cur.mod)}.done_today`, L?.atom, null, "learning", false, { adapt_choice: "done_today" }); } S.cur = null; save(); $(`<div class="card"><h1>Done for today</h1><p>Your place will still be there. Everything you wrote is saved on this device.</p>${btns([["Back to start", "home()"]])}</div>`); };
 
 window.home = () => {
   S.cur = null; save();
   $(`<h1>Stewards Path</h1><h2>Calm lessons for noticing and caring for a place — outside or from a window.</h2>
   ${["M01", "M02"].map((m) => { const n = Object.keys(M(m).done).length; return `<div class="card"><div class="kind">${m}</div><h1>${MODULES[m].title}</h1><p>${n ? `${n} of ${order(m).length} sittings walked.` : ""}</p>${btns([["Open", `openMod('${m}')`]])}</div>`; }).join("")}
-  <p class="kind" style="margin-top:30px"><a href="#" onclick="if(confirm('Clear everything saved on this device?')){localStorage.removeItem('${KEY}');localStorage.removeItem('${EVKEY}');S={};home()}return false">Start fresh on this device</a></p>`);
+  <p class="kind" style="margin-top:30px"><a href="#" onclick="progressLog();return false">Progress log</a> · <a href="#" onclick="if(confirm('Clear everything saved on this device?')){localStorage.removeItem('${KEY}');localStorage.removeItem('${EVKEY}');S={};home()}return false">Start fresh on this device</a></p>`);
 };
 
 window.openMod = (mod) => {
@@ -123,10 +141,10 @@ function failCheck() {
   const tip = s.retryText || L.fb[1];
   $(`<div class="card"><div class="kind">${L.title}</div><p>Let's look once more. ${esc(tip)}</p>${L.easier ? `<p><i>Or an easier way:</i> ${L.easier}</p>` : ""}${btns([["Try again", "renderStep()"], ...(L.easier ? [["Try the easier way", "easierWay()"]] : []), DONE])}</div>`);
 }
-window.easierWay = () => { const { L } = cur(); renderStep(L.easier); };
+window.easierWay = () => { const { L } = cur(); hook(`${prefix(S.cur.mod)}.easier`, L.atom, null, "learning", false, { adapt_choice: "offer_taken" }); renderStep(L.easier); };
 function park() {
   const { mod, lid, L } = cur(), m = M(mod); m.park[lid] = true; save();
-  hook(L.gapHook || `${prefix(mod)}.park`, L.atom, "Miss", "learning", m.ak[L.atom]);
+  hook(L.gapHook || `${prefix(mod)}.park`, L.atom, "Miss", "learning", m.ak[L.atom], { parked: true, learner_note: firstNote(m.notes[lid]) || null });
   $(`<div class="card"><p>Saved for next time — this one is ready to revisit.</p>${btns([["Continue", `nextAfter('${mod}','${lid}')`], DONE])}</div>`);
 }
 
@@ -138,9 +156,11 @@ window.tooBig = (where) => {
   if (S.cur.tries > 2) return park();
   if (where === "L2") return $(`<div class="card"><p>Want to shrink it?</p>${btns([["Shrink it", "shrink()"], ["Keep mine for later", `keepLater()`], DONE])}</div>`);
 };
-window.shrink = () => renderStep("Shrink your own idea: fewer minutes, one handful, one stone, or something you could put back. Write the smaller version.");
+window.shrink = () => { const { L } = cur(); hook("m02.shrink", L.atom, null, "learning", false, { adapt_choice: "offer_taken" }); renderStep("Shrink your own idea: fewer minutes, one handful, one stone, or something you could put back. Write the smaller version."); };
 // Declining never marks L2 walked: keep the note, return to the map.
-window.keepLater = () => { const { mod, lid } = cur(); M(mod).notes[lid].keptForLater = true; S.cur = null; save(); modMap(mod); };
+window.keepLater = () => { const { mod, lid, L } = cur(), n = M(mod).notes[lid]; n.keptForLater = true; save();
+  hook(`${prefix(mod)}.keep_later`, L.atom, null, "learning", M(mod).ak[L.atom], { parked: true, keep_later: true, adapt_choice: "declined", keep_later_note: firstNote(n) || null });
+  S.cur = null; save(); modMap(mod); };
 // M02 L4: plan didn't happen → shrink + equal re-time + Done; second miss → park
 window.actDone = () => advance();
 window.actMissed = () => {
