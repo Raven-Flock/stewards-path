@@ -76,7 +76,7 @@ M02: {
   map: `<b>One small stewardship act</b> — care for your place in a way you can undo.<ol><li>What does this place need?</li><li>Keep it small</li><li>A one-line plan</li><li>Do it, then look again</li></ol>then, a day or so later: <b>Look back on the act</b><br>About 15–20 minutes at a time. Stop whenever you like — the place will still be there.`,
   days: [["Day 1", ["L1","L2"]], ["Day 2", ["L3","L4"]], ["Day 3–5", ["P1"]]],
   lessons: {
-  L1: { title: "What does this place need?", atom: "steward.need", gapHook: "m02.need.gap",
+  L1: { title: "What does this place need?", atom: "steward.need", gapHook: "m02.need.gap", doneHook: "m02.need.candidate",
     steps: [
       { k: "Do", text: "Step outside or to your window spot. Name one thing here that looks like it could use a little help.", fields: [F("help","One thing")] , fbOnly: "Which layer is that? Link it back to a layer or one of your notes." },
       { k: "Learn", text: "A <b>need</b> is what the place lacks or is struggling with, seen in your notes — not a project you'd like to do. Three common kinds: <b>clear</b> (litter, blocked flow), <b>support</b> (water, shade, a stake), <b>leave be</b> (a spot that needs less foot traffic, not more work). Good needs point back to something you actually noticed." },
@@ -86,7 +86,7 @@ M02: {
     fb: ["Bare soil by the path → it needs less trampling. That ties straight to your wear sign.", "Say what you saw that told you so."],
     easier: "Pick one of three needs — clear, support, or leave be — from your notes or today's look, then say which note or sight it came from.",
     stretch: "Name two needs and rank them — which matters more for the place, and why?" },
-  L2: { title: "Keep it small", atom: "steward.small_reversible", tooBig: true,
+  L2: { title: "Keep it small", atom: "steward.small_reversible", doneHook: "m02.small_reversible.candidate", tooBig: true,
     ak: "Already good at shrinking an idea to something small you could undo? Skip — we'll check lightly later.",
     steps: [
       { k: "Do", text: "For your need, name one thing you could do about it in under ten minutes.", fields: [F("idea","One thing")] },

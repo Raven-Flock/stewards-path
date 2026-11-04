@@ -3,6 +3,7 @@ const KEY = "stewardsPath.v1", EVKEY = "stewardsPath.events.v1";
 const $ = (h) => { document.getElementById("app").innerHTML = h; window.scrollTo(0, 0); };
 const esc = (s) => String(s ?? "").replace(/[&<>"]/g, (c) => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;" }[c]));
 let S = load();
+const REV = new Set(); // revisit hook debounce (once per session per lesson)
 function load() { try { return JSON.parse(localStorage.getItem(KEY)) || {}; } catch { return {}; } }
 function save() { localStorage.setItem(KEY, JSON.stringify(S)); }
 function M(id) { S[id] ||= { done: {}, notes: {}, ak: {}, akAsked: {}, park: {}, pos: null }; return S[id]; }
@@ -42,7 +43,7 @@ window.modMap = (mod) => {
   if (mod === "M01" && m.notes.L4?.prediction && m.done.L4 && !m.revisitShown) { m.revisitShown = true; save(); hook("m01.revisit", "observe.change", null, "learning"); extra += `<div class="fb">Last time you predicted: “${esc(m.notes.L4.prediction)}”. Take a look when you're there.</div>`; }
   if (mod === "M02" && m.notes.L4?.secondlook) extra += `<div class="fb">You planned a second look: “${esc(m.notes.L4.secondlook)}”.</div>`;
   const parked = Object.keys(m.park).filter((k) => m.park[k]);
-  if (parked.length) { parked.forEach((l) => hook(`${prefix(mod)}.revisit`.replace("m02.revisit", "m02.revisit"), D.lessons[l].atom, null, "learning")); extra += `<div class="fb">Ready to revisit: ${parked.map((l) => D.lessons[l].title).join(", ")}.</div>`; }
+  if (parked.length) { parked.filter((l) => !REV.has(mod + l) && REV.add(mod + l)).forEach((l) => hook(`${prefix(mod)}.revisit`.replace("m02.revisit", "m02.revisit"), D.lessons[l].atom, null, "learning")); extra += `<div class="fb">Ready to revisit: ${parked.map((l) => D.lessons[l].title).join(", ")}.</div>`; }
   const next = order(mod).find((l) => !m.done[l]) || order(mod)[0];
   $(`<p><a href="#" onclick="home();return false">← Start</a></p><div class="kind">${mod}</div><div class="card"><blockquote>${D.map}</blockquote></div>${extra}
   ${D.days.map(([d, ls]) => `<div class="card"><div class="kind">${d}</div>${ls.map((l) => `<p><button class="quiet" onclick="startLesson('${mod}','${l}')">${l === "P1" ? "" : l + " · "}${D.lessons[l].title}</button> ${m.done[l] ? "· walked" : m.park[l] ? "· saved for next time" : m.ak[D.lessons[l].atom] ? "· skipped for now" : ""}</p>`).join("")}</div>`).join("")}
@@ -96,10 +97,21 @@ function passes(chk, v) {
   return vals.every((x) => words(x) >= chk.min);
 }
 
+// Instant feedback: reflect back the learner's most specific item (longest), link M02 to a layer, then the sharpen tip.
+const LAYERS = [["water", /water|wet|puddle|drain|downspout|rain|stream|creek|damp|mud/i], ["plants", /plant|tree|leaf|leaves|moss|grass|weed|flower|shrub|bush|root|seed/i],
+  ["animals", /bird|bug|insect|ant|bee|squirrel|animal|nest|worm|spider|chew|track|droppings/i], ["ground", /soil|dirt|ground|bare|rock|stone|path|erosion|gravel|sand/i],
+  ["human marks", /trash|litter|wear|trampl|bench|fence|sign|bin|step|mower|car/i]];
+function echoFb(v) {
+  const vals = Object.values(v).filter((x) => words(x) >= 1); if (!vals.length) return "";
+  const best = vals.reduce((a, b) => (words(b) > words(a) || (words(b) === words(a) && b.length > a.length) ? b : a));
+  const { mod } = cur();
+  if (mod === "M02") { const ly = LAYERS.find(([, re]) => re.test(best)); return `You noticed: “${esc(best)}”${ly ? ` — that sounds like the ${ly[0]} layer.` : "."}<br>`; }
+  return `Most specific: “${esc(best)}”.<br>`;
+}
 window.submitStep = () => {
   const { L, s } = cur(), v = collect();
   if (!L.probe && s.check && !passes(s.check, v)) return failCheck();
-  if (!L.probe && s.fbOnly && !S.cur.fbShown) { S.cur.fbShown = true; save(); return renderStep(s.fbOnly); }
+  if (!L.probe && s.fbOnly && !S.cur.fbShown) { S.cur.fbShown = true; save(); return renderStep(echoFb(v) + esc(s.fbOnly)); }
   S.cur.fbShown = false; S.cur.tries = 0; advance();
 };
 function advance() { const { L } = cur(); S.cur.step++; save(); if (S.cur.step >= L.steps.length) return L.probe ? finishProbe() : endLesson(); renderStep(); }
@@ -127,7 +139,8 @@ window.tooBig = (where) => {
   if (where === "L2") return $(`<div class="card"><p>Want to shrink it?</p>${btns([["Shrink it", "shrink()"], ["Keep mine for later", `keepLater()`], DONE])}</div>`);
 };
 window.shrink = () => renderStep("Shrink your own idea: fewer minutes, one handful, one stone, or something you could put back. Write the smaller version.");
-window.keepLater = () => { const { mod, lid } = cur(); M(mod).notes[lid].keptForLater = true; save(); endLesson(); };
+// Declining never marks L2 walked: keep the note, return to the map.
+window.keepLater = () => { const { mod, lid } = cur(); M(mod).notes[lid].keptForLater = true; S.cur = null; save(); modMap(mod); };
 // M02 L4: plan didn't happen → shrink + equal re-time + Done; second miss → park
 window.actDone = () => advance();
 window.actMissed = () => {
@@ -192,4 +205,5 @@ function finishProbe() {
   $(`<div class="card"><div class="kind">${L.title}</div><div class="fb">What memory kept: ${kept}<br><i>Try next:</i> ${esc(L.fb[1])}</div>${adv}</div>`);
 }
 
-S.cur ? startLesson(S.cur.mod, S.cur.lid) : home();
+// Map first at every entry/return; Begin resumes the next lesson.
+S.cur ? modMap(S.cur.mod) : home();
