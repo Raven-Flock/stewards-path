@@ -1,0 +1,41 @@
+name: Lessons source check
+on:
+  pull_request:
+    paths:
+      - "data/lessons/**"
+      - ".github/workflows/lessons-source-check.yml"
+permissions:
+  contents: read
+jobs:
+  check:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Verify lessons.v1.source.json
+        run: |
+          python3 - <<'PY'
+          import hashlib, json, re, sys
+          path = "data/lessons/lessons.v1.source.json"
+          raw = open(path, "rb").read()
+          actual = hashlib.sha256(raw).hexdigest()
+          readme = open("data/lessons/README.md", encoding="utf-8").read()
+          m = re.search(r"^sha256:\s*([0-9a-f]{64})\s*$", readme, re.M)
+          if not m:
+              sys.exit("README.md has no 'sha256: <64 hex>' line")
+          expected = m.group(1)
+          data = json.loads(raw)  # fails the job if the JSON does not parse
+          lessons = len(data)
+          quiz = sum(len(x.get("quiz", [])) for x in data)
+          checks = sum(len(x.get("fieldChecks", [])) for x in data)
+          print(f"bytes:       {len(raw)}")
+          print(f"sha256:      {actual}")
+          print(f"README sha:  {expected}")
+          print(f"lessons:     {lessons}")
+          print(f"quiz Qs:     {quiz}")
+          print(f"field checks:{checks}")
+          summary = open(__import__("os").environ["GITHUB_STEP_SUMMARY"], "a")
+          summary.write(f"lessons {lessons} · quiz questions {quiz} · field checks {checks} · bytes {len(raw)}\n\nsha256 `{actual}`\n")
+          if actual != expected:
+              sys.exit("sha256 mismatch: file differs from the hash recorded in README.md")
+          print("OK: JSON parses and sha256 matches README")
+          PY
