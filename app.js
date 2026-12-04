@@ -44,7 +44,7 @@ window.home = () => {
   S.cur = null; save();
   $(`<h1>Stewards Path</h1><h2>Calm lessons for noticing and caring for a place — outside or from a window.</h2>
   ${["M01", "M02", "M03"].map((m) => { const n = Object.keys(M(m).done).length; return `<div class="card"><div class="kind">${m}</div><h1>${MODULES[m].title}</h1><p>${n ? `${n} of ${order(m).length} sittings walked.` : ""}</p>${btns([["Open", `openMod('${m}')`]])}</div>`; }).join("")}
-  <p class="kind" style="margin-top:30px"><a href="#" onclick="progressLog();return false">Progress log</a> · <a href="#" onclick="if(confirm('Clear everything saved on this device?')){localStorage.removeItem('${KEY}');localStorage.removeItem('${EVKEY}');S={};home()}return false">Start fresh on this device</a></p>`);
+  <p class="kind" style="margin-top:30px"><a href="#" onclick="if(window.StewardsShelf)StewardsShelf.open();return false">Short lessons</a> · <a href="#" onclick="progressLog();return false">Progress log</a> · <a href="#" onclick="if(confirm('Clear Labs progress saved on this device? Short lessons are kept.')){localStorage.removeItem('${KEY}');localStorage.removeItem('${EVKEY}');S={};home()}return false">Start Labs fresh on this device</a></p>`);
 };
 
 window.openMod = (mod) => {
