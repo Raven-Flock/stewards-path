@@ -91,12 +91,15 @@
       }
     });
   }
-  // One event per Check press: les.<id>.quiz.q<n>, source "learning" (practice is never a probe here). Display shows
-  // only how many were answered; outcome is kept for later tutor use and is never shown.
-  function practiced(storage, id, n, success, nowIso) {
+  // One event per Check press: les.<id>.quiz.q<n>, source "learning" (practice is never a probe).
+  // Records only that a question was answered. No outcome, no Success/Miss, no correct field.
+  // Outcomes belong only to real probes later (Phase D). The log shows "Practiced: <title> (n answered)".
+  function practiced(storage, id, n, nowIso) {
     var ts = nowIso || new Date().toISOString();
     return update(storage, function (v2) {
-      pushEvent(v2, evt("les." + id + ".quiz.q" + n, id, ts, { atom: id + ".q" + n, outcome: success ? "Success" : "Miss", q: n }));
+      var e = evt("les." + id + ".quiz.q" + n, id, ts, { atom: id + ".q" + n, q: n });
+      delete e.outcome; // practice is not scored; evt() would otherwise leave outcome: null
+      pushEvent(v2, e);
     });
   }
 
@@ -307,7 +310,7 @@
       var fb = document.getElementById(name + "-fb");
       if (!picked) { fb.innerHTML = '<div class="fb">Pick one first.</div>'; return; }
       var right = Number(picked.value) === q.answer;
-      practiced(localStorage, id, n, right);
+      practiced(localStorage, id, n);
       fb.innerHTML = '<div class="fb">' + (right ? "That's it. " : "Not quite. ") + esc(q.explanation || "") + "</div>";
     },
     selectTab: selectTab,

@@ -71,9 +71,9 @@ test("row copy per the §5 lock: Read, Field check, Practiced (n answered), Chec
   const l = lessons.find((x) => x.id === "reading-a-stream"), c = l.fieldChecks[0];
   Shelf.markDone(s, l.id, "2026-12-04T03:10:00.000Z");
   Shelf.setCheck(s, l.id, c.id, true, "2026-12-04T03:11:00.000Z");
-  Shelf.practiced(s, l.id, 1, true, "2026-12-04T03:12:00.000Z");
-  Shelf.practiced(s, l.id, 2, false, "2026-12-04T03:13:00.000Z");
-  Shelf.practiced(s, l.id, 2, true, "2026-12-04T03:14:00.000Z"); // retry of the same question: still 2 answered
+  Shelf.practiced(s, l.id, 1, "2026-12-04T03:12:00.000Z");
+  Shelf.practiced(s, l.id, 2, "2026-12-04T03:13:00.000Z");
+  Shelf.practiced(s, l.id, 2, "2026-12-04T03:14:00.000Z"); // retry of the same question: still 2 answered
   const d = v2(s);
   d.events.push({ hook: "les.reading-a-stream.quiz.q3", atom: "water.stream.q3", outcome: "Miss", source: "probe", track: "lesson", topic: "water.stream", lesson: l.id, ts: "2026-12-05T03:00:00.000Z" });
   d.events.push({ hook: "les.one-offer-focus.park", atom: null, outcome: null, source: "learning", track: "lesson", topic: "biz.offer", lesson: "one-offer-focus", ts: "2026-12-05T04:00:00.000Z" });
@@ -93,12 +93,31 @@ test("row copy per the §5 lock: Read, Field check, Practiced (n answered), Chec
   assert.ok(!texts.some((t) => /opened|viewed/i.test(t)));
 });
 
-test("no score, percent or right/wrong text anywhere in a lesson row, even when practice outcomes are Success and Miss", () => {
+test("no score, percent or right/wrong text anywhere in a lesson row", () => {
   const s = seeded();
-  for (const [i, ok] of [[1, true], [2, false], [3, false]]) Shelf.practiced(s, "reading-a-stream", i, ok, NOW);
+  for (const i of [1, 2, 3]) Shelf.practiced(s, "reading-a-stream", i, NOW);
   const html = Log.merge([], v2(s), lessons, "recent", null, fmt, "lessons").map((x) => x.html).join("");
   assert.ok(html.includes("Practiced: " + titleOf("reading-a-stream") + " (3 answered)"));
   assert.ok(!SCORE.test(html.replace(/<[^>]+>/g, "")));
+});
+
+test("practice events carry no outcome or correct field — only that a question was answered", () => {
+  const s = without(seeded(), "reading-a-stream");
+  assert.equal(Shelf.practiced(s, "reading-a-stream", 1, NOW), true);
+  assert.equal(Shelf.practiced(s, "reading-a-stream", 2, NOW), true);
+  const evs = v2(s).events.filter((e) => /\.quiz\.q\d+$/.test(e.hook));
+  assert.equal(evs.length, 2);
+  for (const e of evs) {
+    assert.equal(e.hook, "les.reading-a-stream.quiz.q" + e.q);
+    assert.equal(e.track, "lesson");
+    assert.equal(e.source, "learning");
+    assert.ok(!("outcome" in e), JSON.stringify(e));
+    assert.ok(!("correct" in e), JSON.stringify(e));
+    assert.ok(!("success" in e), JSON.stringify(e));
+    assert.ok(!/Success|Miss|right|wrong|correct/i.test(JSON.stringify(e)), JSON.stringify(e));
+  }
+  const html = Log.merge([], v2(s), lessons, "recent", null, fmt, "lessons").map((x) => x.html).join("");
+  assert.ok(html.includes("Practiced: " + titleOf("reading-a-stream") + " (2 answered)"));
 });
 
 test("merge: Labs and Lesson rows mix newest first, undated legacy rows last; All/Labs/Lessons filters; default All", () => {
@@ -121,7 +140,7 @@ test("merge: Labs and Lesson rows mix newest first, undated legacy rows last; Al
 
 test("recent keeps 30 rows; 'since last check' leaves out undated legacy rows; open parks include set-aside lessons only", () => {
   const s = seeded();
-  for (let i = 0; i < 40; i++) Shelf.practiced(s, "reading-a-stream", i, true, `2026-12-${String(1 + (i % 28)).padStart(2, "0")}T10:00:00.000Z`);
+  for (let i = 0; i < 40; i++) Shelf.practiced(s, "reading-a-stream", i, `2026-12-${String(1 + (i % 28)).padStart(2, "0")}T10:00:00.000Z`);
   assert.equal(Log.merge([], v2(s), lessons, "recent", null, fmt, "all").length, 30);
   const since = Log.merge([], v2(s), lessons, "since", "2026-12-20T00:00:00.000Z", fmt, "all");
   assert.ok(since.length > 0 && since.every((x) => !x.html.includes("Completed earlier")));
@@ -144,7 +163,7 @@ test("shelf events carry track + topic; hooks keep the locked names; atoms and l
   const s = without(seeded(), "water-bar-spacing");
   Shelf.markDone(s, "water-bar-spacing", NOW);
   Shelf.setCheck(s, "water-bar-spacing", lessons.find((l) => l.id === "water-bar-spacing").fieldChecks[0].id, true, NOW);
-  Shelf.practiced(s, "water-bar-spacing", 1, false, NOW);
+  Shelf.practiced(s, "water-bar-spacing", 1, NOW);
   const d = v2(s);
   assert.deepEqual(d.events.map((e) => e.hook), ["les.water-bar-spacing.done", "les.water-bar-spacing.check.done", "les.water-bar-spacing.quiz.q1"]);
   for (const e of d.events) { assert.equal(e.track, "lesson"); assert.equal(e.topic, "trail.edge_drainage"); assert.equal(e.source, "learning"); assert.ok(!("bucket" in e)); }
@@ -205,7 +224,7 @@ test("independence both ways (vm): a Lab hook never touches v2; lesson actions n
   assert.ok(JSON.parse(storage.getItem(EVENTS)).length > 2);
   const evAfterLab = storage.getItem(EVENTS), v1AfterLab = storage.getItem(V1);
   ctx.StewardsShelf.done("reading-a-stream");
-  Shelf.practiced(storage, "reading-a-stream", 1, true);
+  Shelf.practiced(storage, "reading-a-stream", 1);
   assert.equal(storage.getItem(EVENTS), evAfterLab);
   assert.equal(storage.getItem(V1), v1AfterLab);
   assert.deepEqual(JSON.parse(storage.getItem(V2)).atoms, {});
