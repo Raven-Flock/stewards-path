@@ -1,4 +1,5 @@
 // Stewards Path play draft — Raven Flock. Calm, secular, local-only.
+try { if (window.StewardsStoreV2) StewardsStoreV2.migrate(localStorage); } catch (e) { /* keep using the old keys */ }
 const KEY = "stewardsPath.v1", EVKEY = "stewardsPath.events.v1";
 const $ = (h) => { document.getElementById("app").innerHTML = h; window.scrollTo(0, 0); };
 const esc = (s) => String(s ?? "").replace(/[&<>"]/g, (c) => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;" }[c]));

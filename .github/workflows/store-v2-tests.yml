@@ -1,0 +1,21 @@
+name: Store v2 tests
+on:
+  pull_request:
+    paths:
+      - "store-v2.js"
+      - "app.js"
+      - "index.html"
+      - "tests/**"
+      - ".github/workflows/store-v2-tests.yml"
+permissions:
+  contents: read
+jobs:
+  test:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 20
+      - run: node --check app.js && node --check lessons.js && node --check store-v2.js
+      - run: node --test tests/*.test.js
