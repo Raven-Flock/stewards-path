@@ -110,7 +110,7 @@ test("storage failures restore the previous v2 string and leave Labs keys alone"
   assert.equal(s.getItem(EVENTS), evRaw);
 });
 
-test("wired after migrate in app.js, but the label is not visible UI text, and migrate itself still leaves lessons empty", () => {
+test("wired after migrate in app.js; the label is not hard-coded in the Labs files (only the lessons shelf shows it); migrate itself still leaves lessons empty", () => {
   const s = withV2();
   assert.deepEqual(JSON.parse(s.getItem(V2)).lessons, {}); // seed is a separate call, not inside migrate
   const html = fs.readFileSync(path.join(root, "index.html"), "utf8");
