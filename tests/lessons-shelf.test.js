@@ -81,7 +81,7 @@ test("markDone on a new lesson writes only v2: row + one track 'lesson' event; s
   assert.equal(Shelf.markDone(s, "reading-a-stream", NOW), true);
   const after = v2(s);
   assert.deepEqual(after.lessons["reading-a-stream"], { completed: true, completedAt: NOW, source: "lesson" });
-  assert.deepEqual(after.events, [{ hook: "les.reading-a-stream.done", atom: null, outcome: null, source: "learning", track: "lesson", lesson: "reading-a-stream", ts: NOW }]);
+  assert.deepEqual(after.events, [{ hook: "les.reading-a-stream.done", atom: null, outcome: null, source: "learning", track: "lesson", lesson: "reading-a-stream", topic: "water.stream", ts: NOW }]);
   assert.equal(Shelf.statusOf(after.lessons["reading-a-stream"]), "done");
   const first = s.getItem(V2);
   assert.equal(Shelf.markDone(s, "reading-a-stream", "2027-01-01T00:00:00.000Z"), false);
@@ -91,7 +91,7 @@ test("markDone on a new lesson writes only v2: row + one track 'lesson' event; s
   assert.deepEqual(after.labs, {});
 });
 
-test("field checks: stored on the lesson row only, never change completion, never add events", () => {
+test("field checks: stored on the lesson row, never change completion; one display-only check.done event per check, v2 only", () => {
   const s = seeded();
   const l = lessons[0], c = l.fieldChecks[0].id;
   assert.equal(Shelf.setCheck(s, l.id, c, true, NOW), true);
@@ -104,7 +104,12 @@ test("field checks: stored on the lesson row only, never change completion, neve
   assert.equal(Shelf.setCheck(s, l.id, c, false), true);
   row = v2(s).lessons[l.id];
   assert.deepEqual(row.fieldChecks, {});
-  assert.equal(v2(s).events, undefined);
+  const evs = v2(s).events;
+  assert.equal(evs.length, 1); // ticked, unticked: still one event, and ticking again adds no second one
+  assert.deepEqual(evs[0], { hook: `les.${l.id}.check.done`, atom: `${evs[0].topic}.${c}`, outcome: null, source: "learning", track: "lesson", topic: evs[0].topic, lesson: l.id, ts: NOW, check: c });
+  assert.ok(evs[0].topic);
+  Shelf.setCheck(s, l.id, c, true, "later2");
+  assert.equal(v2(s).events.length, 1);
   const s2 = new FakeStorage(); Store.migrate(s2, NOW);
   Shelf.setCheck(s2, "reading-a-stream", "x", true, NOW);
   assert.equal(Shelf.statusOf(v2(s2).lessons["reading-a-stream"]), null);
@@ -146,7 +151,7 @@ test("lesson text is escaped; only ## headings and **bold** become markup", () =
   assert.equal(html, "<p>Intro &lt;script&gt;x&lt;/script&gt; &amp; <b>this</b></p><h3>Next</h3><p>line</p>");
 });
 
-test("practice uses only choice and true/false questions, with explanations; nothing is stored", () => {
+test("practice uses only choice and true/false questions, with explanations; only a quiz event goes to v2, no score field", () => {
   const all = lessons.flatMap((l) => Shelf.practiceOf(l));
   assert.equal(all.length, 17);
   for (const x of all) assert.ok(["choice", "truefalse"].includes(x.q.kind));
@@ -184,7 +189,7 @@ test("keyboard: arrow keys, Home and End move between the two tabs (and wrap)", 
   assert.equal(Shelf.nextTab("labs", "Tab"), "labs");
 });
 
-test("independence and wiring: the shelf never reads Labs progress, never names EVKEY; app.js only changes home(); Start fresh label restored", () => {
+test("independence and wiring: the shelf never reads Labs progress, never names EVKEY; app.js changes only home() and progressLog(); Start fresh label restored", () => {
   const src = fs.readFileSync(path.join(root, "lessons-shelf.js"), "utf8").replace(/^\s*\/\/.*$/gm, "");
   assert.ok(!/stewardsPath\.v1|stewardsPath\.events\.v1|EVKEY|MODULES|\bS\.cur\b/.test(src));
   assert.ok(!/migrate\(|seedLegacyLessons\(/.test(src));

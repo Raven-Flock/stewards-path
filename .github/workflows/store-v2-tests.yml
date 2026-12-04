@@ -6,6 +6,8 @@ on:
       - "lessons-import.js"
       - "data/lessons/**"
       - "app.js"
+      - "lessons-shelf.js"
+      - "lesson-log.js"
       - "index.html"
       - "tests/**"
       - ".github/workflows/store-v2-tests.yml"
@@ -19,5 +21,5 @@ jobs:
       - uses: actions/setup-node@v4
         with:
           node-version: 20
-      - run: node --check app.js && node --check lessons.js && node --check store-v2.js && node --check lessons-import.js
+      - run: node --check app.js && node --check lessons.js && node --check store-v2.js && node --check lessons-import.js && node --check lessons-shelf.js && node --check lesson-log.js
       - run: node --test tests/*.test.js
