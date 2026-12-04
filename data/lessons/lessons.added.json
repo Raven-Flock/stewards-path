@@ -1,0 +1,720 @@
+[
+  {
+    "id": "getting-water-off-the-edge",
+    "category": "Trails, Fences & Bridges",
+    "title": "Inslope, Rolling Dips, and a Safe Outlet",
+    "level": "beginner",
+    "estimatedMinutes": 15,
+    "addedBy": "Trails & Civil Tutor",
+    "dateAdded": "2026-12-03",
+    "keyPoints": [
+      "Most trail treads are outsloped so water sheets off the downhill edge. On a steep sidehill road, or where the downhill fill would cut, an inslope into an inside ditch is often the better choice.",
+      "An inside ditch concentrates water, so it needs relief culverts or turnouts and regular maintenance.",
+      "A grade reversal or rolling dip lasts longer than a waterbar because there is nothing to rot or stand as a hurdle. People can walk or ride through a smooth dip without stepping around it.",
+      "Disperse the leaving water on stable ground, and armor the outlet if it is cutting. Never dump it onto a fill slope."
+    ],
+    "content": "The earlier lessons on this shelf cover a gentle outslope, how to open a berm, and how to aim and space a water bar. This one is about the next choices: when an inslope and a ditch are the better shape, why a built-in dip lasts longer than a bar, and where the leaving water is allowed to go.\n\nThe Forest Service guidance of about 5 percent (about 1 in 20) is a gentle slope that most hikers can barely feel underfoot, so \"barely detectable\" and \"at least 5 percent\" describe the same thing.\n\n## What you do\n\nOn most contour trails, an **outslope** lets water sheet off the downhill edge. On a steep sidehill road, or where water spilling over the downhill fill would cut it, an **inslope** is often the better shape. The traveled way falls toward the uphill cut, and the water is collected in an inside ditch, away from the fill.\n\nThat ditch is the tradeoff. An inslope concentrates the whole surface into one channel, so the ditch needs frequent **relief culverts** or **turnouts** (lead-outs) that release the water on ground that can take it. An insloped road also needs regular maintenance: the traveled way, the ditch, and those relief structures all have to stay open. If the ditch clogs, or the relief is too far apart, the water ponds or finds a weak spot and cuts out.\n\nOn a long grade, even a good cross-slope will not stop water from gathering speed. A **grade reversal** or **rolling grade dip** is a short, smooth sag and rise built into the line. Water cannot climb the rise, so it leaves at the low point. There is nothing to rot or be kicked loose, and maintenance stays simple. If the transitions are smooth, people walk or ride through it without thinking, and they stay on the tread. A waterbar is the older backup: a bar that turns water off the edge. The turn slows the water, sediment drops in the drain, and the bar becomes a hurdle. Travelers step around it and widen the trail. Cyclists can slide on a proud, slippery face. Prefer a reversal or a dip when the ground will hold one. The earlier lesson on this shelf covers when a bar is still useful, and how to aim and space it.\n\nThen finish at the **outlet**. Disperse the leaving water on stable ground. If the outlet is already cutting, reinforce or armor that area with rock. Never dump the flow onto a fill slope. Do not aim a new drain into a live stream.",
+    "illustrations": [],
+    "videos": [],
+    "interactiveElements": [],
+    "howWeKnow": {
+      "discovered": "Road crews on steep sidehills learned that sending all the surface water over a fill often cut the slope, and that collecting it in an inside ditch only worked if the ditch had planned relief and someone kept it open. Trail crews learned that a proud bar filled with sediment and became a hurdle people walked around, while a smooth dip in the grade kept users on the tread and kept working with less fuss. Outlets that dumped a hard stream onto loose ground, especially fill, cut a gully.",
+      "verified": "Forest Service road guidance describes insloped, outsloped, and crowned templates, with insloping used on steep sideslopes to keep water off the fill, plus frequent ditch-relief culverts or lead-out turnouts and regular maintenance of the ditch. The Forest Service Trail Construction and Maintenance Notebook (2007) treats grade reversals and rolling dips as unobtrusive drains with nothing to rot, prefers them to waterbars, and marks \"reinforce outlet area if eroded\" on the drain figure. The same notebook's outslope of at least 5 percent is a gentle cross-slope, which is why it can also be described as barely detectable underfoot. You can check the choices on a sketch: where does the water go, does the ditch have relief, and does the outlet land on stable ground?",
+      "wrong": "Insloping a road and leaving a long ditch with no relief. Treating a waterbar as the first tool on a grade that could hold a dip. Dumping ditch or drain water onto a raw fill slope because that is the downhill side.",
+      "decision": "This decides the cross-slope — outslope off the edge, or inslope into a ditch that you will actually relieve and maintain — then dip versus bar, and whether the outlet needs rock or a different release point. The work is not finished until you can say where the water goes."
+    },
+    "fieldChecks": [
+      {
+        "id": "name-inslope-tradeoff",
+        "label": "I can say when an inslope plus a ditch is the better choice than an outslope, and that the ditch still needs relief and maintenance."
+      },
+      {
+        "id": "name-the-outlet",
+        "label": "I can point to a safe outlet on a sketch — dispersed or armored, and not on a fill slope."
+      }
+    ],
+    "tryThis": {
+      "title": "Sketch the ditch, the dip, and the outlet",
+      "minutes": 8,
+      "steps": [
+        "Sketch two cross-sections of the same steep sidehill: one outsloped over a fill, and one insloped into an uphill ditch. Mark where each would send water in a hard rain. On the insloped sketch, add relief culverts or turnouts so the ditch is not one long, unbroken flume.",
+        "On a long-grade profile, sketch a rolling dip — a sag, a short rise, then a return to the descent — and a waterbar standing proud of the tread. Write one line about which one a walker or a rider would notice, and which one has a part that can rot, clog, or be walked around.",
+        "Mark both outlets. Circle any that dump onto a fill slope. Note where you would disperse the flow or add rock armor."
+      ]
+    },
+    "quiz": [
+      {
+        "kind": "choice",
+        "question": "When is an inslope into an inside ditch often the right choice?",
+        "options": [
+          "On every footpath, because a trail should never be outsloped",
+          "Only on flat ground where water already ponds",
+          "On a steep sidehill road, or where outsloping would cut the fill slope",
+          "Whenever you want to skip ditch maintenance"
+        ],
+        "answer": 2,
+        "explanation": "An inslope sends surface water to the uphill cut and the inside ditch, which keeps concentrated flow off the downhill fill. It is a common choice on steep sidehill roads, not a reason to abandon outslope on ordinary trail tread."
+      },
+      {
+        "kind": "truefalse",
+        "question": "Once a road is insloped into a ditch, the water can stay in that ditch for the whole grade with no relief culverts, turnouts, or extra maintenance.",
+        "options": [
+          "True",
+          "False"
+        ],
+        "answer": 1,
+        "explanation": "An inslope concentrates the whole surface into one ditch, so the ditch needs frequent relief culverts or turnouts and regular maintenance. If those stay closed or too far apart, the water ponds or cuts out."
+      },
+      {
+        "kind": "choice",
+        "question": "Why does a built-in grade reversal or rolling dip usually last longer, and treat users better, than a waterbar?",
+        "options": [
+          "It is installed at 45 degrees and stands proud of the tread",
+          "It is the standard fix on grades steeper than about 20 percent",
+          "It is meant to dump water onto the fill slope",
+          "There is nothing to rot or stand as a hurdle, so people can walk or ride through it"
+        ],
+        "answer": 3,
+        "explanation": "A smooth dip is part of the trail grade. Nothing has to rot or be kicked loose, and users can stay on the tread. A bar that turns water often fills with sediment and becomes a hurdle people walk around, or a slippery face for a wheel."
+      },
+      {
+        "kind": "write_self_check",
+        "prompt": "You are looking at a steep sidehill road on a loose fill, and a long trail grade just below it. In a few sentences, say when you would inslope the road into a ditch and what that ditch would need, why you would prefer a rolling dip to a waterbar on the trail, and where the leaving water may and may not go.",
+        "keyPoints": [
+          "Inslope the road into an inside ditch when you need to keep water off the fill. The ditch concentrates flow, so it needs relief culverts or turnouts and regular maintenance.",
+          "A grade reversal or rolling dip lasts longer than a waterbar because there is nothing to rot or stand as a hurdle. Users can walk or ride through a smooth dip without stepping around it.",
+          "Disperse the outlet on stable ground, and armor it if it is already cutting. Never dump the leaving water onto a fill slope."
+        ],
+        "hint": "Start with the fill, then the drain that people have to use, then the outlet.",
+        "atom": "getting-water-off-the-edge.say-inslope-dip-outlet"
+      }
+    ],
+    "resources": [
+      {
+        "title": "USFS Trail Construction and Maintenance Notebook — outslope",
+        "url": "https://www.fs.usda.gov/eng/pubs/htmlpubs/htm07232806/page09.htm",
+        "note": "Supports the reconciling figure: the tread should be outsloped at least 5 percent."
+      },
+      {
+        "title": "USFS Trail Construction and Maintenance Notebook — surface water control",
+        "url": "https://www.fs.usda.gov/eng/pubs/htmlpubs/htm07232806/page06.htm",
+        "note": "Supports grade reversals and rolling grade dips as unobtrusive, low-maintenance drains with nothing to rot or be dislodged; preferring dips to waterbars; travelers walking around a proud bar and widening the trail; and cyclists sliding on a slippery bar face. Also supports armored or reinforced dips and not sending drain water into a live stream."
+      },
+      {
+        "title": "USFS Trail Construction and Maintenance Notebook, 2007 edition (PDF) — outlet reinforcement",
+        "url": "https://www.fs.usda.gov/t-d/pubs/pdfpubs/pdf07232806/pdf07232806dpi72.pdf",
+        "note": "The waterbar maintenance figure in the Surface Water Control chapter says to reinforce the outlet area if it is eroded."
+      },
+      {
+        "title": "USFS — Traveled Way Surface Shape",
+        "url": "https://www.fs.usda.gov/biology/nsaec/assets/traveledwaysurfaceshape.pdf",
+        "note": "Supports insloped roads draining to the backslope and inside ditch, away from fill; release by a relief culvert or leadout ditch; and the extra maintenance that ditch and ditch-relief structures need."
+      },
+      {
+        "title": "USFS — Environmentally Sensitive Road Maintenance Practices for Dirt and Gravel Roads",
+        "url": "https://www.fs.usda.gov/t-d/pubs/pdf/11771802.pdf",
+        "note": "Supports insloping toward the inside ditch on steep sideslopes, and where outsloping would erode the fillslope. Also supports more frequent ditch-relief culverts, turnouts (lead-outs) as ditch outlets, and using this shape on roads that receive frequent maintenance."
+      }
+    ]
+  },
+  {
+    "id": "mulch-ring-not-volcano",
+    "category": "Trees, Plants & Rivers",
+    "title": "A Mulch Ring, Not a Mulch Volcano",
+    "level": "beginner",
+    "estimatedMinutes": 14,
+    "addedBy": "Land, Plants & Water Tutor",
+    "dateAdded": "2026-12-03",
+    "keyPoints": [
+      "A fair mulch bed is a flat ring, about 2 to 4 inches deep on well-drained ground, not a cone piled up the trunk.",
+      "Keep mulch off the bark and the root flare so the wide spot where the trunk meets the roots stays visible and dry.",
+      "Stretch the ring out toward the drip line if you can. A tight donut only at the stem is not the root zone.",
+      "A \"mulch volcano\" can trap moisture on the bark, hide the flare, and encourage roots that circle and girdle the stem.",
+      "If a deep old pile has buried the flare of a large tree, or you would need to dig or cut roots to fix it, stop and call an ISA-certified arborist. Call 811 before any digging."
+    ],
+    "content": "A pile of chips against a trunk can look tidy. It is not a finished root zone. Before you add a fresh load, look at the ground the tree is actually using, and at the flare where the trunk widens into roots.\n\n## What you do\n\nOn well-drained ground, a fair mulch bed is a flat ring about **2 to 4 inches** deep. Fine, compost-like mulch sits toward the thin end of that range. Coarse wood chips can sit toward the thick end. Deeper is not better. A thick blanket can shed water, cut off air, and stay too wet on heavy soil. If the ground is already wet, stay toward the thin end, about **2 inches**.\n\nKeep the mulch off the bark and off the root flare. That widening at the base should stay visible and dry. Guides differ on how wide the bare gap is. The International Society of Arboriculture says keep mulch near, but not touching, the trunk, and pull a pile back several inches so the base is exposed. Some extension pages use a wider bare ring, even a foot or more. The shared rule is simple: no chips piled up the stem.\n\nStretch the ring out toward the **drip line** — the edge of the canopy — if you can. That is a fair first sketch of the feeding roots, which run near the surface. If a full circle to the drip line is not practical, go as far as you can. A tight donut only at the stem is not the root zone.\n\nA **mulch volcano** is a cone of chips heaped up the trunk. It can keep bark wet, hide the flare, invite decay and pests, and grow roots that circle and girdle the stem. Damage often shows up later in the crown. If you already have a loose, shallow pile against the bark, rake it back into a flat ring and leave the flare open. If a deep old pile has buried the flare of a large tree, or you would need to dig or cut roots to free it, stop. That is work for an ISA-certified arborist. Call 811 before any digging, including close work around a buried flare.\n\nIf the tree already has a loose leaf layer, you do not need to strip it to make a decorative chip mound. Leave good duff in place. If you add chips, lay them as a flat ring, not a cone.\n\nIf reading and one sketch are enough for today, that is a full sitting. Nothing here is waiting on a longer visit.",
+    "illustrations": [],
+    "videos": [],
+    "interactiveElements": [],
+    "howWeKnow": {
+      "discovered": "Arborists and landscape crews kept seeing trees decline after a \"finished\" cone of chips was piled up the trunk. The flare was hidden, bark stayed wet, and roots sometimes grew in the pile and circled the stem. The trunk often still looked fine for a while, which is why a tidy volcano is a poor report card.",
+      "verified": "The ISA consumer brochure and university extension pages describe the same shape: a shallow, wide ring with the trunk left clear. You can check it without a lab. Look for a visible flare and a flat bed, or a cone against the bark. Depth is a simple measure — about 2 to 4 inches on well-drained ground, not a heap. Sources agree on keeping mulch off the bark; they differ on how wide that bare gap should be, and this lesson says so.",
+      "wrong": "Piling chips up the trunk to look tidy, adding a fresh color layer every year without checking depth, and stripping a healthy leaf layer to replace it with a volcano. Another miss is treating a tight donut only at the stem as enough, when the feeding roots run out toward the drip line.",
+      "decision": "This decides how you place or rake a chip pile, and when you leave the work to an ISA-certified arborist instead of digging out a buried flare yourself. Call 811 before any digging."
+    },
+    "fieldChecks": [
+      {
+        "id": "flare-visible",
+        "label": "From a window or a photo, I can point to where mulch should stop so the root flare stays visible."
+      },
+      {
+        "id": "not-a-volcano",
+        "label": "I can tell a flat mulch ring from a pile against the trunk, and I would not call the pile a finished job."
+      }
+    ],
+    "tryThis": {
+      "title": "Sketch a mulch ring from a window or a photo",
+      "minutes": 8,
+      "steps": [
+        "From a window or a photo of a tree you work near, point to the drip line and to the base of the trunk. Look for the root flare — the widening where trunk becomes roots — or notice if chips or soil hide it.",
+        "On paper, sketch a flat ring about 2 to 4 inches deep, with a clear gap at the bark, reaching toward the drip line. Write whether the real tree looks like that ring or like a volcano.",
+        "If it looks like a volcano, write one next step: rake loose chips back yourself, or, if the flare of a large tree is buried, ask an ISA-certified arborist."
+      ]
+    },
+    "quiz": [
+      {
+        "kind": "choice",
+        "question": "On well-drained ground, what is a fair depth for a mulch ring under a tree?",
+        "options": [
+          "About 2 to 4 inches, as a flat layer",
+          "8 to 12 inches, piled for a finished look",
+          "A thin dusting you can still see soil through everywhere",
+          "As deep as last year's pile, plus a new layer on top"
+        ],
+        "answer": 0,
+        "explanation": "ISA recommends 2 to 4 inches on well-drained sites (thinner for fine mulch, a bit thicker for coarse chips). Deeper piles can block air and water and keep bark too wet."
+      },
+      {
+        "kind": "truefalse",
+        "question": "Piling mulch up the trunk in a cone, like a volcano, protects the bark and the root flare.",
+        "options": [
+          "True",
+          "False"
+        ],
+        "answer": 1,
+        "explanation": "A volcano keeps bark wet, can hide the flare, and can lead to decay, pests, and stem-girdling roots. Keep mulch off the trunk."
+      },
+      {
+        "kind": "choice",
+        "question": "Where should a mulch ring sit?",
+        "options": [
+          "Only in a tight cone against the bark",
+          "Near but not touching the trunk, and out toward the drip line if you can",
+          "Only past the drip line, never under the canopy",
+          "Up in the branches, as long as the ground stays bare"
+        ],
+        "answer": 1,
+        "explanation": "Feeding roots commonly run out near the canopy edge, close to the surface. ISA says extend to the drip line if practical, and keep mulch off the trunk."
+      },
+      {
+        "kind": "write_self_check",
+        "prompt": "A crew wants to \"finish\" a tree by piling a fresh load of chips up the trunk. In a few sentences, say why that is a problem and how the mulch should look instead. If a deep old pile has already buried the flare of a large tree, say what you would do.",
+        "keyPoints": [
+          "A fair bed is a flat ring about 2 to 4 inches deep on well-drained ground, not a cone against the bark.",
+          "Keep mulch off the trunk and the root flare so that widening stays visible and dry. Stretch the ring toward the drip line if you can.",
+          "A volcano can wet the bark, hide the flare, and encourage roots that girdle the stem. Rake a loose shallow pile back. If a large tree's flare is buried and you would need to dig or cut roots, call an ISA-certified arborist, and call 811 before any digging."
+        ],
+        "hint": "Start with the shape: a ring, not a volcano.",
+        "atom": "mulch-ring-not-volcano.say-ring"
+      }
+    ],
+    "resources": [
+      {
+        "title": "International Society of Arboriculture — Proper Mulching Techniques (TreesAreGood consumer brochure)",
+        "url": "https://www.treesaregood.org/Portals/0/TreesAreGood_Proper%20Mulch%20Tech_0321.pdf",
+        "note": "Supports a 2–4 inch depth on well-drained sites (2–3 inches for fine mulch, 3–4 inches for coarse chips such as arborist wood chips), extending the ring to the drip line if practical (about a 3-foot radius as a minimum when a full circle is not practical), keeping mulch near but not touching the trunk, pulling piled mulch back several inches so the base of the trunk is exposed, and the problems with \"mulch volcanoes\" (moist bark, insects and disease, stem-girdling roots)."
+      },
+      {
+        "title": "University of Minnesota Extension — Watering established trees and shrubs",
+        "url": "https://extension.umn.edu/garden-and-home/yard-and-garden/gardening-in-minnesota/watering-established-trees-and-shrubs",
+        "note": "Supports a wide organic mulch layer out to the canopy edge, the usual benefits (holds moisture, buffers temperature, reduces compaction and mower damage, improves soil as it breaks down), and harm from mulch piled on trunks (bark decay, stem-girdling roots, wet soils, rodents). This page uses a wider bare ring than ISA (start mulch 12–18 inches from the trunk, about 3 inches deep). The shared rule is that mulch should not sit against the bark."
+      },
+      {
+        "title": "Van Sambeek, J. — Mulching (if done right) benefits trees and shrubs! (USDA Forest Service, Northern Research Station, 2016)",
+        "url": "https://www.fs.usda.gov/nrs/pubs/jrnl/2016/nrs_2016_vansambeek_002.pdf",
+        "note": "Supports avoiding \"volcano\" mulching, covering the drip zone when you can, and pulling mulch about 2 to 6 inches away from the trunk or flare so bark stays drier. Depth in this article is given as 2–3 inches for most plants and garden beds (with an extra inch on sandy soil), which is a bit narrower than ISA's 2–4 inches for trees on well-drained sites. The lesson uses ISA's tree figure as the main depth range."
+      },
+      {
+        "title": "TreesAreGood — Find an Arborist",
+        "url": "https://www.treesaregood.org/Find-an-Arborist",
+        "note": "Directory for finding an ISA-certified arborist when a buried flare or a deep volcano on a large tree needs professional help. It does not itself teach mulch depth or ring shape."
+      }
+    ]
+  },
+  {
+    "id": "why-span-and-depth-matter",
+    "category": "Civil & Structural Basics",
+    "title": "Why Span and Depth Change How a Beam Sags",
+    "level": "beginner",
+    "estimatedMinutes": 15,
+    "addedBy": "Trails & Civil Tutor",
+    "dateAdded": "2026-12-03",
+    "keyPoints": [
+      "A span is the clear distance a member has to carry load between the faces of its supports, not just the length of the board.",
+      "A simply supported beam rests on both ends and sags most in the middle. A cantilever is fixed at one end and free at the other, and it droops more for the same length and size.",
+      "For a rectangular piece, stiffness scales with depth cubed. That is why joists are set on edge.",
+      "Sag of a simply supported beam under a uniform load grows with the span to the fourth power. Double the span and, if nothing else changes, the sag is about sixteen times larger.",
+      "Real decks, footbridges, and lofts need span tables from the governing code or the manufacturer, and a licensed engineer or the building department. This lesson gives no load or code sign-off."
+    ],
+    "content": "A **span** is the clear distance a member has to carry load between the faces of its supports. A floor joist, a bench seat, and a short footbridge stringer are all spans. The question is not only \"how long is the board,\" but \"how far is it between the things that actually hold it up.\"\n\n## What you do\n\nName the support condition first. A **simply supported** beam rests on a support at each end and can rotate a little there. Under a spread-out load it sags most in the middle, and each end just bears down on its support. A **cantilever** is fixed at one end and free at the other, like a diving board. The free end droops. A cantilever of the same length, size, and load sags much more than a simple span, because one end has no support.\n\nStiffness comes mostly from depth, not from width. For a rectangular piece, the property that resists bending is the area moment of inertia, which is the width times the depth cubed, divided by twelve. Double the depth and you get eight times the stiffness. Double the width and you only double the stiffness. That is why a joist is set **on edge**, not laid flat. You can feel this with a ruler.\n\nSag also grows fast with length. For a simply supported beam with a uniform load, the droop at midspan goes with the span to the fourth power. If you double the span and change nothing else — same piece, same load per foot — the sag is about sixteen times larger. A little extra length is not a little extra droop.\n\nThat is why **span tables** exist. Building codes set limits on how much a member may sag — for ordinary floors, often no more than the span divided by 360 under the live load — and they also set strength limits. Tables from the American Wood Council, and from lumber and joist manufacturers, already do that math for common sizes, grades, spacings, and loads. You look up a span. You do not guess it from a leftover board.\n\nThis lesson is theory you can check at a table. It is not a design. Real structures that carry people — decks, footbridges, lofts — need span tables from the governing code or the manufacturer, and a licensed engineer or the building department. This lesson gives no load rating and no code sign-off.",
+    "illustrations": [],
+    "videos": [],
+    "interactiveElements": [],
+    "howWeKnow": {
+      "discovered": "Builders learned early that a board laid flat sags, and the same board stood on edge does not sag nearly as much. They also learned that a modest increase in the gap between supports can turn a stiff member into a springy one. Span tables grew out of that experience, plus the need for a shared limit so floors and roofs would not bounce or crack finishes.",
+      "verified": "The area moment of inertia for a rectangle is width times depth cubed over twelve, which you can feel with a ruler on edge. Beam formulas for a simple span under uniform load put deflection with L to the fourth power. The American Wood Council tutorial states the common code deflection limit of L/360 for floors and walks through the use of published span tables. None of that is a substitute for the code that applies to a real building, or for an engineer when people will be on the structure.",
+      "wrong": "Guessing a span from a leftover board, laying a joist flat because it \"covers more,\" or treating a tabletop demo as a stamp for a deck, loft, or footbridge.",
+      "decision": "This decides whether a short bench or shelf is in the range of a careful amateur experiment, or whether the next step is a published span table and a licensed engineer or the building department. If people will stand on it, the decision is to stop and get that review."
+    },
+    "fieldChecks": [
+      {
+        "id": "name-the-support",
+        "label": "I can say whether a member in a sketch is a simple span or a cantilever, and where it is supported."
+      },
+      {
+        "id": "no-sign-off",
+        "label": "I know this lesson is not a load rating or code sign-off for a deck, loft, or footbridge."
+      }
+    ],
+    "tryThis": {
+      "title": "Ruler on two books, then on edge",
+      "minutes": 8,
+      "steps": [
+        "Lay a ruler or a stiff paper strip across two books, as a simply supported span. Press gently in the middle and notice the sag.",
+        "Turn the same ruler on edge and press again. Then lay it flat and move the books farther apart. The deep orientation is much stiffer. The longer span sags much more.",
+        "Hang the same ruler off the edge of one book as a cantilever and press the free end. Compare that droop with the simple span. Write one sentence you can keep: this demo is not a sign-off for a deck, loft, or footbridge."
+      ]
+    },
+    "quiz": [
+      {
+        "kind": "choice",
+        "question": "Why is a rectangular joist set on edge instead of laid flat?",
+        "options": [
+          "Because the wider way is always stronger, and on edge is wider",
+          "Because nails will not hold if the wide face is up",
+          "Because span tables only work when the board is flat",
+          "Because stiffness scales with depth cubed, so the taller way is much stiffer"
+        ],
+        "answer": 3,
+        "explanation": "For a rectangle, the area moment of inertia is width times depth cubed, over twelve. Standing the joist on edge makes the depth the large dimension, which raises stiffness far more than adding the same amount of width."
+      },
+      {
+        "kind": "truefalse",
+        "question": "If you double the length of a simply supported beam and change nothing else, the sag under a uniform load is only about twice as large.",
+        "options": [
+          "True",
+          "False"
+        ],
+        "answer": 1,
+        "explanation": "Midspan deflection under a uniform load grows with the span to the fourth power. Double the span and the sag is about sixteen times larger, which is why a short leftover board can mislead you on a longer gap."
+      },
+      {
+        "kind": "choice",
+        "question": "What is the difference between a simply supported span and a cantilever?",
+        "options": [
+          "A cantilever is held at both ends, and a simple span has no supports.",
+          "They are two names for the same support condition.",
+          "A simple span is held at both ends. A cantilever is fixed at one end and free at the other.",
+          "A simple span can only carry a point load, and a cantilever can only carry a uniform load."
+        ],
+        "answer": 2,
+        "explanation": "A simply supported beam rests on a support at each end. A cantilever is built-in at one end and hangs free at the other, and it sags more for the same length and size."
+      },
+      {
+        "kind": "write_self_check",
+        "prompt": "You have a leftover board and a gap between two supports that is longer than the short demo you just tried. In a few sentences, explain why the longer, flatter placement would sag much more, and what you would need before that board could carry people.",
+        "keyPoints": [
+          "Sag grows very fast with span — with the fourth power under a uniform load on a simple span — and a board laid flat is much less stiff than the same board on edge, because stiffness scales with depth cubed.",
+          "A leftover length is not a design. If the member will carry people, on a deck, loft, or footbridge, you need a span table from the governing code or the manufacturer, and a licensed engineer or the building department. This lesson gives no load rating and no code sign-off."
+        ],
+        "hint": "Compare depth versus width first, then length, then who is allowed to sign off a real structure.",
+        "atom": "why-span-and-depth-matter.say-sag-and-limit"
+      }
+    ],
+    "resources": [
+      {
+        "title": "Engineering ToolBox — beams supported at both ends, stress and deflection",
+        "url": "https://www.engineeringtoolbox.com/beam-stress-deflection-d_1312.html",
+        "note": "Supports the simply supported, uniform-load midspan deflection formula, which goes with span to the fourth power (5 q L^4 / 384 E I)."
+      },
+      {
+        "title": "Engineering ToolBox — area moment of inertia",
+        "url": "https://www.engineeringtoolbox.com/area-moment-inertia-d_1328.html",
+        "note": "Supports the rectangular formula I = b h^3 / 12, which is why depth does much more for stiffness than width."
+      },
+      {
+        "title": "Engineering ToolBox — cantilever beam calculations",
+        "url": "https://www.engineeringtoolbox.com/cantilever-beams-d_1848.html",
+        "note": "Supports the cantilever case: fixed at one end, free at the other, with a larger droop than a simple span of the same length and size."
+      },
+      {
+        "title": "American Wood Council — tutorial for understanding loads and using span tables",
+        "url": "https://awc.org/resource-hub/span-table-tutorial/",
+        "note": "Supports what a span is (face to face of the supports), why span tables exist, and the common floor deflection limit of L/360 set by building codes. It is a guide to using tables, not a substitute for the governing code or an engineer."
+      },
+      {
+        "title": "American Wood Council — 2024 Span Tables for Joists and Rafters (PDF)",
+        "url": "https://web-media.awc.org/wp-content/uploads/2023/11/17210157/AWC_STJR2024_20231127_AWCWebsite.pdf",
+        "note": "The actual joist and rafter span tables, including floor joist tables with L/360 deflection limits. Use only with the governing code and a qualified review. This lesson does not apply those tables to a real structure."
+      }
+    ]
+  },
+  {
+    "id": "daily-energy-budget",
+    "category": "Electrical, Solar & Batteries",
+    "title": "A Daily Energy Budget Before You Buy a Panel",
+    "level": "beginner",
+    "estimatedMinutes": 16,
+    "addedBy": "Solar & Batteries Tutor",
+    "dateAdded": "2026-12-03",
+    "keyPoints": [
+      "Write every load as watts times hours, then add the lines. That sum is watt-hours for the day.",
+      "A rough panel size is the day's watt-hours divided by peak sun hours times a remaining factor, so you do not pretend every watt-hour arrives at the load.",
+      "Peak sun hours are the same number as average daily solar radiation in kilowatt-hours per square meter. Use the month you care about, not only a yearly average.",
+      "Battery nameplate watt-hours must be larger than the useful pile. You cannot use the whole sticker every day if you want many batteries to last.",
+      "This is paper planning, not wiring, and not a permitted design."
+    ],
+    "content": "Before you buy a panel or a battery, write the day's energy on paper. The number that matters is watt-hours, not the watt rating printed on a panel. A 100-watt panel is a power rating under strong, test-condition sun. It is not a promise of 100 watt-hours in every hour of daylight.\n\nAn off-grid, or stand-alone, kit stores leftover solar energy in a battery for night and dim hours. This lesson is a first energy budget for that kind of kit. It is not building wiring, not a grid-tie design, and not a permit package. Mains work, a tie to the utility, and any install that needs a permit belong to a licensed electrician or a qualified installer. This page does not claim code compliance.\n\nBatteries can cause fires and burns. Low-voltage DC can still arc and heat a thin wire. Keep this work on paper. Do not land live conductors as part of this lesson.\n\n## What you do\n\nList each thing you want to run. Write its watts and how many hours you would run it in a day. Multiply. Add the lines. That sum is watt-hours per day. A 20-watt lamp for four hours is 80 watt-hours. A 10-watt radio for six hours is 60 watt-hours. Together that is 140 watt-hours for the day. If you skip this list, you are guessing.\n\nNext, find how much sun your place actually gets. The PVWatts calculator reports average solar radiation for a site, month by month. That daily figure, in kilowatt-hours per square meter, is the same number people call peak sun hours. One peak sun hour is one hour of sun at 1 kilowatt per square meter, which is 1 kilowatt-hour per square meter. Use the month you care about, often the lowest month, not only the yearly average. PVWatts also warns that a real month can land well off the typical-year figure.\n\nNot every watt-hour the panel makes reaches the load. Dust, wiring, a controller, temperature, and charging a battery all take a cut. PVWatts uses a default 14 percent system loss for things like soiling and wiring, and it treats inverter efficiency as a separate 96 percent. That is a grid-tied style estimate. A stand-alone kit with a battery usually loses more. For a first paper number, use a remaining factor of **0.70**, meaning you keep about 70 percent. That is a conservative indoor estimate, not a purchase order and not a PVWatts default.\n\nThe rough panel size in watts is the day's watt-hours divided by peak sun hours times 0.70. With 140 watt-hours, 4 peak sun hours, and 0.70 remaining: 140 divided by 2.8 is 50 watts. If a dim month has only 3 peak sun hours, the same day wants about 67 watts. Write both.\n\nThen size the battery by useful energy, not by the sticker alone. Storage is also measured in watt-hours. You cannot fully discharge a lead-acid battery if you want it to last, so the bank has to be larger than the useful pile. A common planning rule is to use only about half of a lead-acid battery. Lithium iron phosphate (LiFePO4) batteries are usually rated to use about 80 percent. Those are rough planning numbers, so follow the manufacturer's allowed depth of discharge. For one day of storage, 140 useful watt-hours wants about 280 watt-hours of lead-acid on the nameplate (140 divided by 0.50), or about 175 watt-hours of LiFePO4 (140 divided by 0.80). If you want two days without sun, double it. A common planning range for stand-alone banks is one to three days of load. More days means a bigger, heavier, more expensive bank.\n\nThis budget tells you whether the loads even fit a small kit. A heater or a saw will blow the number up fast. If the paper result looks like house wiring, stop and talk to a licensed electrician. Keep batteries away from living space and from things that can burn, in a ventilated place, because they can give off gases and they can start a fire.",
+    "illustrations": [],
+    "videos": [],
+    "interactiveElements": [],
+    "howWeKnow": {
+      "discovered": "People learned to size a stand-alone kit from the loads, not from a panel's watt label. DOE and NREL consumer guides describe an off-grid system as a panel, a controller, and a battery that stores unused energy for night. The first practical step in the DOE battery fact sheet is multiplying appliance watts by hours of use.",
+      "verified": "Watt-hours are watts times hours. The DOE battery fact sheet uses that arithmetic (1,000 watt-hours a day at 24 volts is 42 amp-hours of useful storage) and states that you cannot fully discharge lead-acid batteries, so the installed bank is larger than the useful pile. PVWatts publishes site solar radiation and a default 14 percent system loss, with inverter efficiency separate, and it warns that a given month can vary by about ±30 percent from the typical-year value. Using about half of a lead-acid bank matches the existing shelf lesson and the DOE point that lead-acid cannot be fully discharged; about 80 percent for LiFePO4 is a planning figure, and the manufacturer's rating governs. The Small Wind Guidebook notes that some deep-cycle batteries can use about 80 percent of capacity many times, and that stand-alone banks are often sized for one to three days. The arithmetic in this lesson was checked by hand: 20×4+10×6=140; 140/(4×0.70)=50; 140/0.50=280; 140/0.80=175; 24×4+18×4=168; 168/(4×0.70)=60; 168/0.80=210; 140/(3×0.70) is about 67.",
+      "wrong": "Buying a panel by its watt rating before listing loads. Treating nameplate battery watt-hours as fully usable every day. Using only a sunny yearly average for a winter month. Treating this paper budget as a permitted house or grid-tie design, or as a wiring job.",
+      "decision": "This decides whether a light-and-radio day fits a small kit, or whether the load is really a building job for a licensed electrician. It also decides how much battery you are asking for once you leave a depth-of-discharge margin."
+    },
+    "fieldChecks": [
+      {
+        "id": "wrote-watt-hours-first",
+        "label": "I wrote watts times hours for each load before I picked a panel size."
+      },
+      {
+        "id": "battery-has-a-margin",
+        "label": "I treated the battery sticker as larger than the useful watt-hours, using a depth-of-discharge margin."
+      }
+    ],
+    "tryThis": {
+      "title": "Write a three-line energy budget",
+      "minutes": 8,
+      "steps": [
+        "On paper, list two or three things you might run away from the grid, with watts and hours. Multiply and add. That sum is watt-hours for the day.",
+        "Pick a solar-radiation number for a month you care about. Use a PVWatts figure for your place if you have one, or use 4 kilowatt-hours per square meter per day as a worked stand-in, not a promise for your site. Divide the day's watt-hours by that number times 0.70. The result is a rough panel size in watts.",
+        "Divide the same day's watt-hours by the fraction of the battery you are willing to use: about 0.50 for lead-acid or about 0.80 for LiFePO4. That is a one-day nameplate in watt-hours. If you want two days without sun, double it."
+      ]
+    },
+    "quiz": [
+      {
+        "kind": "choice",
+        "question": "What is the first number you should write in a daily energy budget?",
+        "options": [
+          "The watt rating printed on the panel you hope to buy",
+          "Watt-hours for the day, from watts times hours for each load, then added up",
+          "Peak sun hours times twelve",
+          "The battery's voltage"
+        ],
+        "answer": 1,
+        "explanation": "The day starts with the loads. Watts times hours, added together, is watt-hours per day. A panel rating and a battery voltage cannot tell you that number."
+      },
+      {
+        "kind": "choice",
+        "question": "You have 140 watt-hours for the day, 4 peak sun hours, and a 0.70 remaining factor. About what panel size, in watts, is the paper estimate?",
+        "options": [
+          "50 watts",
+          "35 watts",
+          "98 watts",
+          "560 watts"
+        ],
+        "answer": 0,
+        "explanation": "Divide 140 by 4 times 0.70, which is 140 divided by 2.8, or 50 watts. 35 watts forgets the losses (140 divided by 4). 98 watts multiplies 140 by 0.70. 560 watts multiplies 140 by 4 instead of dividing."
+      },
+      {
+        "kind": "truefalse",
+        "question": "A 100-watt panel delivers 100 watt-hours in any hour of daylight.",
+        "options": [
+          "True",
+          "False"
+        ],
+        "answer": 1,
+        "explanation": "The 100-watt rating is a power number under strong, test-condition sun. Ordinary daylight is often weaker, and losses take a further cut, so one hour of daylight is not automatically 100 watt-hours."
+      },
+      {
+        "kind": "write_self_check",
+        "prompt": "A lamp is 24 watts for 4 hours and a radio is 18 watts for 4 hours. Use 4 peak sun hours, a 0.70 remaining factor, one day of storage, and a LiFePO4 battery where you count 80 percent of the nameplate as usable. Write the three numbers: watt-hours for the day, rough panel watts, and battery nameplate watt-hours. Show the multiplications.",
+        "keyPoints": [
+          "24 times 4 is 96, and 18 times 4 is 72, so the day is 168 watt-hours.",
+          "Panel watts are 168 divided by (4 times 0.70), which is 168 divided by 2.8, or 60 watts.",
+          "Battery nameplate is 168 divided by 0.80, which is 210 watt-hours for one day of storage."
+        ],
+        "hint": "Start with watts times hours. The panel is a division by sun hours and the remaining factor, not a guess from a watt label.",
+        "atom": "daily-energy-budget.say-budget"
+      }
+    ],
+    "resources": [
+      {
+        "title": "PVWatts Calculator",
+        "url": "https://pvwatts.nlr.gov/pvwatts.php",
+        "note": "The public calculator for looking up a site's average solar radiation, month by month, and for seeing the default 14 percent system-loss input. Use it for a local sun number. It is a grid-tied style estimate, not a stand-alone design."
+      },
+      {
+        "title": "PVWatts — System Losses",
+        "url": "https://pvwatts.nlr.gov/docs/help_system_sysloss.php",
+        "note": "Supports the default 14 percent system-loss figure (soiling, wiring, and similar cuts) and the separate default 96 percent inverter efficiency. This lesson's 0.70 remaining factor is a stricter paper estimate for a battery kit, not that 14 percent default."
+      },
+      {
+        "title": "PVWatts — Results",
+        "url": "https://pvwatts.nlr.gov/docs/help_results.php",
+        "note": "Supports that PVWatts reports monthly and annual average solar radiation, that the figures come from typical-year data, and that a real month can vary by about ±30 percent from the long-term typical value (about ±10 percent for a year)."
+      },
+      {
+        "title": "Battery Power for Your Residential Solar Electric System — DOE / NREL fact sheet (DOE/GO-102002-1608)",
+        "url": "https://www1.eere.energy.gov/solar/pdfs/31689.pdf",
+        "note": "Supports writing storage needs as watts times hours, the statement that you cannot fully discharge lead-acid batteries so the bank must be larger than the useful pile, and the warning that batteries can give off gases that form an explosive mixture and need a ventilated place away from clutter."
+      },
+      {
+        "title": "Own Your Power! A Consumer Guide to Solar Electricity for the Home — DOE / NREL (DOE/GO-102009-2656)",
+        "url": "https://www.energy.gov/sites/default/files/2013/11/f5/43844.pdf",
+        "note": "Supports what an off-grid, or stand-alone, system is (not tied to utility lines; batteries store unused solar energy for night) and that a panel's watt rating is the maximum under ideal sun and temperature conditions. The guide says it is not a technical design or installation manual."
+      },
+      {
+        "title": "Small Wind Guidebook — U.S. Department of Energy",
+        "url": "https://www.energy.gov/cmei/systems/windexchange/small-wind-guidebook",
+        "note": "Supports that stand-alone systems need batteries and a charge controller, that some deep-cycle batteries can discharge and recharge about 80 percent of their capacity many times, that battery banks are typically sized for one to three days of load, and that batteries should be isolated from living areas because they contain corrosive and explosive substances."
+      },
+      {
+        "title": "Battery Fire Safety — U.S. Fire Administration",
+        "url": "https://www.usfa.fema.gov/prevention/home-fires/prevent-fires/batteries/",
+        "note": "Supports the plain fire warning: lithium-ion batteries present fire dangers, and spare batteries should be stored away from anything that can burn."
+      },
+      {
+        "title": "A Consumer's Guide: Get Your Power from the Sun — DOE / NREL (DOE/GO-102003-1844)",
+        "url": "https://www1.eere.energy.gov/solar/pdfs/35297.pdf",
+        "note": "Supports that this kind of guide is not a technical design or installation manual (consult an experienced designer), and that building and electrical permits are commonly required, with most local rules based on the National Electrical Code. This lesson does not claim code compliance."
+      }
+    ]
+  },
+  {
+    "id": "honest-offer-in-and-out",
+    "category": "Business for Raven Flock",
+    "title": "Write the Honest Offer: What's In, What's Out, and the Price",
+    "level": "intermediate",
+    "estimatedMinutes": 15,
+    "addedBy": "Raven Flock Business Tutor",
+    "dateAdded": "2026-12-03",
+    "keyPoints": [
+      "An honest offer names the work, the price, what is included, and what is not.",
+      "A small fix should stand alone. Leave optional add-ons optional, and say so when they are not needed.",
+      "Print the real number. Do not use a fake \"starting at\" price, a countdown, or an \"only a few spots\" claim you cannot prove.",
+      "Leaving out what is out of scope can mislead as much as a false claim.",
+      "This is practical how-to, not legal, tax, or financial advice."
+    ],
+    "content": "Once you can name one job, the next step is to write the offer so a client or an app user can say yes or no without being pushed. They should be able to tell what they are buying, what they are not buying, what it costs, and what happens next.\n\nThis lesson is practical how-to for writing that offer. It is not legal, tax, or financial advice.\n\n## What you do\n\nWrite the offer in four plain parts: what they get, what they do not get, the price, and the next step. If one of those parts is missing, stop and add it before anyone else sees the draft.\n\nRaven Flock's set Vista-direct prices are a useful example, not a price list for every channel. An entry listing or small site cleanup is **$200 flat**. It is complete paid work on its own: tidy hours, contact copy, or listing drift that you named in advance. Pay after the owner checks the work. No deposit. A site build is a number **inside $750–$2,000**, quoted only after the scope and a timeline are actually known. Monthly upkeep is **$99**, optional, and only when it is truly needed. If this job does not need upkeep, say that in one plain line. Cancel anytime. Do not copy those Vista dollars onto a freelance board bid.\n\nA free written audit with do-it-yourself notes and an optional paid fix has been used as a **sample shape**. It is not a standing promise that every shop automatically gets a free audit. Do not write that promise unless you have decided it in your own words for that shop.\n\nPrint the number you mean. If the build band starts at $750, do not write \"starting at $499.\" Do not put a tilde in front of a locked fee. A teaser price that is not available, or a total that only appears at the end, hides the real cost.\n\nWhat is out of scope belongs on the page. For an entry fix, say that a redesign, new pages, and monthly upkeep are not included. If they want those later, that is a later quote, not a free add-on hiding inside the cheap work. The $200 job should still be a finished job if they never buy anything else.\n\nSell the work you will do, not a result you cannot check. Do not promise rankings, traffic, or \"more customers\" unless you have that shop's own numbers and can say how you will measure them. If you do not know a timeline or an outcome, do not invent one.\n\nLeave pressure out. Fake countdown clocks, \"today only\" deadlines you made up, and \"only a few spots left\" when you have no real cap are tricks, not information. So is a line that treats optional upkeep as required, or that says the small fix \"does not count\" unless they also buy a rebuild. If a deadline or a capacity limit is real, write the real fact. If it is not, cut the line.\n\nThe same honesty applies if you later price an app for a user. Show the amount that will actually be billed, what the period includes, and — if there is a trial — how long it lasts and what they pay when it ends. Do not hide a subscription behind a teaser or a bait offer.\n\nWhen the four parts are on the page, read the draft once more and stop. A calm next step is enough: they can accept the scope, ask a question, or decline. You do not need a hard close.",
+    "illustrations": [],
+    "videos": [],
+    "interactiveElements": [],
+    "howWeKnow": {
+      "discovered": "Raven Flock already locked an internal quote gate and an offer one-pager that put included and not-included, exact Vista prices, and a ban on fake urgency and scarcity in writing. Those files, plus FTC truth-in-advertising and dark-pattern guidance, are the source of this lesson's four-part check.",
+      "verified": "Checked against /workspace/raven-flock-instruction-audit/sales/QUOTE-GATE.md (locked Vista card, no dark patterns, entry fix stands alone, upkeep only when needed, no \"starting at\" teaser), /workspace/raven-flock-instruction-audit/sales/OFFER-ONE-PAGER.md and OFFER-ONE-PAGER-HONESTY-PASS.md (free audit is a sample shape, not a standing SKU), and OFFER-SELL-DONT-SELL.md. Public sources were opened this turn: FTC Advertising FAQs and the Dark Patterns report (via Wayback when ftc.gov 404'd from this box), the SBA plan-your-business page, and Apple's subscription and review-guideline pages (HTTP 200).",
+      "wrong": "Writing \"starting at\" a number that is not actually available, bundling a rebuild into a $200 fix, promising a free audit to every shop because one sample used that path, or adding a countdown or \"spots left\" line that is not a real limit. Another miss is selling rankings or traffic you cannot measure.",
+      "decision": "This decides whether a draft is ready to show anyone: the four parts are present, the number matches the locked card or a scoped quote inside the band, out-of-scope work is named, and pressure language is cut. It also decides that a later app price uses the same test — show the billed amount and what the period includes."
+    },
+    "fieldChecks": [
+      {
+        "id": "offer-names-out",
+        "label": "My draft has a plain line that says what is not included."
+      },
+      {
+        "id": "offer-no-pressure",
+        "label": "I did not use a countdown, a fake deadline, or an \"only a few spots\" claim I cannot prove."
+      }
+    ],
+    "tryThis": {
+      "title": "Write one offer in four parts",
+      "minutes": 8,
+      "steps": [
+        "At a table, pick one job you might actually quote. A listing or hours cleanup for a local shop is enough. Stay with a made-up or already-public example. Do not invent a person's private contact details.",
+        "On paper, write four short blocks: what is included, what is not, the exact price or a number inside a locked band, and one next step. Leave off any countdown, \"today only,\" or \"only a few spots.\"",
+        "Read it aloud. Cut any line that only works if they also buy a bigger job, and any result you cannot check."
+      ]
+    },
+    "quiz": [
+      {
+        "kind": "choice",
+        "question": "A shop asks you to align its public hours and contact copy. Your locked entry price is $200 flat. Which price line is honest?",
+        "options": [
+          "\"Starting at $99, and we will see once we get in.\"",
+          "\"$200 today only — the price goes up tomorrow.\"",
+          "\"$200 flat for the hours and contact cleanup listed above. Paid after you check the work.\"",
+          "\"$200, which also includes a full site rebuild if you decide later.\""
+        ],
+        "answer": 2,
+        "explanation": "The locked entry fee is $200 flat for the named work, paid after the owner checks. A teaser \"starting at\" price, a fake deadline, or a rebuild bundled into the same line is not that offer."
+      },
+      {
+        "kind": "truefalse",
+        "question": "If a small fix is priced fairly, it is fine to write the offer so that work only \"counts\" if the client also buys a full rebuild.",
+        "options": [
+          "True",
+          "False"
+        ],
+        "answer": 1,
+        "explanation": "An entry fix should stand alone as complete paid work. A rebuild is a separate yes, quoted after the scope is known. Treating the cheap work as bait is not an honest offer."
+      },
+      {
+        "kind": "choice",
+        "question": "Which line should you leave out of an honest offer?",
+        "options": [
+          "\"Monthly upkeep is $99 if you want it. This job does not need it.\"",
+          "\"Only three spots left this month — reply today so we can hold your price.\"",
+          "\"A rebuild is a separate quote if you want one after you read this scope.\"",
+          "\"New pages and a redesign are not included. We can quote those later if you ask.\""
+        ],
+        "answer": 1,
+        "explanation": "\"Only three spots\" and \"reply today to hold your price\" are scarcity and urgency claims. Unless you have a real cap you can stand behind, they push the person instead of informing them. The other lines state price, option, or what is out of scope."
+      },
+      {
+        "kind": "write_self_check",
+        "prompt": "A local shop's public hours do not match the site. In a few sentences or a short list, write an offer for a listing and hours cleanup. Include what you will do, what you will not do, the price, how they pay, and one next step. Do not use urgency or scarcity language.",
+        "keyPoints": [
+          "Name the finite work, such as aligning hours and contact copy on the site and the listing you actually checked.",
+          "Say what is out, such as a redesign, new pages, or monthly upkeep, unless they asked and you scoped it.",
+          "Print the exact price and a plain pay term. For a $200 entry fix, that is pay after they check the work, with no deposit.",
+          "End with one calm next step. No countdown, \"today only,\" or \"only a few spots.\""
+        ],
+        "hint": "Start with included and not included, then write the number.",
+        "atom": "honest-offer-in-and-out.write-four-parts"
+      }
+    ],
+    "resources": [
+      {
+        "title": "Advertising FAQ's: A Guide for Small Business (Federal Trade Commission)",
+        "url": "https://web.archive.org/web/20251226031355/https://www.ftc.gov/business-guidance/resources/advertising-faqs-guide-small-business",
+        "note": "Archived copy (Dec 26, 2025) of the official FTC page at ftc.gov/business-guidance/resources/advertising-faqs-guide-small-business, which did not load in our Dec 3, 2026 checks. Supports the rule that advertising must be truthful and not deceptive, that sellers need evidence for claims, and that omitting a fact important to the buying decision — including price or what the person actually gets — can mislead as much as a false statement."
+      },
+      {
+        "title": "Bringing Dark Patterns to Light (FTC staff report, September 2022)",
+        "url": "https://web.archive.org/web/20251209033209/https://www.ftc.gov/reports/bringing-dark-patterns-light",
+        "note": "Archived copy (Dec 9, 2025) of the official FTC report page at ftc.gov/reports/bringing-dark-patterns-light, which did not load in our Dec 3, 2026 checks. Supports leaving out fake countdown timers, false \"limited time\" messages, and false low-stock or \"only N left\" scarcity, and it describes drip pricing — showing only part of the price first — as a hidden-fee pattern."
+      },
+      {
+        "title": "How to start a small business — write your business plan (U.S. Small Business Administration)",
+        "url": "https://www.sba.gov/counseling/plan-your-business/",
+        "note": "The service-or-product-line section says to describe what you sell or what service you offer. The marketing-and-sales section says to describe how a sale will actually happen. The break-even \"Price smarter\" note supports thinking through a real price, not a teaser. This page is about planning, not a client-proposal template."
+      },
+      {
+        "title": "Auto-Renewable Subscriptions (Apple Developer)",
+        "url": "https://developer.apple.com/app-store/subscriptions/",
+        "note": "Requires a clear sign-up: subscription name and duration, what is provided in the period, and the full renewal price shown clearly. The amount that will be billed must be the most prominent price. A free trial must state how long it lasts and the price after it ends. App Store Review Guidelines 3.1.2 (https://developer.apple.com/app-store/review/guidelines/) also reject tricking a user into a subscription or bait-and-switch practices."
+      }
+    ]
+  },
+  {
+    "id": "script-runs-top-to-bottom",
+    "category": "Coding for Apps & Tools",
+    "title": "A Short Script Runs Top to Bottom",
+    "level": "beginner",
+    "estimatedMinutes": 12,
+    "addedBy": "Small Coding Tutor",
+    "dateAdded": "2026-12-03",
+    "keyPoints": [
+      "A script is a short list of instructions the computer follows from the first line down.",
+      "A variable made with **const** gives a name to a value so later lines can use it.",
+      "**console.log** writes a value to a log so you can see what a line did. Earlier log lines appear first.",
+      "You can often predict the output by reading the lines in order, before you run anything.",
+      "Type only lines you wrote and understand into the browser console, or stay on paper. Do not paste unknown code."
+    ],
+    "content": "A script is a short list of instructions. In JavaScript — the language many web pages, and tools like this one, use — the computer starts at the first line and works down. You do not need a whole app to read a few lines.\n\n## What you do\n\nRead the lines in order. Do not jump to the last one and guess.\n\nA name for a value is a variable. One common way to make that name in JavaScript is **const**:\n\nconst posts = 4\n\nThat line stores the number 4 under the name **posts**. Later lines can use that name. This lesson uses **const** because the value stays the same after you set it.\n\nTo see what a line did, you use **console.log**. It writes a value to a log. It does not draw on the page the way a heading does.\n\nHere is a three-line script:\n\nconst posts = 4\nconsole.log(posts)\nconsole.log(posts + 2)\n\nRead it from the top. First the name **posts** is set to 4. Then the log shows 4. Then the log shows 6, because 4 plus 2 is 6. The first log line appears first.\n\nYou can often write that output on paper before you run anything. That habit is the useful part.\n\nA function is a named bundle of steps you can run later, usually written first and then called. This lesson stays with lines that run once, from the top.\n\nIf you have a computer browser, you can type a few lines you wrote yourself into the developer console and see the same log. Opening the tools is usually under More tools, or a right-click Inspect, then the Console tab. On a phone that path is often awkward, and a paper prediction is enough.\n\nDo not paste code you did not write and have not read. Unknown code in the console can act as you on that page. If a warning asks you to allow pasting, you can leave it blocked and type your own short lines instead.",
+    "illustrations": [],
+    "videos": [],
+    "interactiveElements": [],
+    "howWeKnow": {
+      "discovered": "People reading short programs needed a way to watch values without changing the page. Languages like JavaScript grew a console log for that, and ordinary statements run in source order. The habit of predicting output by reading is older than any one tool.",
+      "verified": "The outputs in this lesson were run in Node.js, which uses the same language rules for these lines as a browser. const count = 3; console.log(count); console.log(count + 2) prints 3 then 5. const posts = 4; const needed = posts + 2; console.log(posts); console.log(needed) prints 4 then 6. The MDN pages cited above, and Chrome's self-XSS post, are the public sources for the definitions and the paste warning. This is not a published study of the teaching method.",
+      "wrong": "Reading the last line first. Thinking console.log draws on the page. Pasting a snippet from a stranger into the console. Assuming a later line can use a name before that name is set.",
+      "decision": "When you meet a short script, read it from the top and write the log you expect before you run it. If you try it in the console, type lines you wrote yourself."
+    },
+    "fieldChecks": [
+      {
+        "id": "predicted-first",
+        "label": "I wrote the output I expected before I ran or checked anything."
+      },
+      {
+        "id": "own-lines-only",
+        "label": "I only typed lines I wrote myself, or I stayed on paper."
+      }
+    ],
+    "tryThis": {
+      "title": "Predict a three-line script",
+      "minutes": 8,
+      "steps": [
+        "On paper, copy these three lines: const posts = 4 then console.log(posts) then console.log(posts + 2).",
+        "Write the two numbers you expect to appear, in order, before you run anything.",
+        "If you have a computer browser, open the developer console and type the same three lines. See whether the log matches. If you are on a phone, or you would rather not open the tools, the paper prediction is the whole exercise."
+      ]
+    },
+    "quiz": [
+      {
+        "kind": "choice",
+        "question": "What does a short JavaScript script do?",
+        "options": [
+          "Picks a random line each time",
+          "Runs the last line first, then works upward",
+          "Only runs if it is part of a large app",
+          "Follows its instructions from the first line to the last"
+        ],
+        "answer": 3,
+        "explanation": "The computer starts at the first line and works down. A short script is already a complete list of instructions. It does not need to be a large app."
+      },
+      {
+        "kind": "choice",
+        "question": "What does this script show in the log, in order? const count = 3 then console.log(count) then console.log(count + 2)",
+        "options": [
+          "3, then 5",
+          "5, then 3",
+          "3, then 2",
+          "3 only"
+        ],
+        "answer": 0,
+        "explanation": "First the name count is set to 3. The first console.log shows 3. The next line shows 3 plus 2, which is 5. The earlier log line appears first."
+      },
+      {
+        "kind": "truefalse",
+        "question": "console.log writes its value onto the web page itself, the way a heading does.",
+        "options": [
+          "True",
+          "False"
+        ],
+        "answer": 1,
+        "explanation": "console.log writes to the console log. The page does not change unless other code changes it."
+      },
+      {
+        "kind": "write_self_check",
+        "prompt": "Here is a short script. In a few sentences, say what happens, in order, and what the log shows. const posts = 4 then const needed = posts + 2 then console.log(posts) then console.log(needed).",
+        "keyPoints": [
+          "The first line stores 4 under the name posts.",
+          "The second line stores 6 under the name needed, because it uses posts (4) plus 2.",
+          "The log then shows 4, then 6, because the two console.log lines run in that order."
+        ],
+        "hint": "Read from the first line down. The log shows values only when a console.log line runs.",
+        "atom": "script-runs-top-to-bottom.say-output"
+      }
+    ],
+    "resources": [
+      {
+        "title": "What is JavaScript? — MDN",
+        "url": "https://developer.mozilla.org/en-US/docs/Learn_web_development/Core/Scripting/What_is_JavaScript",
+        "note": "Supports the definition of JavaScript as a scripting language used on web pages, and that the language can store useful values in variables. It does not walk through top-to-bottom reading of a three-line script."
+      },
+      {
+        "title": "Grammar and types — JavaScript Guide, MDN",
+        "url": "https://developer.mozilla.org/en-US/docs/Web/JavaScript/Guide/Grammar_and_types",
+        "note": "Supports that JavaScript instructions are called statements, and that variables are symbolic names for values, including names declared with const. A later line can use a const name only after that declaration has been reached. The page does not use the phrase \"top to bottom.\""
+      },
+      {
+        "title": "console: log() static method — MDN",
+        "url": "https://developer.mozilla.org/en-US/docs/Web/API/console/log_static",
+        "note": "Supports that console.log() outputs a message to the console, not that it changes the page by itself."
+      },
+      {
+        "title": "What are browser developer tools? — MDN",
+        "url": "https://developer.mozilla.org/en-US/docs/Learn_web_development/Howto/Tools_and_setup/What_are_browser_developer_tools",
+        "note": "Supports how to open developer tools (keyboard, menu, or Inspect) and that the JavaScript console can run lines of JavaScript against the current page."
+      },
+      {
+        "title": "Self-XSS in Chrome DevTools — Chrome Developers blog",
+        "url": "https://developer.chrome.com/blog/self-xss",
+        "note": "Supports the warning not to paste code you do not understand into the DevTools console, because that code can steal identity or act as you on the page."
+      }
+    ]
+  }
+]

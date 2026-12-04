@@ -39,3 +39,57 @@ jobs:
               sys.exit("sha256 mismatch: file differs from the hash recorded in README.md")
           print("OK: JSON parses and sha256 matches README")
           PY
+      - name: Verify lessons.added.json (new lessons; original file above stays pinned)
+        run: |
+          python3 - <<'PY'
+          import hashlib, json, os, re, sys
+          base = json.load(open("data/lessons/lessons.v1.source.json", encoding="utf-8"))
+          path = "data/lessons/lessons.added.json"
+          raw = open(path, "rb").read()
+          actual = hashlib.sha256(raw).hexdigest()
+          readme = open("data/lessons/README.md", encoding="utf-8").read()
+          m = re.search(r"^added-sha256:\s*([0-9a-f]{64})\s*$", readme, re.M)
+          if not m:
+              sys.exit("README.md has no 'added-sha256: <64 hex>' line")
+          data = json.loads(raw)
+          errors = []
+          cats = {l["category"] for l in base}
+          ids = [l["id"] for l in base]
+          for l in data:
+              lid = l.get("id", "?")
+              if not re.fullmatch(r"[a-z0-9]+(-[a-z0-9]+)*", lid): errors.append(f"{lid}: id is not kebab-case")
+              if lid in ids: errors.append(f"{lid}: duplicate id")
+              ids.append(lid)
+              if l.get("category") not in cats: errors.append(f"{lid}: category {l.get('category')!r} is not an existing shelf")
+              if not (isinstance(l.get("estimatedMinutes"), int) and 10 <= l["estimatedMinutes"] <= 20): errors.append(f"{lid}: estimatedMinutes not 10-20")
+              for k in ("title", "level", "addedBy", "dateAdded", "content"):
+                  if not l.get(k): errors.append(f"{lid}: missing {k}")
+              if not l.get("keyPoints"): errors.append(f"{lid}: no keyPoints")
+              wsc = 0
+              for i, q in enumerate(l.get("quiz", [])):
+                  k = q.get("kind")
+                  if k in ("choice", "truefalse"):
+                      if not (isinstance(q.get("options"), list) and isinstance(q.get("answer"), int) and 0 <= q["answer"] < len(q["options"])):
+                          errors.append(f"{lid}.q{i}: {k} needs options and a numeric answer in range")
+                  elif k == "write_self_check":
+                      wsc += 1
+                      if not q.get("prompt") or not (isinstance(q.get("keyPoints"), list) and 2 <= len(q["keyPoints"]) <= 4):
+                          errors.append(f"{lid}.q{i}: write_self_check needs a prompt and 2-4 keyPoints")
+                  else:
+                      errors.append(f"{lid}.q{i}: kind {k!r} does not render on the shelf")
+              if wsc < 1: errors.append(f"{lid}: needs at least one write_self_check")
+              for r in l.get("resources", []):
+                  if not str(r.get("url", "")).startswith("https://"): errors.append(f"{lid}: resource {r.get('title')!r} has no https url")
+          quiz = sum(len(x.get("quiz", [])) for x in data)
+          print(f"bytes:       {len(raw)}")
+          print(f"sha256:      {actual}")
+          print(f"README sha:  {m.group(1)}")
+          print(f"lessons:     {len(data)}  practice items: {quiz}")
+          with open(os.environ["GITHUB_STEP_SUMMARY"], "a") as s:
+              s.write(f"added lessons {len(data)} · practice items {quiz} · bytes {len(raw)}\n\nsha256 `{actual}`\n")
+          if actual != m.group(1):
+              sys.exit("sha256 mismatch: lessons.added.json differs from the added-sha256 line in README.md")
+          if errors:
+              sys.exit("\n".join(errors))
+          print("OK: added lessons parse, match README, and fit the shelf schema")
+          PY

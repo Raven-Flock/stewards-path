@@ -4,6 +4,11 @@
 // (Sean, Dec 3 2026: "I just don't want them tied together because lots of times I can only do the theoretical").
 // Writes: only the v2 key (StewardsStoreV2.KEYS.V2), as a full read-modify-write; never stewardsPath.v1 or events.v1.
 // This file never migrates or seeds; app.js already does that on load.
+// New lessons (Dec 3 2026 batch, tutors credited per lesson in addedBy) live in data/lessons/lessons.added.json, so the
+// original 9-lesson source file stays byte-identical. They are never seeded as complete.
+// write_self_check (P&A LESSON-HOOKS-LOCK §7): write in a box, show key points (offered even without writing), mark
+// "Got it" / "Got some" / "Need another look" for yourself. The typed text and the mark are never read into storage;
+// only les.<id>.quiz.q<n> "answered" is logged (source learning, no outcome), the same as other practice.
 (function (root, factory) {
   var api = factory();
   if (typeof module === "object" && module.exports) module.exports = api;
@@ -16,16 +21,21 @@
   }
 })(typeof globalThis !== "undefined" ? globalThis : this, function () {
   var DATA_URL = "data/lessons/lessons.v1.source.json?v=aacc63f8";
-  var PRACTICE_KINDS = ["choice", "truefalse"];
+  var ADDED_URL = "data/lessons/lessons.added.json?v=e3717e58";
+  var PRACTICE_KINDS = ["choice", "truefalse", "write_self_check"];
+  var SELF_MARKS = [["got", "Got it"], ["some", "Got some"], ["again", "Need another look"]];
   var CHECK = '<svg width="12" height="12" viewBox="0 0 12 12" aria-hidden="true" focusable="false"><path d="M2.5 6.2L5 8.7L9.5 3.5" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg>';
   // Lane-level topic per lesson (MERGE-PLAN §4 topic map). Carried on events as a label only: no credit, no link to Labs.
   var TOPICS = {
     "root-zone-leave-it": "plants.rootzone", "reading-a-stream": "water.stream",
     "trail-edge-drainage": "trail.edge_drainage", "water-bar-spacing": "trail.edge_drainage", "fence-posts-that-last": "trail.edge_drainage",
     "short-span-you-can-explain": "civil.span", "solar-battery-remote": "solar.offgrid",
-    "one-offer-focus": "biz.offer", "first-useful-script": "code.script"
+    "one-offer-focus": "biz.offer", "first-useful-script": "code.script",
+    "getting-water-off-the-edge": "trail.edge_drainage", "mulch-ring-not-volcano": "plants.rootzone",
+    "why-span-and-depth-matter": "civil.span", "daily-energy-budget": "solar.offgrid",
+    "honest-offer-in-and-out": "biz.offer", "script-runs-top-to-bottom": "code.script"
   };
-  var data = null, lastHead = "", lastLabs = "", lastFoot = "", pendingTab = "labs";
+  var data = null, lastHead = "", lastLabs = "", lastFoot = "", pendingTab = "labs", marked = {};
 
   function v2Key() {
     var S = typeof globalThis !== "undefined" && globalThis.StewardsStoreV2;
@@ -91,13 +101,16 @@
       }
     });
   }
-  // One event per Check press: les.<id>.quiz.q<n>, source "learning" (practice is never a probe).
+  // One event per Check press: hook les.<id>.quiz.q<n>, source "learning" (practice is never a probe).
+  // atom is item.atom if the quiz item has one (write_self_check slugs), else <lessonId>.q<n>.
   // Records only that a question was answered. No outcome, no Success/Miss, no correct field.
   // Outcomes belong only to real probes later (Phase D). The log shows "Practiced: <title> (n answered)".
   function practiced(storage, id, n, nowIso) {
     var ts = nowIso || new Date().toISOString();
     return update(storage, function (v2) {
-      var e = evt("les." + id + ".quiz.q" + n, id, ts, { atom: id + ".q" + n, q: n });
+      var item = (find(id) && find(id).quiz && find(id).quiz[n]) || {};
+      var atom = item.atom || (id + ".q" + n);
+      var e = evt("les." + id + ".quiz.q" + n, id, ts, { atom: atom, q: n });
       delete e.outcome; // practice is not scored; evt() would otherwise leave outcome: null
       pushEvent(v2, e);
     });
@@ -112,10 +125,47 @@
     }).join("");
   }
   function inline(s) { return esc(s).replace(/\*\*([^*]+)\*\*/g, "<b>$1</b>"); }
+  function isSelfCheck(q) {
+    return !!q && q.kind === "write_self_check" && typeof q.prompt === "string" && !!q.prompt &&
+      Array.isArray(q.keyPoints) && q.keyPoints.length >= 2 && q.keyPoints.length <= 4;
+  }
   function practiceOf(lesson) {
     return (lesson.quiz || []).map(function (q, i) { return { q: q, n: i }; }).filter(function (x) {
-      return PRACTICE_KINDS.indexOf(x.q.kind || "choice") >= 0 && Array.isArray(x.q.options) && typeof x.q.answer === "number";
+      var k = x.q.kind || "choice";
+      if (PRACTICE_KINDS.indexOf(k) < 0) return false;
+      if (k === "write_self_check") return isSelfCheck(x.q);
+      return Array.isArray(x.q.options) && typeof x.q.answer === "number";
     });
+  }
+
+  // Pure. The 9 original lessons, then the added ones (duplicate ids skipped), grouped by shelf in the order the
+  // shelves first appear, keeping file order inside each shelf.
+  function mergeLessons(base, added) {
+    var seen = {}, all = [];
+    (Array.isArray(base) ? base : []).concat(Array.isArray(added) ? added : []).forEach(function (l) {
+      if (l && l.id && !seen[l.id]) { seen[l.id] = 1; all.push(l); }
+    });
+    var order = [];
+    all.forEach(function (l) { if (order.indexOf(l.category) < 0) order.push(l.category); });
+    return all.map(function (l, i) { return { l: l, i: i }; }).sort(function (a, b) {
+      return (order.indexOf(a.l.category) - order.indexOf(b.l.category)) || (a.i - b.i);
+    }).map(function (x) { return x.l; });
+  }
+
+  function selfCheckHtml(id, x) {
+    var name = "pq-" + id + "-" + x.n, q = x.q;
+    return '<fieldset class="sp-wsc" style="border:0;padding:0;margin:14px 0"><legend><b>' + esc(q.prompt) + "</b></legend>" +
+      '<label for="' + name + '-text">Write it in your own words, if you like</label>' +
+      '<textarea id="' + name + '-text" rows="4" autocomplete="off"></textarea>' +
+      '<p class="sp-note" style="margin-top:6px">Just for you. Nothing you type is saved, and nothing is scored.</p>' +
+      (q.hint ? '<details class="sp-hint"><summary>A hint</summary><p>' + inline(q.hint) + "</p></details>" : "") +
+      '<div class="row"><button type="button" id="' + name + '-show" aria-expanded="false" aria-controls="' + name + '-kp" onclick="StewardsShelf.reveal(\'' + id + "'," + x.n + ')">Show key points</button></div>' +
+      '<div id="' + name + '-kp" class="sp-kp" hidden><div class="fb"><ul>' + q.keyPoints.map(function (k) { return "<li>" + inline(k) + "</li>"; }).join("") + "</ul></div>" +
+      '<p class="sp-note">How close was it? Your mark stays on this screen.</p>' +
+      '<div class="sp-switch sp-selfmark" role="group" aria-label="Your own mark, not saved">' + SELF_MARKS.map(function (m) {
+        return '<button type="button" aria-pressed="false" data-mark="' + m[0] + '" onclick="StewardsShelf.selfMark(\'' + id + "'," + x.n + ",'" + m[0] + "')\">" + m[1] + "</button>";
+      }).join("") + "</div>" +
+      '<div id="' + name + '-fb" aria-live="polite"></div></div></fieldset>';
   }
 
   function markHtml(st) {
@@ -198,6 +248,7 @@
     var pr = practiceOf(l);
     if (pr.length) {
       h += '<div class="card"><div class="kind">Practice · nothing is scored</div>' + pr.map(function (x) {
+        if (x.q.kind === "write_self_check") return selfCheckHtml(id, x);
         var name = "pq-" + id + "-" + x.n;
         return '<fieldset style="border:0;padding:0;margin:14px 0"><legend><b>' + esc(x.q.question) + "</b></legend>" +
           x.q.options.map(function (o, i) {
@@ -260,15 +311,19 @@
     });
   }
   // Quiet loader for the Progress log (titles only). Calls back once, with or without data.
+  // The original 9 are required; the added file is optional (if it fails, the 9 still show).
+  function fetchJson(url) { return fetch(url).then(function (r) { if (!r.ok) throw new Error(r.status); return r.json(); }); }
+  function fetchAll() {
+    return Promise.all([fetchJson(DATA_URL), fetchJson(ADDED_URL).catch(function () { return []; })])
+      .then(function (both) { return mergeLessons(both[0], both[1]); });
+  }
   function ensure(cb) {
     if (data) return cb(data);
-    fetch(DATA_URL).then(function (r) { if (!r.ok) throw new Error(r.status); return r.json(); })
-      .then(function (d) { data = d; cb(d); }, function () { cb(null); });
+    fetchAll().then(function (d) { data = d; cb(d); }, function () { cb(null); });
   }
   function load(cb) {
     if (data) return cb(data);
-    fetch(DATA_URL).then(function (r) { if (!r.ok) throw new Error(r.status); return r.json(); })
-      .then(function (d) { data = d; cb(d); })
+    fetchAll().then(function (d) { data = d; cb(d); })
       .catch(function () {
         var panel = document.getElementById("sp-panel-lessons");
         var card = '<div class="card"><h1 tabindex="-1">Lessons need a connection the first time</h1><p>Try again when you have signal. Labs work as before.</p>' +
@@ -283,6 +338,7 @@
     statusOf: statusOf, markDone: markDone, setCheck: setCheck, readV2: readV2, renderContent: renderContent,
     practiceOf: practiceOf, shelfHtml: shelfHtml, lessonHtml: lessonHtml, homeHtml: homeHtml,
     switchHtml: switchHtml, markHtml: markHtml, nextTab: nextTab, rowHtml: rowHtml, DATA_URL: DATA_URL,
+    ADDED_URL: ADDED_URL, mergeLessons: mergeLessons, selfCheckHtml: selfCheckHtml, isSelfCheck: isSelfCheck, SELF_MARKS: SELF_MARKS,
     _setData: function (d) { data = d; },
     hasData: function () { return !!data; },
     getData: function () { return data; },
@@ -300,7 +356,7 @@
     },
     open: function () { remember("lessons"); if (typeof window !== "undefined" && typeof window.home === "function") window.home(); else api.home(lastHead, lastLabs, lastFoot); },
     retry: function () { data = null; selectTab("lessons", false); },
-    lesson: function (id) { load(function () { var l = find(id); if (l) { show(lessonHtml(l, readV2(localStorage))); var h = document.querySelector("#app h1"); if (h && h.focus) h.focus(); } }); },
+    lesson: function (id) { marked = {}; load(function () { var l = find(id); if (l) { show(lessonHtml(l, readV2(localStorage))); var h = document.querySelector("#app h1"); if (h && h.focus) h.focus(); } }); },
     done: function (id) { markDone(localStorage, id); api.lesson(id); },
     check: function (id, checkId, on) { setCheck(localStorage, id, checkId, on); },
     answer: function (id, n) {
@@ -312,6 +368,24 @@
       var right = Number(picked.value) === q.answer;
       practiced(localStorage, id, n);
       fb.innerHTML = '<div class="fb">' + (right ? "That's it. " : "Not quite. ") + esc(q.explanation || "") + "</div>";
+    },
+    // Show key points: offered with or without writing. Logs nothing by itself.
+    reveal: function (id, n) {
+      var name = "pq-" + id + "-" + n, kp = document.getElementById(name + "-kp"), b = document.getElementById(name + "-show");
+      if (!kp) return;
+      kp.hidden = false;
+      if (b) { b.setAttribute("aria-expanded", "true"); b.hidden = true; }
+    },
+    // A self-mark logs one "answered" practice event per lesson view (no outcome, no mark, no text) and only changes the
+    // pressed state on screen. The textarea is never read.
+    selfMark: function (id, n, mark) {
+      var name = "pq-" + id + "-" + n, group = document.querySelector("#" + name + "-kp .sp-selfmark");
+      if (group) Array.prototype.forEach.call(group.querySelectorAll("button"), function (b) {
+        b.setAttribute("aria-pressed", b.getAttribute("data-mark") === mark ? "true" : "false");
+      });
+      if (!marked[name]) { marked[name] = 1; practiced(localStorage, id, n); }
+      var fb = document.getElementById(name + "-fb");
+      if (fb) fb.innerHTML = '<div class="fb">Noted on this screen only. Come back to it any time.</div>';
     },
     selectTab: selectTab,
   };
