@@ -18,6 +18,13 @@
   var DATA_URL = "data/lessons/lessons.v1.source.json?v=aacc63f8";
   var PRACTICE_KINDS = ["choice", "truefalse"];
   var CHECK = '<svg width="12" height="12" viewBox="0 0 12 12" aria-hidden="true" focusable="false"><path d="M2.5 6.2L5 8.7L9.5 3.5" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg>';
+  // Lane-level topic per lesson (MERGE-PLAN §4 topic map). Carried on events as a label only: no credit, no link to Labs.
+  var TOPICS = {
+    "root-zone-leave-it": "plants.rootzone", "reading-a-stream": "water.stream",
+    "trail-edge-drainage": "trail.edge_drainage", "water-bar-spacing": "trail.edge_drainage", "fence-posts-that-last": "trail.edge_drainage",
+    "short-span-you-can-explain": "civil.span", "solar-battery-remote": "solar.offgrid",
+    "one-offer-focus": "biz.offer", "first-useful-script": "code.script"
+  };
   var data = null, lastHead = "", lastLabs = "", lastFoot = "", pendingTab = "labs";
 
   function v2Key() {
@@ -54,24 +61,45 @@
     if (!row || row.completed !== true) return null;
     return row.source === "legacy" ? "earlier" : "done";
   }
+  // Lesson events (P&A LESSON-HOOKS-LOCK-v0.1): Labs payload shape + track/topic. Never written to events.v1.
+  function evt(hook, id, ts, extra) {
+    return Object.assign({ hook: hook, atom: null, outcome: null, source: "learning", track: "lesson", topic: TOPICS[id] || null, lesson: id, ts: ts }, extra || {});
+  }
+  function pushEvent(v2, e) { if (!Array.isArray(v2.events)) v2.events = []; v2.events.push(e); }
   function markDone(storage, id, nowIso) {
     var ts = nowIso || new Date().toISOString();
     return update(storage, function (v2) {
       var row = v2.lessons[id];
       if (row && row.completed === true) return false;
       v2.lessons[id] = Object.assign({}, row || {}, { completed: true, completedAt: ts, source: "lesson" });
-      if (!Array.isArray(v2.events)) v2.events = [];
-      v2.events.push({ hook: "les." + id + ".done", atom: null, outcome: null, source: "learning", track: "lesson", lesson: id, ts: ts });
+      pushEvent(v2, evt("les." + id + ".done", id, ts)); // shown as "Read: <title>" on completion only, never on open
     });
   }
   function setCheck(storage, id, checkId, on, nowIso) {
     return update(storage, function (v2) {
       var row = v2.lessons[id] ? Object.assign({}, v2.lessons[id]) : { completed: false };
       var checks = Object.assign({}, row.fieldChecks || {});
-      if (on) { if (checks[checkId]) return false; checks[checkId] = nowIso || new Date().toISOString(); }
+      var ts = nowIso || new Date().toISOString();
+      if (on) { if (checks[checkId]) return false; checks[checkId] = ts; }
       else { if (!checks[checkId]) return false; delete checks[checkId]; }
       row.fieldChecks = checks;
       v2.lessons[id] = row;
+      // check.done is display only; one event per check, even if it is unticked and ticked again.
+      var hook = "les." + id + ".check.done";
+      if (on && !(v2.events || []).some(function (e) { return e.hook === hook && e.check === checkId; })) {
+        pushEvent(v2, evt(hook, id, ts, { atom: (TOPICS[id] || "lesson") + "." + checkId, check: checkId }));
+      }
+    });
+  }
+  // One event per Check press: les.<id>.quiz.q<n>, source "learning" (practice is never a probe).
+  // Records only that a question was answered. No outcome, no Success/Miss, no correct field.
+  // Outcomes belong only to real probes later (Phase D). The log shows "Practiced: <title> (n answered)".
+  function practiced(storage, id, n, nowIso) {
+    var ts = nowIso || new Date().toISOString();
+    return update(storage, function (v2) {
+      var e = evt("les." + id + ".quiz.q" + n, id, ts, { atom: id + ".q" + n, q: n });
+      delete e.outcome; // practice is not scored; evt() would otherwise leave outcome: null
+      pushEvent(v2, e);
     });
   }
 
@@ -231,6 +259,12 @@
       if (panel) panel.innerHTML = shelfHtml(d, readV2(localStorage));
     });
   }
+  // Quiet loader for the Progress log (titles only). Calls back once, with or without data.
+  function ensure(cb) {
+    if (data) return cb(data);
+    fetch(DATA_URL).then(function (r) { if (!r.ok) throw new Error(r.status); return r.json(); })
+      .then(function (d) { data = d; cb(d); }, function () { cb(null); });
+  }
   function load(cb) {
     if (data) return cb(data);
     fetch(DATA_URL).then(function (r) { if (!r.ok) throw new Error(r.status); return r.json(); })
@@ -250,6 +284,9 @@
     practiceOf: practiceOf, shelfHtml: shelfHtml, lessonHtml: lessonHtml, homeHtml: homeHtml,
     switchHtml: switchHtml, markHtml: markHtml, nextTab: nextTab, rowHtml: rowHtml, DATA_URL: DATA_URL,
     _setData: function (d) { data = d; },
+    hasData: function () { return !!data; },
+    getData: function () { return data; },
+    ensure: ensure, practiced: practiced, TOPICS: TOPICS,
     _remember: remember,
     home: function (head, labsHtml, footHtml) {
       lastHead = head || lastHead; lastLabs = labsHtml || lastLabs; lastFoot = footHtml || lastFoot;
@@ -273,6 +310,7 @@
       var fb = document.getElementById(name + "-fb");
       if (!picked) { fb.innerHTML = '<div class="fb">Pick one first.</div>'; return; }
       var right = Number(picked.value) === q.answer;
+      practiced(localStorage, id, n);
       fb.innerHTML = '<div class="fb">' + (right ? "That's it. " : "Not quite. ") + esc(q.explanation || "") + "</div>";
     },
     selectTab: selectTab,

@@ -22,15 +22,18 @@ function hook(h, atom, outcome, source, aks, extra = {}) {
 const isCand = (e) => e.source !== "probe" && /mastery|candidate/.test(e.hook);
 const firstNote = (n) => n && Object.entries(n).find(([k, v]) => typeof v === "string" && v.trim() && k !== "keepLaterNote")?.[1];
 window.progressLog = (f = "recent") => {
+  const LL = window.StewardsLessonLog;
+  if (LL && LL.needsData()) return LL.load(() => progressLog(f)); // lesson titles come from the lessons JSON
   const all = JSON.parse(localStorage.getItem(EVKEY) || "[]").slice().reverse();
   const since = S.logCheckedAt;
   let rows = f === "parks" ? all.filter((e) => e.parked && !(e.mod && M(e.mod).done[e.lesson])) : f === "since" ? all.filter((e) => !since || e.ts > since) : all.slice(0, 30);
   const fmt = (t) => new Date(t).toLocaleString("en-US", { timeZone: "America/Los_Angeles", dateStyle: "medium", timeStyle: "short" }) + " PT";
+  const labRow = (e) => `<div class="card" style="${isCand(e) ? "opacity:.6" : ""}"><div class="kind">${LL ? "Lab · " : ""}${fmt(e.ts)} · ${esc(e.mod || "—")} · ${esc(e.lesson || "—")}${isCand(e) ? " · candidate (display only)" : ""}</div>
+  <p><b>${esc(e.outcome || "—")}</b> · ${esc(e.atom || "")} · ${esc(e.source)}${e.adapt_choice ? " · " + esc(e.adapt_choice) : ""}${e.parked ? " · parked" : ""}${e.keep_later ? " · kept for later" : ""}${e.already_know_skip ? " · already-know" : ""}</p>
+  ${e.keep_later_note ? `<p>Kept: “${esc(e.keep_later_note)}”</p>` : ""}${e.learner_note ? `<p>Learner note saved</p>` : ""}<p class="kind">${esc(e.hook)}</p></div>`;
   $(`<h1>Progress log</h1><p class="kind">${since ? "Last checked " + fmt(since) : "Not checked yet"}</p>
   ${btns([["Recent 30", "progressLog('recent')", f !== "recent"], ["Open parks", "progressLog('parks')", f !== "parks"], ["Since last check", "progressLog('since')", f !== "since"]])}
-  ${rows.length ? rows.map((e) => `<div class="card" style="${isCand(e) ? "opacity:.6" : ""}"><div class="kind">${fmt(e.ts)} · ${esc(e.mod || "—")} · ${esc(e.lesson || "—")}${isCand(e) ? " · candidate (display only)" : ""}</div>
-  <p><b>${esc(e.outcome || "—")}</b> · ${esc(e.atom || "")} · ${esc(e.source)}${e.adapt_choice ? " · " + esc(e.adapt_choice) : ""}${e.parked ? " · parked" : ""}${e.keep_later ? " · kept for later" : ""}${e.already_know_skip ? " · already-know" : ""}</p>
-  ${e.keep_later_note ? `<p>Kept: “${esc(e.keep_later_note)}”</p>` : ""}${e.learner_note ? `<p>Learner note saved</p>` : ""}<p class="kind">${esc(e.hook)}</p></div>`).join("") : `<p>Nothing here yet.</p>`}
+  ${LL ? LL.mixHtml(rows.map((e) => ({ ts: e.ts, html: labRow(e) })), f, since, fmt) : rows.length ? rows.map(labRow).join("") : `<p>Nothing here yet.</p>`}
   ${btns([["Mark checked", "S.logCheckedAt=new Date().toISOString();save();progressLog('since')"], ["Back to start", "home()", true]])}`);
 };
 const prefix = (mod) => mod.toLowerCase();
