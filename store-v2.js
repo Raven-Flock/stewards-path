@@ -1,8 +1,11 @@
-// Stewards Path — versioned store v2, step 2 of the merge plan (MERGE-PLAN-v0.3).
+// Stewards Path — versioned store v2 (steps 2 and 4 of the merge plan; MERGE-PLAN-v0.6).
 // Creates `stewardsPath.v2` once and copies the two existing Labs keys into `v2.legacy`.
 // Read-only toward the old keys: this file never writes, rewrites or deletes
 // `stewardsPath.v1` or `stewardsPath.events.v1`. Labs keeps using those keys as before.
-// Not included here: no import, no UI, no Lessons data, no buckets, no quiz logic, no events.
+// Step 4: seedLegacyLessons() marks the 9 seed lesson ids complete in v2.lessons
+// (source "legacy", label "Completed earlier", no scores). Idempotent; never overwrites
+// an existing lessons row; writes no Lab or atom data. The app calls it after migrate;
+// the Labs UI does not read v2.lessons, so nothing on screen changes.
 (function (root, factory) {
   if (typeof module === "object" && module.exports) module.exports = factory();
   else root.StewardsStoreV2 = factory();
@@ -37,6 +40,58 @@
 
   function isV2(value) {
     return !!value && typeof value === "object" && value.schema === SCHEMA && !!value.legacy && typeof value.legacy === "object";
+  }
+
+  // The 9 starter lessons from data/lessons/lessons.v1.source.json (sha256 aacc63f8…; tests check the file).
+  var SEED_LESSON_IDS = [
+    "trail-edge-drainage",
+    "water-bar-spacing",
+    "fence-posts-that-last",
+    "reading-a-stream",
+    "root-zone-leave-it",
+    "short-span-you-can-explain",
+    "solar-battery-remote",
+    "one-offer-focus",
+    "first-useful-script",
+  ];
+  var SEED_LABEL = "Completed earlier";
+
+  function seedRow(nowIso) {
+    return { completed: true, source: "legacy", label: SEED_LABEL, seededAt: nowIso };
+  }
+
+  function applySeed(v2, nowIso, ids) {
+    ids = ids || SEED_LESSON_IDS;
+    if (!v2.lessons || typeof v2.lessons !== "object" || Array.isArray(v2.lessons)) v2.lessons = {};
+    var added = [], skipped = [];
+    for (var i = 0; i < ids.length; i++) {
+      var id = ids[i];
+      if (Object.prototype.hasOwnProperty.call(v2.lessons, id)) skipped.push(id);
+      else { v2.lessons[id] = seedRow(nowIso); added.push(id); }
+    }
+    return { added: added, skipped: skipped };
+  }
+
+  // Idempotent. Returns { status, added, skipped }: "seeded" | "unchanged" | "no-v2" | "error". Never throws.
+  // Writes only the v2 key, and only when at least one new row is added. On failure, restores the previous v2 string.
+  function seedLegacyLessons(storage, nowIso, ids) {
+    var prevRaw = null, wrote = false;
+    try {
+      prevRaw = readRaw(storage, V2_KEY);
+      var parsed = null;
+      try { parsed = JSON.parse(prevRaw); } catch (e) { parsed = null; }
+      if (!isV2(parsed)) return { status: "no-v2", added: [], skipped: [] };
+      var next = JSON.parse(JSON.stringify(parsed));
+      var r = applySeed(next, nowIso || new Date().toISOString(), ids);
+      if (r.added.length === 0) return { status: "unchanged", added: [], skipped: r.skipped };
+      var nextRaw = JSON.stringify(next);
+      storage.setItem(V2_KEY, nextRaw); wrote = true;
+      if (readRaw(storage, V2_KEY) !== nextRaw) throw new Error("read-back differs");
+      return { status: "seeded", added: r.added, skipped: r.skipped };
+    } catch (e) {
+      if (wrote && prevRaw !== null) { try { storage.setItem(V2_KEY, prevRaw); } catch (e2) { /* ignore */ } }
+      return { status: "error", added: [], skipped: [] };
+    }
   }
 
   // Idempotent. Returns { status }: "created" | "exists" | "error". Never throws.
@@ -98,5 +153,5 @@
     };
   }
 
-  return { migrate: migrate, exportBackup: exportBackup, KEYS: { V1: V1_KEY, EVENTS: EVENTS_KEY, V2: V2_KEY }, SCHEMA: SCHEMA };
+  return { migrate: migrate, seedLegacyLessons: seedLegacyLessons, exportBackup: exportBackup, KEYS: { V1: V1_KEY, EVENTS: EVENTS_KEY, V2: V2_KEY }, SCHEMA: SCHEMA, SEED_LESSON_IDS: SEED_LESSON_IDS, SEED_LABEL: SEED_LABEL };
 });
