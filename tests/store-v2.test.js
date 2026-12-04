@@ -169,9 +169,12 @@ test("wiring: entry points are unchanged apart from one guarded call and one scr
   const app = fs.readFileSync(path.join(root, "app.js"), "utf8");
   const order = ["lessons.js", "store-v2.js", "app.js"].map((f) => html.indexOf(`<script src="${f}"></script>`));
   assert.ok(order.every((i) => i > -1) && order[0] < order[1] && order[1] < order[2]);
-  assert.equal(app.split("StewardsStoreV2").length - 1, 2); // the guard test and the call, on one line
+  assert.equal(app.split("StewardsStoreV2").length - 1, 3); // the guard, migrate, and seedLegacyLessons, on one line
+  assert.ok(app.includes("StewardsStoreV2.seedLegacyLessons"));
   assert.ok(app.includes('const KEY = "stewardsPath.v1", EVKEY = "stewardsPath.events.v1";'));
   assert.ok(app.indexOf("StewardsStoreV2.migrate") < app.indexOf("let S = load();"));
+  assert.ok(app.indexOf("StewardsStoreV2.seedLegacyLessons") < app.indexOf("let S = load();"));
+  assert.ok(!app.includes("Completed earlier")); // label lives in the store, not in the UI
   assert.ok(!/stewardsPath\.v2/.test(app));
   assert.ok(!app.includes("data/lessons"));
   const pages = fs.readFileSync(path.join(root, ".github/workflows/pages.yml"), "utf8");
