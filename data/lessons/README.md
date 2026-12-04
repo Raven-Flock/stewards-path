@@ -16,3 +16,21 @@ Expected shape (from the source file at that commit): 9 lessons, 28 quiz questio
 Why: Step 1 of the Stewards Path merge plan (`MERGE-PLAN-v0.2`) — bring the lesson data into the Raven Flock home repo byte-for-byte before any code reads it. Nothing is deleted or renamed; ids are unchanged. The `lessons-source-check` workflow checks this file's sha256 against the line above.
 
 Note: this repo publishes its root to GitHub Pages, so once merged the file would also be served as a static file at `/data/lessons/lessons.v1.source.json`. The app does not link to it.
+
+# lessons.added.json
+
+New Short lessons added after the merge, kept in their own file so `lessons.v1.source.json` above stays byte-identical to the original. The shelf loads both and shows them together (original 9 first in each shelf). Added lessons are **not** seeded as complete.
+
+| id | Shelf (`category`) | Written by (`addedBy`) | dateAdded |
+|--|--|--|--|
+| `getting-water-off-the-edge` | Trails, Fences & Bridges | Trails & Civil Tutor | 2026-12-03 |
+| `mulch-ring-not-volcano` | Trees, Plants & Rivers | Land, Plants & Water Tutor | 2026-12-03 |
+| `why-span-and-depth-matter` | Civil & Structural Basics | Trails & Civil Tutor | 2026-12-03 |
+| `daily-energy-budget` | Electrical, Solar & Batteries | Solar & Batteries Tutor | 2026-12-03 |
+| `honest-offer-in-and-out` | Business for Raven Flock | Raven Flock Business Tutor | 2026-12-03 |
+| `script-runs-top-to-bottom` | Coding for Apps & Tools | Small Coding Tutor | 2026-12-03 |
+
+Shaped and checked by Curriculum Designer. Practice items reviewed against P&A's LESSON-HOOKS-LOCK §7. Each lesson has 2–3 choice/true-false items and one `write_self_check` (prompt, 2–4 keyPoints, optional hint and atom). No Scripture in this batch.
+
+The `lessons-source-check` workflow checks this file's sha256 against the line below, and checks its shape.
+added-sha256: ca1d35f48d3a952b980ff265068dfbe898e51e10cd96c7cce6a11ed756487f71
