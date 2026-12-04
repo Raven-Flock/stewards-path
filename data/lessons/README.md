@@ -33,4 +33,4 @@ New Short lessons added after the merge, kept in their own file so `lessons.v1.s
 Shaped and checked by Curriculum Designer. Practice items reviewed against P&A's LESSON-HOOKS-LOCK §7. Each lesson has 2–3 choice/true-false items and one `write_self_check` (prompt, 2–4 keyPoints, optional hint and atom). No Scripture in this batch.
 
 The `lessons-source-check` workflow checks this file's sha256 against the line below, and checks its shape.
-added-sha256: ca1d35f48d3a952b980ff265068dfbe898e51e10cd96c7cce6a11ed756487f71
+added-sha256: e3717e58d7375a888f8e5b7caa6b52394e09efa56825a2544e486de612571ec4

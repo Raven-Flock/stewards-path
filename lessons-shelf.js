@@ -21,7 +21,7 @@
   }
 })(typeof globalThis !== "undefined" ? globalThis : this, function () {
   var DATA_URL = "data/lessons/lessons.v1.source.json?v=aacc63f8";
-  var ADDED_URL = "data/lessons/lessons.added.json?v=ca1d35f4";
+  var ADDED_URL = "data/lessons/lessons.added.json?v=e3717e58";
   var PRACTICE_KINDS = ["choice", "truefalse", "write_self_check"];
   var SELF_MARKS = [["got", "Got it"], ["some", "Got some"], ["again", "Need another look"]];
   var CHECK = '<svg width="12" height="12" viewBox="0 0 12 12" aria-hidden="true" focusable="false"><path d="M2.5 6.2L5 8.7L9.5 3.5" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg>';
@@ -101,13 +101,16 @@
       }
     });
   }
-  // One event per Check press: les.<id>.quiz.q<n>, source "learning" (practice is never a probe).
+  // One event per Check press: hook les.<id>.quiz.q<n>, source "learning" (practice is never a probe).
+  // atom is item.atom if the quiz item has one (write_self_check slugs), else <lessonId>.q<n>.
   // Records only that a question was answered. No outcome, no Success/Miss, no correct field.
   // Outcomes belong only to real probes later (Phase D). The log shows "Practiced: <title> (n answered)".
   function practiced(storage, id, n, nowIso) {
     var ts = nowIso || new Date().toISOString();
     return update(storage, function (v2) {
-      var e = evt("les." + id + ".quiz.q" + n, id, ts, { atom: id + ".q" + n, q: n });
+      var item = (find(id) && find(id).quiz && find(id).quiz[n]) || {};
+      var atom = item.atom || (id + ".q" + n);
+      var e = evt("les." + id + ".quiz.q" + n, id, ts, { atom: atom, q: n });
       delete e.outcome; // practice is not scored; evt() would otherwise leave outcome: null
       pushEvent(v2, e);
     });

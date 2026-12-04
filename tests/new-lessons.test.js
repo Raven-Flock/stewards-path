@@ -197,6 +197,7 @@ test("write_self_check stores no text and no mark: Show key points writes nothin
   assert.equal(evs.length, 1, "one answered event per lesson view, however many times the mark changes");
   const e = evs[0];
   assert.equal(e.hook, "les." + l.id + ".quiz.q" + n);
+  assert.equal(e.atom, l.quiz[n].atom, "slug atom from the item, not q<n>");
   assert.equal(e.source, "learning");
   assert.equal("outcome" in e, false);
   assert.deepEqual(Object.keys(e).sort(), ["atom", "hook", "lesson", "q", "source", "topic", "track", "ts"]);
@@ -214,6 +215,7 @@ test("write_self_check stores no text and no mark: Show key points writes nothin
 
 test("Labs v1 and events.v1 stay byte-identical across every new-lesson action (open, check, practice, self-check, mark done)", () => {
   const s = seeded();
+  Shelf._setData(all);
   const v1 = s.getItem(V1), ev = s.getItem(EVENTS);
   for (const l of added) {
     Shelf.lessonHtml(l, v2(s));
@@ -227,4 +229,33 @@ test("Labs v1 and events.v1 stay byte-identical across every new-lesson action (
   assert.equal(v1, labsRaw);
   assert.equal(ev, evRaw);
   for (const id of NEW_IDS) assert.equal(v2(s).lessons[id].source, "lesson");
+});
+
+test("choice answers in the 6 new lessons do not all share one option index", () => {
+  const idx = added.flatMap((l) => l.quiz.filter((q) => q.kind === "choice").map((q) => q.answer));
+  assert.equal(idx.length, 12);
+  const uniq = new Set(idx);
+  assert.ok(uniq.size >= 3, "spread across at least 3 positions, got " + [...uniq]);
+  assert.ok(![0, 1, 2, 3].some((i) => idx.every((x) => x === i)));
+});
+
+test("practice events keep hook quiz.q<n> and log atom: item.atom ?? lessonId.q<n>", () => {
+  const s = seeded();
+  Shelf._setData(all);
+  const wsc = added.find((l) => l.id === "getting-water-off-the-edge");
+  const n = wsc.quiz.findIndex((q) => q.kind === "write_self_check");
+  assert.ok(wsc.quiz[n].atom && wsc.quiz[n].atom !== wsc.id + ".q" + n);
+  Shelf.practiced(s, wsc.id, n, NOW);
+  const choice = added.find((l) => l.id === "mulch-ring-not-volcano");
+  assert.equal(choice.quiz[0].atom, undefined);
+  Shelf.practiced(s, choice.id, 0, NOW);
+  const evs = v2(s).events.filter((e) => e.track === "lesson");
+  const a = evs.find((e) => e.lesson === wsc.id);
+  const b = evs.find((e) => e.lesson === choice.id);
+  assert.equal(a.hook, "les." + wsc.id + ".quiz.q" + n);
+  assert.equal(a.atom, wsc.quiz[n].atom);
+  assert.equal(b.hook, "les." + choice.id + ".quiz.q0");
+  assert.equal(b.atom, choice.id + ".q0");
+  assert.equal("outcome" in a, false);
+  assert.equal("outcome" in b, false);
 });

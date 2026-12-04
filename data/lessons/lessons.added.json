@@ -2,104 +2,103 @@
   {
     "id": "getting-water-off-the-edge",
     "category": "Trails, Fences & Bridges",
-    "title": "Getting Water Off the Tread at the Edge",
+    "title": "Inslope, Rolling Dips, and a Safe Outlet",
     "level": "beginner",
     "estimatedMinutes": 15,
     "addedBy": "Trails & Civil Tutor",
     "dateAdded": "2026-12-03",
     "keyPoints": [
-      "A common outslope is about 5 percent, or about a 1-in-20 fall across the tread, so water can sheet off the downhill edge.",
-      "A berm on the outer edge is a dam. Water turns, runs down the tread, and starts a center rut.",
-      "On a steep sidehill road, an inslope into an inside ditch keeps water off the fill slope. That ditch still needs a planned, safe outlet.",
-      "A knick drains a puddle on a flatter bit of existing trail. A grade reversal or rolling dip is usually a better long-grade drain than a waterbar.",
-      "Watch the outlet. Disperse the leaving water, armor the outlet if it is cutting, and do not dump it onto a fill slope."
+      "Most trail treads are outsloped so water sheets off the downhill edge. On a steep sidehill road, or where the downhill fill would cut, an inslope into an inside ditch is often the better choice.",
+      "An inside ditch concentrates water, so it needs relief culverts or turnouts and regular maintenance.",
+      "A grade reversal or rolling dip lasts longer than a waterbar because there is nothing to rot or stand as a hurdle. People can walk or ride through a smooth dip without stepping around it.",
+      "Disperse the leaving water on stable ground, and armor the outlet if it is cutting. Never dump it onto a fill slope."
     ],
-    "content": "Water that stays on the tread has to run somewhere. If it cannot leave at the edge, it runs down the path and cuts it.\n\n## What you do\n\nFirst, decide how the tread is supposed to shed water. On most contour trails, the walking surface is **outsloped**: a little lower on the downhill edge than on the bank side. A common working target is about 5 percent, which is about a 1-in-20 fall across the tread. The Forest Service trail notebook says to outslope the tread at least 5 percent so water can sheet across and off, instead of gathering speed down the middle.\n\nThat only works if the downhill edge is open. A ridge of spoil, roots, or packed soil on the outer edge is a berm. The berm is a dam. Water turns, runs down the grade, and starts a rut. Puddles, a cupped center, and a growing outer ridge are the usual signs that the edge is no longer doing its job.\n\nOn a steep sidehill road, or where water spilling over the downhill fill would cut it, the better shape is often an **inslope**. The traveled way falls toward the uphill cut, and the water is collected in an inside ditch. The ditch has to have a planned place to leave, such as a dip or a relief drain, onto ground that can take it. Do not send that concentrated flow onto a raw fill slope.\n\nA gentle outslope will not finish the job in a flat puddle, or on a long grade where water still gathers speed. For a puddle on a flatter bit of existing trail, a **knick** is a shaved, smooth semicircle about 10 feet long, outsloped more steeply in the middle — about 15 percent — with lower ground beside it so the water has a place to go. Users should barely notice it. On a steeper run, a **grade reversal** or **rolling grade dip** is a short rise that water cannot climb, so it leaves at the low point. A waterbar is the older backup: a bar that turns water off the edge. Bars fill with sediment and become hurdles. Prefer a reversal or a dip when the ground will hold one.\n\nThen look at where the water goes, not only at the shape of the tread. A gully just below a drain means the outlet is concentrating flow onto soil that cannot take it. Disperse the water on stable ground. If the outlet is already cutting, reinforce or armor that area with rock. Do not dump the leaving water onto a fill slope, and do not aim a new drain into a live stream.",
+    "content": "The earlier lessons on this shelf cover a gentle outslope, how to open a berm, and how to aim and space a water bar. This one is about the next choices: when an inslope and a ditch are the better shape, why a built-in dip lasts longer than a bar, and where the leaving water is allowed to go.\n\nThe Forest Service guidance of about 5 percent (about 1 in 20) is a gentle slope that most hikers can barely feel underfoot, so \"barely detectable\" and \"at least 5 percent\" describe the same thing.\n\n## What you do\n\nOn most contour trails, an **outslope** lets water sheet off the downhill edge. On a steep sidehill road, or where water spilling over the downhill fill would cut it, an **inslope** is often the better shape. The traveled way falls toward the uphill cut, and the water is collected in an inside ditch, away from the fill.\n\nThat ditch is the tradeoff. An inslope concentrates the whole surface into one channel, so the ditch needs frequent **relief culverts** or **turnouts** (lead-outs) that release the water on ground that can take it. An insloped road also needs regular maintenance: the traveled way, the ditch, and those relief structures all have to stay open. If the ditch clogs, or the relief is too far apart, the water ponds or finds a weak spot and cuts out.\n\nOn a long grade, even a good cross-slope will not stop water from gathering speed. A **grade reversal** or **rolling grade dip** is a short, smooth sag and rise built into the line. Water cannot climb the rise, so it leaves at the low point. There is nothing to rot or be kicked loose, and maintenance stays simple. If the transitions are smooth, people walk or ride through it without thinking, and they stay on the tread. A waterbar is the older backup: a bar that turns water off the edge. The turn slows the water, sediment drops in the drain, and the bar becomes a hurdle. Travelers step around it and widen the trail. Cyclists can slide on a proud, slippery face. Prefer a reversal or a dip when the ground will hold one. The earlier lesson on this shelf covers when a bar is still useful, and how to aim and space it.\n\nThen finish at the **outlet**. Disperse the leaving water on stable ground. If the outlet is already cutting, reinforce or armor that area with rock. Never dump the flow onto a fill slope. Do not aim a new drain into a live stream.",
     "illustrations": [],
     "videos": [],
     "interactiveElements": [],
     "howWeKnow": {
-      "discovered": "Trail and road crews kept seeing the same pattern. When the downhill edge rose into a ridge, water turned and cut a rut down the tread. Puddles on flat bits got walked around and grew. Drains that dumped a hard stream onto loose ground cut a gully at the outlet. Road crews on steep sidehills learned that sending all that water over the fill was often worse than collecting it in an inside ditch and releasing it on purpose.",
-      "verified": "The Forest Service Trail Construction and Maintenance Notebook (2007) writes the outslope as at least 5 percent, describes knicks and rolling grade dips, prefers dips to waterbars, and marks \"reinforce outlet area if eroded\" on the drain figure. Forest Service road guidance describes insloped, outsloped, and crowned templates, with insloping used on steep sideslopes to keep water off the fill. You can check the idea indoors with a tilted tray, and in the field after rain: does the water leave across the edge, and does the outlet hold?",
-      "wrong": "Kicking a narrow hole through a berm and calling it a drain. The hole plugs. Another miss is treating every path as a waterbar problem, or sending ditch and drain water onto a raw fill slope because that is the downhill side.",
-      "decision": "This decides the cross-slope — outslope off the edge, or inslope into a ditch — and then the drain type for water that still collects, and whether the outlet needs rock or a different release point. The repair is not finished until you can say where the water goes."
+      "discovered": "Road crews on steep sidehills learned that sending all the surface water over a fill often cut the slope, and that collecting it in an inside ditch only worked if the ditch had planned relief and someone kept it open. Trail crews learned that a proud bar filled with sediment and became a hurdle people walked around, while a smooth dip in the grade kept users on the tread and kept working with less fuss. Outlets that dumped a hard stream onto loose ground, especially fill, cut a gully.",
+      "verified": "Forest Service road guidance describes insloped, outsloped, and crowned templates, with insloping used on steep sideslopes to keep water off the fill, plus frequent ditch-relief culverts or lead-out turnouts and regular maintenance of the ditch. The Forest Service Trail Construction and Maintenance Notebook (2007) treats grade reversals and rolling dips as unobtrusive drains with nothing to rot, prefers them to waterbars, and marks \"reinforce outlet area if eroded\" on the drain figure. The same notebook's outslope of at least 5 percent is a gentle cross-slope, which is why it can also be described as barely detectable underfoot. You can check the choices on a sketch: where does the water go, does the ditch have relief, and does the outlet land on stable ground?",
+      "wrong": "Insloping a road and leaving a long ditch with no relief. Treating a waterbar as the first tool on a grade that could hold a dip. Dumping ditch or drain water onto a raw fill slope because that is the downhill side.",
+      "decision": "This decides the cross-slope — outslope off the edge, or inslope into a ditch that you will actually relieve and maintain — then dip versus bar, and whether the outlet needs rock or a different release point. The work is not finished until you can say where the water goes."
     },
     "fieldChecks": [
       {
-        "id": "name-the-cross-slope",
-        "label": "I can point to whether a sketched tread is outsloped, insloped to a ditch, or trapped by a berm."
+        "id": "name-inslope-tradeoff",
+        "label": "I can say when an inslope plus a ditch is the better choice than an outslope, and that the ditch still needs relief and maintenance."
       },
       {
         "id": "name-the-outlet",
-        "label": "I can say where the leaving water would go, and whether that outlet would cut a fill slope or need armor."
+        "label": "I can point to a safe outlet on a sketch — dispersed or armored, and not on a fill slope."
       }
     ],
     "tryThis": {
-      "title": "Sketch or tilt one tread edge",
+      "title": "Sketch the ditch, the dip, and the outlet",
       "minutes": 8,
       "steps": [
-        "Use a cutting board, tray, or a sketched cross-section as a short piece of tread. Prop the uphill edge so the fall across is about 1 in 20 — about 5 percent. Pour a spoon of water, or imagine a rain, and notice whether it sheets off the downhill edge or turns down the \"trail.\"",
-        "Add a small ridge of paper, clay, or a folded card on the outer edge, as a berm. Watch the water turn and run down the middle. Then sketch the same grade as an inslope into an uphill ditch, the way a steep sidehill road is often built, and mark a place for that ditch water to leave without landing on a fill slope.",
-        "On the sketch, mark a knick for a puddle on a flatter bit, and write one line about the outlet: whether the ground below would disperse the flow or would need rock."
+        "Sketch two cross-sections of the same steep sidehill: one outsloped over a fill, and one insloped into an uphill ditch. Mark where each would send water in a hard rain. On the insloped sketch, add relief culverts or turnouts so the ditch is not one long, unbroken flume.",
+        "On a long-grade profile, sketch a rolling dip — a sag, a short rise, then a return to the descent — and a waterbar standing proud of the tread. Write one line about which one a walker or a rider would notice, and which one has a part that can rot, clog, or be walked around.",
+        "Mark both outlets. Circle any that dump onto a fill slope. Note where you would disperse the flow or add rock armor."
       ]
     },
     "quiz": [
       {
         "kind": "choice",
-        "question": "About how much outslope lets water sheet off a typical trail tread?",
+        "question": "When is an inslope into an inside ditch often the right choice?",
         "options": [
-          "About 5 percent, or about a 1-in-20 fall across the tread",
-          "About 20 percent, steep enough to feel like a banked turn",
-          "Dead level, so rain can soak in",
-          "Always insloped toward the hill, even on a simple footpath"
+          "On every footpath, because a trail should never be outsloped",
+          "Only on flat ground where water already ponds",
+          "On a steep sidehill road, or where outsloping would cut the fill slope",
+          "Whenever you want to skip ditch maintenance"
         ],
-        "answer": 0,
-        "explanation": "The Forest Service trail notebook tells you to outslope the tread at least 5 percent so water sheets across and off the downhill edge. That is about a 1-in-20 cross slope, not a steep bank and not a level trough."
-      },
-      {
-        "kind": "choice",
-        "question": "Why is a steep sidehill road often insloped into an inside ditch?",
-        "options": [
-          "To send surface water to the uphill ditch and away from the fill slope",
-          "So the fill slope can be watered on purpose",
-          "Because a trail tread should never be outsloped",
-          "To hold a puddle on the traveled way until it soaks in"
-        ],
-        "answer": 0,
-        "explanation": "An inslope drains the surface toward the cut and the inside ditch, which keeps concentrated flow off the downhill fill. The ditch still needs a planned outlet onto ground that can take the water."
+        "answer": 2,
+        "explanation": "An inslope sends surface water to the uphill cut and the inside ditch, which keeps concentrated flow off the downhill fill. It is a common choice on steep sidehill roads, not a reason to abandon outslope on ordinary trail tread."
       },
       {
         "kind": "truefalse",
-        "question": "A knick is a subtle, shaved drain in a flatter puddled bit of tread, and it needs lower ground beside it so the water can leave.",
+        "question": "Once a road is insloped into a ditch, the water can stay in that ditch for the whole grade with no relief culverts, turnouts, or extra maintenance.",
         "options": [
           "True",
           "False"
         ],
-        "answer": 0,
-        "explanation": "A knick is a smooth semicircle about 10 feet long, outsloped more steeply in the middle, and meant to be barely noticeable. Without lower ground next to it, the water has nowhere to go."
+        "answer": 1,
+        "explanation": "An inslope concentrates the whole surface into one ditch, so the ditch needs frequent relief culverts or turnouts and regular maintenance. If those stay closed or too far apart, the water ponds or cuts out."
+      },
+      {
+        "kind": "choice",
+        "question": "Why does a built-in grade reversal or rolling dip usually last longer, and treat users better, than a waterbar?",
+        "options": [
+          "It is installed at 45 degrees and stands proud of the tread",
+          "It is the standard fix on grades steeper than about 20 percent",
+          "It is meant to dump water onto the fill slope",
+          "There is nothing to rot or stand as a hurdle, so people can walk or ride through it"
+        ],
+        "answer": 3,
+        "explanation": "A smooth dip is part of the trail grade. Nothing has to rot or be kicked loose, and users can stay on the tread. A bar that turns water often fills with sediment and becomes a hurdle people walk around, or a slippery face for a wheel."
       },
       {
         "kind": "write_self_check",
-        "prompt": "After a rain you find puddles on the tread, a rut down the center, a ridge of soil on the outer edge, and a small gully just below an old drain. In a few sentences, say what those signs mean and where the leaving water ought to go.",
+        "prompt": "You are looking at a steep sidehill road on a loose fill, and a long trail grade just below it. In a few sentences, say when you would inslope the road into a ditch and what that ditch would need, why you would prefer a rolling dip to a waterbar on the trail, and where the leaving water may and may not go.",
         "keyPoints": [
-          "Puddles and a center rut mean water could not leave across the edge. The ridge on the outer edge is a berm that turned the water down the tread.",
-          "The gully below the drain means the outlet concentrated flow onto ground that could not take it.",
-          "Open a path off the edge — a restored outslope, a knick, or a grade reversal — and send the water onto stable ground. Disperse it, and armor the outlet if it is already cutting. Do not dump it onto a raw fill slope."
+          "Inslope the road into an inside ditch when you need to keep water off the fill. The ditch concentrates flow, so it needs relief culverts or turnouts and regular maintenance.",
+          "A grade reversal or rolling dip lasts longer than a waterbar because there is nothing to rot or stand as a hurdle. Users can walk or ride through a smooth dip without stepping around it.",
+          "Disperse the outlet on stable ground, and armor it if it is already cutting. Never dump the leaving water onto a fill slope."
         ],
-        "hint": "Read the four signs in order: trapped water, the path it cut, the dam that caused it, and the damage at the outlet.",
-        "atom": "getting-water-off-the-edge.say-signs-and-outlet"
+        "hint": "Start with the fill, then the drain that people have to use, then the outlet.",
+        "atom": "getting-water-off-the-edge.say-inslope-dip-outlet"
       }
     ],
     "resources": [
       {
-        "title": "USFS Trail Construction and Maintenance Notebook — outslope and berms",
+        "title": "USFS Trail Construction and Maintenance Notebook — outslope",
         "url": "https://www.fs.usda.gov/eng/pubs/htmlpubs/htm07232806/page09.htm",
-        "note": "Supports outsloping the tread at least 5 percent so water sheets off, and removing berm material that collects at the outside edge."
+        "note": "Supports the reconciling figure: the tread should be outsloped at least 5 percent."
       },
       {
         "title": "USFS Trail Construction and Maintenance Notebook — surface water control",
         "url": "https://www.fs.usda.gov/eng/pubs/htmlpubs/htm07232806/page06.htm",
-        "note": "Supports knicks (about 10 feet long, about 15 percent outslope in the center), grade reversals, rolling grade dips on steeper runs, and preferring dips or knicks over waterbars. Also supports armored or reinforced dips and watching the drain for sediment and erosion."
+        "note": "Supports grade reversals and rolling grade dips as unobtrusive, low-maintenance drains with nothing to rot or be dislodged; preferring dips to waterbars; travelers walking around a proud bar and widening the trail; and cyclists sliding on a slippery bar face. Also supports armored or reinforced dips and not sending drain water into a live stream."
       },
       {
         "title": "USFS Trail Construction and Maintenance Notebook, 2007 edition (PDF) — outlet reinforcement",
@@ -109,12 +108,12 @@
       {
         "title": "USFS — Traveled Way Surface Shape",
         "url": "https://www.fs.usda.gov/biology/nsaec/assets/traveledwaysurfaceshape.pdf",
-        "note": "Supports insloped roads draining to the backslope and inside ditch, away from fill, and outsloped roads dispersing water on the downhill side."
+        "note": "Supports insloped roads draining to the backslope and inside ditch, away from fill; release by a relief culvert or leadout ditch; and the extra maintenance that ditch and ditch-relief structures need."
       },
       {
         "title": "USFS — Environmentally Sensitive Road Maintenance Practices for Dirt and Gravel Roads",
         "url": "https://www.fs.usda.gov/t-d/pubs/pdf/11771802.pdf",
-        "note": "Supports insloping toward the inside ditch on steep sideslopes, and using that shape where outsloping would erode the fillslope."
+        "note": "Supports insloping toward the inside ditch on steep sideslopes, and where outsloping would erode the fillslope. Also supports more frequent ditch-relief culverts, turnouts (lead-outs) as ditch outlets, and using this shape on roads that receive frequent maintenance."
       }
     ]
   },
@@ -189,12 +188,12 @@
         "kind": "choice",
         "question": "Where should a mulch ring sit?",
         "options": [
-          "Near but not touching the trunk, and out toward the drip line if you can",
           "Only in a tight cone against the bark",
+          "Near but not touching the trunk, and out toward the drip line if you can",
           "Only past the drip line, never under the canopy",
           "Up in the branches, as long as the ground stays bare"
         ],
-        "answer": 0,
+        "answer": 1,
         "explanation": "Feeding roots commonly run out near the canopy edge, close to the surface. ISA says extend to the drip line if practical, and keep mulch off the trunk."
       },
       {
@@ -281,12 +280,12 @@
         "kind": "choice",
         "question": "Why is a rectangular joist set on edge instead of laid flat?",
         "options": [
-          "Because stiffness scales with depth cubed, so the taller way is much stiffer",
           "Because the wider way is always stronger, and on edge is wider",
           "Because nails will not hold if the wide face is up",
-          "Because span tables only work when the board is flat"
+          "Because span tables only work when the board is flat",
+          "Because stiffness scales with depth cubed, so the taller way is much stiffer"
         ],
-        "answer": 0,
+        "answer": 3,
         "explanation": "For a rectangle, the area moment of inertia is width times depth cubed, over twelve. Standing the joist on edge makes the depth the large dimension, which raises stiffness far more than adding the same amount of width."
       },
       {
@@ -303,12 +302,12 @@
         "kind": "choice",
         "question": "What is the difference between a simply supported span and a cantilever?",
         "options": [
-          "A simple span is held at both ends. A cantilever is fixed at one end and free at the other.",
           "A cantilever is held at both ends, and a simple span has no supports.",
           "They are two names for the same support condition.",
+          "A simple span is held at both ends. A cantilever is fixed at one end and free at the other.",
           "A simple span can only carry a point load, and a cantilever can only carry a uniform load."
         ],
-        "answer": 0,
+        "answer": 2,
         "explanation": "A simply supported beam rests on a support at each end. A cantilever is built-in at one end and hangs free at the other, and it sags more for the same length and size."
       },
       {
@@ -316,8 +315,7 @@
         "prompt": "You have a leftover board and a gap between two supports that is longer than the short demo you just tried. In a few sentences, explain why the longer, flatter placement would sag much more, and what you would need before that board could carry people.",
         "keyPoints": [
           "Sag grows very fast with span — with the fourth power under a uniform load on a simple span — and a board laid flat is much less stiff than the same board on edge, because stiffness scales with depth cubed.",
-          "A leftover length is not a design. If the member will carry people, on a deck, loft, or footbridge, you need a span table from the governing code or the manufacturer, and a licensed engineer or the building department.",
-          "This lesson gives no load rating and no code sign-off."
+          "A leftover length is not a design. If the member will carry people, on a deck, loft, or footbridge, you need a span table from the governing code or the manufacturer, and a licensed engineer or the building department. This lesson gives no load rating and no code sign-off."
         ],
         "hint": "Compare depth versus width first, then length, then who is allowed to sign off a real structure.",
         "atom": "why-span-and-depth-matter.say-sag-and-limit"
@@ -366,13 +364,13 @@
       "Battery nameplate watt-hours must be larger than the useful pile. You cannot use the whole sticker every day if you want many batteries to last.",
       "This is paper planning, not wiring, and not a permitted design."
     ],
-    "content": "Before you buy a panel or a battery, write the day's energy on paper. The number that matters is watt-hours, not the watt rating printed on a panel. A 100-watt panel is a power rating under strong, test-condition sun. It is not a promise of 100 watt-hours in every hour of daylight.\n\nAn off-grid, or stand-alone, kit stores leftover solar energy in a battery for night and dim hours. This lesson is a first energy budget for that kind of kit. It is not building wiring, not a grid-tie design, and not a permit package. Mains work, a tie to the utility, and any install that needs a permit belong to a licensed electrician or a qualified installer. This page does not claim code compliance.\n\nBatteries can cause fires and burns. Low-voltage DC can still arc and heat a thin wire. Keep this work on paper. Do not land live conductors as part of this lesson.\n\n## What you do\n\nList each thing you want to run. Write its watts and how many hours you would run it in a day. Multiply. Add the lines. That sum is watt-hours per day. A 20-watt lamp for four hours is 80 watt-hours. A 10-watt radio for six hours is 60 watt-hours. Together that is 140 watt-hours for the day. If you skip this list, you are guessing.\n\nNext, find how much sun your place actually gets. The PVWatts calculator reports average solar radiation for a site, month by month. That daily figure, in kilowatt-hours per square meter, is the same number people call peak sun hours. One peak sun hour is one hour of sun at 1 kilowatt per square meter, which is 1 kilowatt-hour per square meter. Use the month you care about, often the lowest month, not only the yearly average. PVWatts also warns that a real month can land well off the typical-year figure.\n\nNot every watt-hour the panel makes reaches the load. Dust, wiring, a controller, temperature, and charging a battery all take a cut. PVWatts uses a default 14 percent system loss for things like soiling and wiring, and it treats inverter efficiency as a separate 96 percent. That is a grid-tied style estimate. A stand-alone kit with a battery usually loses more. For a first paper number, use a remaining factor of **0.70**, meaning you keep about 70 percent. That is a conservative indoor estimate, not a purchase order and not a PVWatts default.\n\nThe rough panel size in watts is the day's watt-hours divided by peak sun hours times 0.70. With 140 watt-hours, 4 peak sun hours, and 0.70 remaining: 140 divided by 2.8 is 50 watts. If a dim month has only 3 peak sun hours, the same day wants about 67 watts. Write both.\n\nThen size the battery by useful energy, not by the sticker alone. Storage is also measured in watt-hours. You cannot fully discharge a lead-acid battery if you want it to last, so the bank has to be larger than the useful pile. Some deep-cycle batteries are described as using about 80 percent of their capacity many times. Follow the manufacturer's allowed depth of discharge. For one day of storage at that 80 percent margin, 140 useful watt-hours wants about 175 watt-hours on the nameplate (140 divided by 0.80). If you want two days without sun, double it. A common planning range for stand-alone banks is one to three days of load. More days means a bigger, heavier, more expensive bank.\n\nThis budget tells you whether the loads even fit a small kit. A heater or a saw will blow the number up fast. If the paper result looks like house wiring, stop and talk to a licensed electrician. Keep batteries away from living space and from things that can burn, in a ventilated place, because they can give off gases and they can start a fire.",
+    "content": "Before you buy a panel or a battery, write the day's energy on paper. The number that matters is watt-hours, not the watt rating printed on a panel. A 100-watt panel is a power rating under strong, test-condition sun. It is not a promise of 100 watt-hours in every hour of daylight.\n\nAn off-grid, or stand-alone, kit stores leftover solar energy in a battery for night and dim hours. This lesson is a first energy budget for that kind of kit. It is not building wiring, not a grid-tie design, and not a permit package. Mains work, a tie to the utility, and any install that needs a permit belong to a licensed electrician or a qualified installer. This page does not claim code compliance.\n\nBatteries can cause fires and burns. Low-voltage DC can still arc and heat a thin wire. Keep this work on paper. Do not land live conductors as part of this lesson.\n\n## What you do\n\nList each thing you want to run. Write its watts and how many hours you would run it in a day. Multiply. Add the lines. That sum is watt-hours per day. A 20-watt lamp for four hours is 80 watt-hours. A 10-watt radio for six hours is 60 watt-hours. Together that is 140 watt-hours for the day. If you skip this list, you are guessing.\n\nNext, find how much sun your place actually gets. The PVWatts calculator reports average solar radiation for a site, month by month. That daily figure, in kilowatt-hours per square meter, is the same number people call peak sun hours. One peak sun hour is one hour of sun at 1 kilowatt per square meter, which is 1 kilowatt-hour per square meter. Use the month you care about, often the lowest month, not only the yearly average. PVWatts also warns that a real month can land well off the typical-year figure.\n\nNot every watt-hour the panel makes reaches the load. Dust, wiring, a controller, temperature, and charging a battery all take a cut. PVWatts uses a default 14 percent system loss for things like soiling and wiring, and it treats inverter efficiency as a separate 96 percent. That is a grid-tied style estimate. A stand-alone kit with a battery usually loses more. For a first paper number, use a remaining factor of **0.70**, meaning you keep about 70 percent. That is a conservative indoor estimate, not a purchase order and not a PVWatts default.\n\nThe rough panel size in watts is the day's watt-hours divided by peak sun hours times 0.70. With 140 watt-hours, 4 peak sun hours, and 0.70 remaining: 140 divided by 2.8 is 50 watts. If a dim month has only 3 peak sun hours, the same day wants about 67 watts. Write both.\n\nThen size the battery by useful energy, not by the sticker alone. Storage is also measured in watt-hours. You cannot fully discharge a lead-acid battery if you want it to last, so the bank has to be larger than the useful pile. A common planning rule is to use only about half of a lead-acid battery. Lithium iron phosphate (LiFePO4) batteries are usually rated to use about 80 percent. Those are rough planning numbers, so follow the manufacturer's allowed depth of discharge. For one day of storage, 140 useful watt-hours wants about 280 watt-hours of lead-acid on the nameplate (140 divided by 0.50), or about 175 watt-hours of LiFePO4 (140 divided by 0.80). If you want two days without sun, double it. A common planning range for stand-alone banks is one to three days of load. More days means a bigger, heavier, more expensive bank.\n\nThis budget tells you whether the loads even fit a small kit. A heater or a saw will blow the number up fast. If the paper result looks like house wiring, stop and talk to a licensed electrician. Keep batteries away from living space and from things that can burn, in a ventilated place, because they can give off gases and they can start a fire.",
     "illustrations": [],
     "videos": [],
     "interactiveElements": [],
     "howWeKnow": {
       "discovered": "People learned to size a stand-alone kit from the loads, not from a panel's watt label. DOE and NREL consumer guides describe an off-grid system as a panel, a controller, and a battery that stores unused energy for night. The first practical step in the DOE battery fact sheet is multiplying appliance watts by hours of use.",
-      "verified": "Watt-hours are watts times hours. The DOE battery fact sheet uses that arithmetic (1,000 watt-hours a day at 24 volts is 42 amp-hours of useful storage) and states that you cannot fully discharge lead-acid batteries, so the installed bank is larger than the useful pile. PVWatts publishes site solar radiation and a default 14 percent system loss, with inverter efficiency separate, and it warns that a given month can vary by about ±30 percent from the typical-year value. The Small Wind Guidebook notes that some deep-cycle batteries can use about 80 percent of capacity many times, and that stand-alone banks are often sized for one to three days. The arithmetic in this lesson was checked by hand: 20×4+10×6=140; 140/(4×0.70)=50; 140/0.80=175; 24×4+18×4=168; 168/(4×0.70)=60; 168/0.80=210; 140/(3×0.70) is about 67.",
+      "verified": "Watt-hours are watts times hours. The DOE battery fact sheet uses that arithmetic (1,000 watt-hours a day at 24 volts is 42 amp-hours of useful storage) and states that you cannot fully discharge lead-acid batteries, so the installed bank is larger than the useful pile. PVWatts publishes site solar radiation and a default 14 percent system loss, with inverter efficiency separate, and it warns that a given month can vary by about ±30 percent from the typical-year value. Using about half of a lead-acid bank matches the existing shelf lesson and the DOE point that lead-acid cannot be fully discharged; about 80 percent for LiFePO4 is a planning figure, and the manufacturer's rating governs. The Small Wind Guidebook notes that some deep-cycle batteries can use about 80 percent of capacity many times, and that stand-alone banks are often sized for one to three days. The arithmetic in this lesson was checked by hand: 20×4+10×6=140; 140/(4×0.70)=50; 140/0.50=280; 140/0.80=175; 24×4+18×4=168; 168/(4×0.70)=60; 168/0.80=210; 140/(3×0.70) is about 67.",
       "wrong": "Buying a panel by its watt rating before listing loads. Treating nameplate battery watt-hours as fully usable every day. Using only a sunny yearly average for a winter month. Treating this paper budget as a permitted house or grid-tie design, or as a wiring job.",
       "decision": "This decides whether a light-and-radio day fits a small kit, or whether the load is really a building job for a licensed electrician. It also decides how much battery you are asking for once you leave a depth-of-discharge margin."
     },
@@ -392,7 +390,7 @@
       "steps": [
         "On paper, list two or three things you might run away from the grid, with watts and hours. Multiply and add. That sum is watt-hours for the day.",
         "Pick a solar-radiation number for a month you care about. Use a PVWatts figure for your place if you have one, or use 4 kilowatt-hours per square meter per day as a worked stand-in, not a promise for your site. Divide the day's watt-hours by that number times 0.70. The result is a rough panel size in watts.",
-        "Divide the same day's watt-hours by the fraction of the battery you are willing to use, for example 0.80. That is a one-day nameplate in watt-hours. If you want two days without sun, double it."
+        "Divide the same day's watt-hours by the fraction of the battery you are willing to use: about 0.50 for lead-acid or about 0.80 for LiFePO4. That is a one-day nameplate in watt-hours. If you want two days without sun, double it."
       ]
     },
     "quiz": [
@@ -400,12 +398,12 @@
         "kind": "choice",
         "question": "What is the first number you should write in a daily energy budget?",
         "options": [
-          "Watt-hours for the day, from watts times hours for each load, then added up",
           "The watt rating printed on the panel you hope to buy",
+          "Watt-hours for the day, from watts times hours for each load, then added up",
           "Peak sun hours times twelve",
           "The battery's voltage"
         ],
-        "answer": 0,
+        "answer": 1,
         "explanation": "The day starts with the loads. Watts times hours, added together, is watt-hours per day. A panel rating and a battery voltage cannot tell you that number."
       },
       {
@@ -432,7 +430,7 @@
       },
       {
         "kind": "write_self_check",
-        "prompt": "A lamp is 24 watts for 4 hours and a radio is 18 watts for 4 hours. Use 4 peak sun hours, a 0.70 remaining factor, one day of storage, and count 80 percent of the battery nameplate as usable. Write the three numbers: watt-hours for the day, rough panel watts, and battery nameplate watt-hours. Show the multiplications.",
+        "prompt": "A lamp is 24 watts for 4 hours and a radio is 18 watts for 4 hours. Use 4 peak sun hours, a 0.70 remaining factor, one day of storage, and a LiFePO4 battery where you count 80 percent of the nameplate as usable. Write the three numbers: watt-hours for the day, rough panel watts, and battery nameplate watt-hours. Show the multiplications.",
         "keyPoints": [
           "24 times 4 is 96, and 18 times 4 is 72, so the day is 168 watt-hours.",
           "Panel watts are 168 divided by (4 times 0.70), which is 168 divided by 2.8, or 60 watts.",
@@ -534,12 +532,12 @@
         "kind": "choice",
         "question": "A shop asks you to align its public hours and contact copy. Your locked entry price is $200 flat. Which price line is honest?",
         "options": [
-          "\"$200 flat for the hours and contact cleanup listed above. Paid after you check the work.\"",
           "\"Starting at $99, and we will see once we get in.\"",
           "\"$200 today only — the price goes up tomorrow.\"",
+          "\"$200 flat for the hours and contact cleanup listed above. Paid after you check the work.\"",
           "\"$200, which also includes a full site rebuild if you decide later.\""
         ],
-        "answer": 0,
+        "answer": 2,
         "explanation": "The locked entry fee is $200 flat for the named work, paid after the owner checks. A teaser \"starting at\" price, a fake deadline, or a rebuild bundled into the same line is not that offer."
       },
       {
@@ -649,12 +647,12 @@
         "kind": "choice",
         "question": "What does a short JavaScript script do?",
         "options": [
-          "Follows its instructions from the first line to the last",
           "Picks a random line each time",
           "Runs the last line first, then works upward",
-          "Only runs if it is part of a large app"
+          "Only runs if it is part of a large app",
+          "Follows its instructions from the first line to the last"
         ],
-        "answer": 0,
+        "answer": 3,
         "explanation": "The computer starts at the first line and works down. A short script is already a complete list of instructions. It does not need to be a large app."
       },
       {
