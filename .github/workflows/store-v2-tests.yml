@@ -3,6 +3,8 @@ on:
   pull_request:
     paths:
       - "store-v2.js"
+      - "lessons-import.js"
+      - "data/lessons/**"
       - "app.js"
       - "index.html"
       - "tests/**"
@@ -17,5 +19,5 @@ jobs:
       - uses: actions/setup-node@v4
         with:
           node-version: 20
-      - run: node --check app.js && node --check lessons.js && node --check store-v2.js
+      - run: node --check app.js && node --check lessons.js && node --check store-v2.js && node --check lessons-import.js
       - run: node --test tests/*.test.js
