@@ -1,0 +1,337 @@
+{
+  "app": "Steward's Path",
+  "exportedAt": "2026-12-01T20:15:00.000Z",
+  "progress": {
+    "trail-edge-drainage": {
+      "completed": true,
+      "completedAt": "2026-10-20T17:10:00.000Z",
+      "lastViewed": "2026-10-20T17:12:30.000Z",
+      "quizScore": {
+        "correct": 4,
+        "total": 4,
+        "at": "2026-10-20T17:11:10.000Z"
+      },
+      "notes": "Walked the east trail after rain; water sat at the second bend.",
+      "bookmarked": false,
+      "fieldChecks": {
+        "water-exit": "2026-10-20T17:20:00.000Z",
+        "berm-open": "2026-10-20T17:21:00.000Z",
+        "ankle-test": "2026-10-20T17:22:00.000Z",
+        "no-loose-cap": "2026-10-20T17:23:00.000Z"
+      },
+      "tryNotes": "Cleared the outlet with a hand trowel; 15 minutes."
+    },
+    "water-bar-spacing": {
+      "completed": true,
+      "completedAt": "2026-10-21T17:11:00.000Z",
+      "lastViewed": "2026-10-21T17:13:30.000Z",
+      "quizScore": {
+        "correct": 2,
+        "total": 3,
+        "at": "2026-10-21T17:12:10.000Z"
+      },
+      "notes": "",
+      "bookmarked": true,
+      "fieldChecks": {
+        "angle": "2026-10-21T17:20:00.000Z",
+        "anchored": "2026-10-21T17:21:00.000Z",
+        "outlet-open": "2026-10-21T17:22:00.000Z",
+        "too-steep": "2026-10-21T17:23:00.000Z"
+      },
+      "tryNotes": ""
+    },
+    "fence-posts-that-last": {
+      "completed": true,
+      "completedAt": "2026-10-22T17:12:00.000Z",
+      "lastViewed": "2026-10-22T17:14:30.000Z",
+      "quizScore": {
+        "correct": 3,
+        "total": 3,
+        "at": "2026-10-22T17:13:10.000Z"
+      },
+      "notes": "Ask about footing depth for the gate post.",
+      "bookmarked": false,
+      "fieldChecks": {
+        "purpose": "2026-10-22T17:20:00.000Z",
+        "depth": "2026-10-22T17:21:00.000Z",
+        "brace": "2026-10-22T17:22:00.000Z",
+        "ground-line": "2026-10-22T17:23:00.000Z"
+      },
+      "tryNotes": ""
+    },
+    "reading-a-stream": {
+      "completed": true,
+      "completedAt": "2026-10-23T17:13:00.000Z",
+      "lastViewed": "2026-10-23T17:15:30.000Z",
+      "quizScore": {
+        "correct": 2,
+        "total": 3,
+        "at": "2026-10-23T17:14:10.000Z"
+      },
+      "notes": "",
+      "bookmarked": false,
+      "fieldChecks": {
+        "bankfull": "2026-10-23T17:20:00.000Z",
+        "bend": "2026-10-23T17:21:00.000Z",
+        "ford-rules": "2026-10-23T17:22:00.000Z",
+        "turn-around": "2026-10-23T17:23:00.000Z"
+      },
+      "tryNotes": ""
+    },
+    "root-zone-leave-it": {
+      "completed": true,
+      "completedAt": "2026-10-24T17:14:00.000Z",
+      "lastViewed": "2026-10-24T17:16:30.000Z",
+      "quizScore": {
+        "correct": 3,
+        "total": 3,
+        "at": "2026-10-24T17:15:10.000Z"
+      },
+      "notes": "",
+      "bookmarked": false,
+      "fieldChecks": {
+        "drip": "2026-10-24T17:20:00.000Z",
+        "duff": "2026-10-24T17:21:00.000Z",
+        "pile": "2026-10-24T17:22:00.000Z",
+        "flare": "2026-10-24T17:23:00.000Z"
+      },
+      "tryNotes": ""
+    },
+    "short-span-you-can-explain": {
+      "completed": true,
+      "completedAt": "2026-10-25T17:15:00.000Z",
+      "lastViewed": "2026-10-25T17:17:30.000Z",
+      "quizScore": {
+        "correct": 2,
+        "total": 3,
+        "at": "2026-10-25T17:16:10.000Z"
+      },
+      "notes": "",
+      "bookmarked": true,
+      "fieldChecks": {
+        "sentences": "2026-10-25T17:20:00.000Z",
+        "bearing": "2026-10-25T17:21:00.000Z"
+      },
+      "tryNotes": ""
+    },
+    "solar-battery-remote": {
+      "completed": true,
+      "completedAt": "2026-10-26T17:16:00.000Z",
+      "lastViewed": "2026-10-26T17:18:30.000Z",
+      "quizScore": null,
+      "notes": "",
+      "bookmarked": false,
+      "fieldChecks": {
+        "live": "2026-10-26T17:20:00.000Z",
+        "fuse": "2026-10-26T17:21:00.000Z"
+      },
+      "tryNotes": ""
+    },
+    "one-offer-focus": {
+      "completed": false,
+      "completedAt": null,
+      "lastViewed": "2026-10-27T17:19:30.000Z",
+      "quizScore": null,
+      "notes": "",
+      "bookmarked": false,
+      "fieldChecks": {
+        "one-breath": "2026-10-27T17:20:00.000Z",
+        "price": "2026-10-27T17:21:00.000Z"
+      },
+      "tryNotes": ""
+    },
+    "first-useful-script": {
+      "completed": false,
+      "completedAt": null,
+      "lastViewed": "2026-10-28T17:20:30.000Z",
+      "quizScore": null,
+      "notes": "",
+      "bookmarked": false,
+      "fieldChecks": {
+        "four-lines": "2026-10-28T17:20:00.000Z",
+        "offline": "2026-10-28T17:21:00.000Z"
+      },
+      "tryNotes": ""
+    },
+    "fire-wise-yard-edge": {
+      "completed": true,
+      "completedAt": "2026-11-02T18:00:00.000Z",
+      "lastViewed": "2026-11-02T18:00:00.000Z",
+      "quizScore": {
+        "correct": 1,
+        "total": 1,
+        "at": "2026-11-02T17:59:00.000Z"
+      },
+      "notes": "",
+      "bookmarked": false,
+      "fieldChecks": {},
+      "tryNotes": ""
+    }
+  },
+  "lastLessonId": "solar-battery-remote",
+  "importedLessons": [
+    {
+      "id": "fire-wise-yard-edge",
+      "category": "Trees, Plants & Rivers",
+      "title": "A fire-wise yard edge",
+      "level": "beginner",
+      "estimatedMinutes": 10,
+      "content": "## Start with the first five feet\nKeep the ground beside the house bare and tidy.",
+      "keyPoints": [
+        "Clear dry leaves from the first five feet",
+        "Move woodpiles away from walls"
+      ],
+      "quiz": [
+        {
+          "question": "What goes in the first five feet?",
+          "options": [
+            "Bare, tidy ground",
+            "Mulch and a woodpile"
+          ],
+          "answer": 0
+        }
+      ],
+      "resources": [],
+      "addedBy": "teaching-bot",
+      "dateAdded": "2026-11-02"
+    },
+    {
+      "id": "trail-edge-drainage",
+      "category": "Trails, Fences & Bridges",
+      "title": "Building a Durable Trail Edge and Simple Drainage (my edit)",
+      "level": "beginner",
+      "estimatedMinutes": 16,
+      "addedBy": "teaching-bot",
+      "dateAdded": "2026-11-03",
+      "keyPoints": [
+        "Water that stays on the tread fails the edge. Feet only finish the job.",
+        "Outslope should be barely there. If your ankles roll, you went too far.",
+        "A berm on the downhill side is a dam. Open it before you add any soil.",
+        "Do not cap a rut with loose fill. Fix the shape, then pack thin layers."
+      ],
+      "content": "Walk the path as a place water has to leave, not as a line to pretty up. If rain would run down the trail, the edge is already losing.\n\n## What you do\n\nStand on the tread and face downhill, across the trail, not along it. The walking surface should fall a little that way. The Forest Service trail notebook puts the test in the body: the outslope should be barely detectable, and if your ankles roll, there is too much of it. A thumb of fall across a normal footpath is in the neighborhood of a working cross-slope. You are not building a banked turn.\n\nThen look for the dam. Spoil, roots, or a grass ridge on the outer edge hold water on the tread. Water turns and runs down the grade. That cuts a rut. The rut takes the next storm. The edge slumps into the rut. Someone throws loose soil on top. The soil leaves. That is the usual failure, and it is visible in the cupped path in the photo below.\n\nOpen the berm. Restore a slight fall to the downhill side. If the edge has already dropped away, move the tread a little into the hill instead of hanging new fill in the air. Pack what you disturb in thin layers. A boot heel beats a fluffy cap.\n\nIf the backslope is a raw cliff, it will keep feeding the path. Knock the top back when you can. Do not leave the spoil as a new berm.\n\nOn a long grade, outslope alone will not keep water from gaining speed. That is the next lesson: a dip or a bar, with an outlet that is actually lower than the trail. If the trail crosses a seep or the toe of a slide, stop and get a second set of eyes before you cut a bigger bench.",
+      "illustrations": [
+        {
+          "type": "trail-cross-section",
+          "description": "A slice across a bench trail. Uphill is the cut. The tread falls toward the downhill edge so water can sheet off.",
+          "alt": "Cross-section of a bench trail. The tread slopes gently toward the downhill side, with a toggle to show a berm trapping water.",
+          "caption": "Toggle Outslope and Berm failure. The thing to see is whether water can leave, or whether a ridge turns it down the trail."
+        },
+        {
+          "type": "photo",
+          "src": "/field/trail-edge.jpg",
+          "description": "A chaparral bench trail with the tread cupped into a groove. The outer shoulder sits higher than the low line, so water will run along the path.",
+          "alt": "Dirt trail cut into a dry hillside, with a shallow rut along the inner edge and the downhill shoulder higher than the walking line.",
+          "caption": "Look at the low groove and the higher outer edge. That edge is acting as a berm. Water is already choosing the rut."
+        }
+      ],
+      "videos": [
+        {
+          "title": "Addressing erosion: outslope and the berm",
+          "url": "https://www.youtube.com/watch?v=xuxBVf2jJpk",
+          "duration": "6 min — watch the first 2",
+          "watchFor": "The tread sitting lower than the downhill edge, and the sentence about water needing to keep moving across the trail. The later minutes cover dips and bars."
+        }
+      ],
+      "interactiveElements": [
+        {
+          "id": "outslope",
+          "kind": "outslope-visual"
+        }
+      ],
+      "howWeKnow": {
+        "discovered": "Trail crews learned this by watching the same paths fail in the same order: a ridge forms on the outer edge, water turns and runs down the tread, a rut locks in, and fresh soil poured into the rut leaves with the next rain. The cross-section — tread, backslope, downhill edge — is just a way to draw what a walk in the rain already shows.",
+        "verified": "The Forest Service Trail Construction and Maintenance Notebook turned that crew habit into a written test: outslope should be barely visible, and if your ankles roll downhill there is too much of it. The same notebooks, and later erosion work on trails in dry country, keep finding that a berm matters more than a perfect percent. Partial shade on a solar panel is a different lesson. Here, the repeated measurement is simple: after rain, is the soil leaving across the edge, or down the trail?",
+        "wrong": "People add fill on top of a rut, build a steep cross-slope because a drawing said 8 percent, or leave the excavation spoil as a neat ridge. Check after the next rain, not at the end of the work day. If water still has a groove, the shape is wrong no matter how tidy it looked at noon.",
+        "decision": "On a reserve bench, this decides whether you open the outer edge or import a load of soil. Importing soil without changing the shape feeds the next rut. If the lip has already fallen away, the decision flips again: shift the tread into the hill instead of rebuilding a fill that has nowhere to sit."
+      },
+      "fieldChecks": [
+        {
+          "id": "water-exit",
+          "label": "I can point to where rain would leave this tread, not just where it would run downhill."
+        },
+        {
+          "id": "berm-open",
+          "label": "The downhill edge is not a berm. If it was, I opened it."
+        },
+        {
+          "id": "ankle-test",
+          "label": "The cross-slope is barely there. My ankles do not roll."
+        },
+        {
+          "id": "no-loose-cap",
+          "label": "I am not about to throw loose soil on top of a rut."
+        }
+      ],
+      "tryThis": {
+        "title": "Read one bend of tread",
+        "minutes": 8,
+        "steps": [
+          "Pick twenty steps of trail you will actually work.",
+          "After a rain, or with a bottle of water if the day is dry, see whether water sheets off or turns down the path.",
+          "Note the spot where it turns, and whether a berm, a root, or a rut is the cause."
+        ]
+      },
+      "quiz": [
+        {
+          "kind": "choice",
+          "question": "What is the main job of a slight outslope?",
+          "options": [
+            "Sheet water across the trail and off the downhill edge",
+            "Hold water on the tread so it soaks in",
+            "Make the trail steeper down the middle",
+            "Mark the property line"
+          ],
+          "answer": 0,
+          "explanation": "Water that sheets off does not gain speed down the trail. Holding it, or sending it down the middle, is how a rut starts."
+        },
+        {
+          "kind": "truefalse",
+          "question": "A berm of spoil on the downhill edge helps the trail drain.",
+          "options": [
+            "True",
+            "False"
+          ],
+          "answer": 1,
+          "explanation": "A berm is a dam. It forces water to turn and run down the tread."
+        },
+        {
+          "kind": "order",
+          "question": "Put the usual edge failure in the order it happens.",
+          "options": [
+            "A berm or ridge keeps water from leaving",
+            "Water runs down the tread and cuts a rut",
+            "The downhill edge slumps into the rut",
+            "Loose fill is thrown on top and washes off"
+          ],
+          "explanation": "The soil added at the end is not the start of the problem. The water that could not leave is."
+        },
+        {
+          "kind": "spot",
+          "figure": "trail-berm",
+          "question": "What is the problem in this slice?",
+          "options": [
+            "The downhill edge is raised, so water cannot get off the tread",
+            "The backslope is too gentle",
+            "The trail is outsloped and shedding",
+            "The tread is packed too hard"
+          ],
+          "answer": 0,
+          "explanation": "The hump at the outer edge turns water down the length of the trail. Open that ridge."
+        }
+      ],
+      "resources": [
+        {
+          "title": "USFS Trail Construction and Maintenance Notebook — foundation and outslope",
+          "url": "https://www.fs.usda.gov/eng/pubs/htmlpubs/htm00232839/page05.htm",
+          "note": "The field test is in the text: barely detectable, and too much if your ankles roll."
+        }
+      ]
+    },
+    {
+      "title": "Pasted by hand, no id",
+      "category": "Business for Raven Flock",
+      "content": "x"
+    }
+  ]
+}
