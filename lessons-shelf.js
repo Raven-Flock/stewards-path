@@ -21,7 +21,7 @@
   }
 })(typeof globalThis !== "undefined" ? globalThis : this, function () {
   var DATA_URL = "data/lessons/lessons.v1.source.json?v=aacc63f8";
-  var ADDED_URL = "data/lessons/lessons.added.json?v=e3717e58";
+  var ADDED_URL = "data/lessons/lessons.added.json?v=8ec08617";
   var PRACTICE_KINDS = ["choice", "truefalse", "write_self_check"];
   var SELF_MARKS = [["got", "Got it"], ["some", "Got some"], ["again", "Need another look"]];
   var CHECK = '<svg width="12" height="12" viewBox="0 0 12 12" aria-hidden="true" focusable="false"><path d="M2.5 6.2L5 8.7L9.5 3.5" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg>';
@@ -33,7 +33,10 @@
     "one-offer-focus": "biz.offer", "first-useful-script": "code.script",
     "getting-water-off-the-edge": "trail.edge_drainage", "mulch-ring-not-volcano": "plants.rootzone",
     "why-span-and-depth-matter": "civil.span", "daily-energy-budget": "solar.offgrid",
-    "honest-offer-in-and-out": "biz.offer", "script-runs-top-to-bottom": "code.script"
+    "honest-offer-in-and-out": "biz.offer", "script-runs-top-to-bottom": "code.script",
+    "half-rule-and-fall-line": "trail.edge_drainage", "branch-collar-not-flush-cut": "plants.rootzone",
+    "load-path-tributary-area": "civil.span", "series-vs-parallel-paper": "solar.offgrid",
+    "one-more-thing-scope-change": "biz.offer", "script-choices-if-else": "code.script"
   };
   var data = null, lastHead = "", lastLabs = "", lastFoot = "", pendingTab = "labs", marked = {};
 

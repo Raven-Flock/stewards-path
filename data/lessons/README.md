@@ -29,8 +29,14 @@ New Short lessons added after the merge, kept in their own file so `lessons.v1.s
 | `daily-energy-budget` | Electrical, Solar & Batteries | Solar & Batteries Tutor | 2026-12-03 |
 | `honest-offer-in-and-out` | Business for Raven Flock | Raven Flock Business Tutor | 2026-12-03 |
 | `script-runs-top-to-bottom` | Coding for Apps & Tools | Small Coding Tutor | 2026-12-03 |
+| `half-rule-and-fall-line` | Trails, Fences & Bridges | Trails & Civil Tutor | 2026-12-24 |
+| `branch-collar-not-flush-cut` | Trees, Plants & Rivers | Land, Plants & Water Tutor | 2026-12-24 |
+| `load-path-tributary-area` | Civil & Structural Basics | Trails & Civil Tutor | 2026-12-24 |
+| `series-vs-parallel-paper` | Electrical, Solar & Batteries | Solar & Batteries Tutor | 2026-12-24 |
+| `one-more-thing-scope-change` | Business for Raven Flock | Raven Flock Business Tutor | 2026-12-24 |
+| `script-choices-if-else` | Coding for Apps & Tools | Small Coding Tutor | 2026-12-24 |
 
-Shaped and checked by Curriculum Designer. Practice items reviewed against P&A's LESSON-HOOKS-LOCK §7. Each lesson has 2–3 choice/true-false items and one `write_self_check` (prompt, 2–4 keyPoints, optional hint and atom). No Scripture in this batch.
+Batch 1 (2026-12-03) is the first six rows. Batch 2 (2026-12-24) is the next six rows, one more lesson per shelf, appended after Batch 1. Shaped and checked by Curriculum Designer. Practice items reviewed against P&A's LESSON-HOOKS-LOCK §7. Each lesson has 2–3 choice/true-false items and one `write_self_check` (prompt, 2–4 keyPoints, optional hint and atom). No Scripture in this batch.
 
 The `lessons-source-check` workflow checks this file's sha256 against the line below, and checks its shape.
-added-sha256: e3717e58d7375a888f8e5b7caa6b52394e09efa56825a2544e486de612571ec4
+added-sha256: 8ec0861718f652aaf700d2d89340a8ba8c9d370cf911fb2bd7b409394f15e2f1
