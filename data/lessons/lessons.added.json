@@ -716,5 +716,719 @@
         "note": "Supports the warning not to paste code you do not understand into the DevTools console, because that code can steal identity or act as you on the page."
       }
     ]
+  },
+  {
+    "id": "half-rule-and-fall-line",
+    "category": "Trails, Fences & Bridges",
+    "title": "The Half Rule: Keep the Trail Grade Below the Fall Line",
+    "level": "beginner",
+    "estimatedMinutes": 15,
+    "addedBy": "Trails & Civil Tutor",
+    "dateAdded": "2026-12-24",
+    "keyPoints": [
+      "The fall line is the straightest, steepest line down a slope. A contour line joins points of equal elevation, so a path along a contour stays level.",
+      "The half rule says the trail grade should be no more than half the grade of the sideslope it crosses. On a 16 percent sideslope, keep the trail at or below 8 percent.",
+      "When the trail grade climbs past half the sideslope, the tread sits closer to the fall line, and water tends to run down the trail instead of across it and off.",
+      "The 10 percent average guideline is a separate ceiling on overall grade. On steep sideslopes, half the sideslope can still be too steep, so use judgment, soil, and the site.",
+      "Percent grade is rise divided by run, times 100. You can check it on paper or on a topo map before anyone cuts a trail."
+    ],
+    "content": "Before you shape the tread or place a drain, the line of the trail decides a lot of what water will do. This lesson is about that line: how steep the trail climbs compared with how steep the hillside is.\n\nThree directions matter. The **fall line** is the straightest line down a slope, the way a dropped ball would roll. The **sideslope** is the hillside itself, and its grade is measured along that fall line. A **contour** runs across the slope at one elevation. On a topographic map, contour lines join points of equal elevation, so a route that follows a contour neither climbs nor drops.\n\nA trail that climbs straight up the fall line has the same grade as the hillside. Water landing on that tread finds the trail is the easiest way down. It runs along the tread, gathers speed, and cuts ruts. The trail starts to act like a small creek bed. A trail that crosses the slope at a gentle angle gives water a shorter, easier way off the side.\n\n## What you do\n\nUse the **half rule**. The Forest Service trail notebook, drawing on IMBA's Trail Solutions (2004), says the trail grade should be no more than half the sideslope grade. IMBA states it the same way: a trail's grade should never exceed half the grade of the sideslope it is on. If the trail is steeper than that, it is a fall-line trail, and fall-line trails let water funnel down, causing erosion and ruts.\n\nThe notebook's own example is a gentle hill. On a 6 percent sideslope, the trail grade should be no more than 3 percent. The same arithmetic scales up. On a 16 percent sideslope, half is 8 percent. On a 20 percent sideslope, half is 10 percent. On a 12 percent sideslope, half is 6 percent.\n\n**Percent grade** is the rise divided by the run, times 100. A rise of 8 feet over a run of 100 feet is 8 percent. A rise of 4 feet over 50 feet is also 8 percent. Keep rise and run in the same units, and count elevation change as a positive number whether the trail goes up or down.\n\nThe half rule is not the only ceiling. The notebook's **10 percent guideline** says that when you plot a trail on a topographic map, you keep the grade of each uphill and downhill section less than 10 percent. IMBA's 10 percent average guideline says keeping overall trail grades at or below 10 percent keeps the trail maintainable across virtually all soil types. IMBA also ties maximum grade to soil: up to 15 percent on rocky, durable soil, up to 10 percent on loamy, mixed soil, and up to 5 percent on sandy, fragile soil.\n\nSo check both. On a gentle sideslope, the half rule is usually the tighter limit. On a steep sideslope, half the sideslope can be steeper than 10 percent. The notebook says that as sideslopes get steeper, trails designed with the half rule can be too steep, and to use judgment and knowledge of the area. A 30 percent sideslope would allow 15 percent by the half rule alone, but that is above the 10 percent guideline, and sandy soil would call for less still. Rain and use matter too. The lower of the limits that fit the site is the one to plan toward.\n\nOn a topo map, closely spaced contours mean a steep slope. A line drawn square across the contours follows the fall line. A line drawn along one contour stays level. A trail that climbs crosses the contours at an angle. To estimate grade, divide the elevation gained between contours by the map distance along the trail, using the map scale, then multiply by 100.\n\nGrade is only the start of drainage. How the tread is shaped across its width, and how a long grade is broken up, are covered in the earlier lessons on this shelf.",
+    "illustrations": [],
+    "videos": [],
+    "interactiveElements": [],
+    "howWeKnow": {
+      "discovered": "Trail crews kept repairing ruts on paths that climbed straight up hillsides. Water used those treads as the easy way down. Routes that crossed the slope at a gentle grade shed water to the side instead. The half rule, from IMBA's Trail Solutions (2004) and repeated in the Forest Service notebook, turned that observation into a grade limit tied to the sideslope.",
+      "verified": "The Forest Service Trail Construction and Maintenance Notebook (2007) states the half rule, gives the 6 percent sideslope and 3 percent trail example, and says fall-line trails let water funnel down, causing erosion and ruts. It also gives the 10 percent guideline for plotting grades on a topographic map, and defines percent grade as rise over run times 100. IMBA's Trail Conservation and Drainage page defines the fall line, states the half rule, gives the 10 percent average guideline, and lists maximum grades by soil type. USGS describes contour lines as joining points of equal elevation. The arithmetic in this lesson was checked: half of 6, 12, 16, 20, and 30 is 3, 6, 8, 10, and 15; 8 feet over 100 feet and 4 feet over 50 feet are both 8 percent; 12 feet over 100 feet is 12 percent.",
+      "wrong": "Treating the half rule as permission to build at half of a very steep sideslope. Ignoring soil, rain, and use. Measuring the sideslope along the trail instead of along the fall line. Mixing up percent and degrees.",
+      "decision": "This decides the angle a trail climbs across a hillside, before tread shape or drains are chosen. If the planned grade is steeper than half the sideslope, or steeper than the 10 percent guideline or the soil allows, the line needs a gentler climb, a longer route, or a different alignment."
+    },
+    "fieldChecks": [
+      {
+        "id": "half-of-sideslope",
+        "label": "From a sketch or a topo map, I can name the fall line and say what trail grade the half rule allows on that sideslope."
+      },
+      {
+        "id": "both-limits",
+        "label": "I can say why a trail that meets the half rule on a steep sideslope may still be too steep under the 10 percent guideline."
+      }
+    ],
+    "tryThis": {
+      "title": "Check the half rule on paper",
+      "minutes": 8,
+      "steps": [
+        "Draw several parallel lines and label them as contours. Draw one line square across them and label it the fall line. Draw a second line along one contour and label it level. Draw a third line that climbs across the contours at a slant and label it the trail.",
+        "A hillside has a 16 percent sideslope. Write the half-rule limit. Then compute the grade of a trail that rises 8 feet in 100 feet, and of one that rises 12 feet in 100 feet. Mark which one stays within the half rule.",
+        "A second hillside has a 30 percent sideslope. Write half of that sideslope, then compare it with the 10 percent guideline. Write one sentence on why the half rule alone is not enough there, and how sandy soil would change the answer."
+      ]
+    },
+    "quiz": [
+      {
+        "kind": "choice",
+        "question": "A trail crosses a hillside with a 16 percent sideslope. Under the half rule, what is the steepest trail grade to plan for?",
+        "options": [
+          "8 percent, half the sideslope",
+          "32 percent, twice the sideslope",
+          "16 percent, the same as the sideslope",
+          "4 percent, a quarter of the sideslope"
+        ],
+        "answer": 0,
+        "explanation": "The half rule keeps the trail grade at or below half the sideslope grade. Half of 16 percent is 8 percent. A trail that climbs at the sideslope grade is running on the fall line."
+      },
+      {
+        "kind": "truefalse",
+        "question": "Keeping a trail grade at or below half the sideslope grade helps water move across the tread instead of funneling down it.",
+        "options": [
+          "True",
+          "False"
+        ],
+        "answer": 0,
+        "explanation": "On a fall-line trail, the tread is the easiest way downhill, so water tends to run down the trail and cut ruts. The half rule keeps the trail grade low enough that water is more likely to move across the tread and off."
+      },
+      {
+        "kind": "choice",
+        "question": "A trail on a 30 percent sideslope is planned at 15 percent, which meets the half rule. What else should you check?",
+        "options": [
+          "Nothing else, because meeting the half rule always means the grade is sustainable.",
+          "The 10 percent guideline, and the soil, because half of a steep sideslope can still be too steep.",
+          "Only the spacing of water bars, because drains set the grade limit on a steep sideslope.",
+          "Only the average grade of the whole trail, because one steep section does not change erosion."
+        ],
+        "answer": 1,
+        "explanation": "Half of 30 percent is 15 percent, but the Forest Service notebook says that on steeper sideslopes a half-rule grade can be too steep. The 10 percent guideline, and lower limits on fragile soil, still apply."
+      },
+      {
+        "kind": "write_self_check",
+        "prompt": "A planned trail crosses a 20 percent sideslope and would climb 12 feet over 100 feet of trail. In a few sentences, say what the fall line is, whether this trail meets the half rule, and what other grade limit you would check.",
+        "keyPoints": [
+          "The fall line is the straightest line down the slope. A trail that follows it lets water run down the tread and cut ruts.",
+          "The half rule limits trail grade to half the sideslope. Half of 20 percent is 10 percent. A climb of 12 feet in 100 feet is 12 percent, so this trail is steeper than the half rule allows.",
+          "Also check the 10 percent guideline for overall grade, and the soil. On sandy or fragile soil, IMBA puts the maximum grade lower, at up to 5 percent."
+        ],
+        "hint": "Find half the sideslope first, then turn the rise and run into a percent.",
+        "atom": "half-rule-and-fall-line.say-half-rule"
+      }
+    ],
+    "resources": [
+      {
+        "title": "USFS Trail Construction and Maintenance Notebook, 2007 edition (PDF)",
+        "url": "https://www.fs.usda.gov/t-d/pubs/pdfpubs/pdf07232806/pdf07232806dpi72.pdf",
+        "note": "Supports the half rule (trail grade no more than half the sideslope grade; 6 percent sideslope means no more than 3 percent; steeper is a fall-line trail), that fall-line trails let water funnel down and cause erosion and ruts, that half-rule grades can be too steep on steeper sideslopes, the 10 percent guideline when plotting on a topographic map, and percent grade as rise divided by run times 100."
+      },
+      {
+        "title": "IMBA — Trail Conservation and Drainage",
+        "url": "https://www.imba.com/resource/trail-conservation-and-drainage",
+        "note": "Supports the fall line as the straightest line down a slope, the half rule (trail grade should never exceed half the sideslope grade), water using the tread when the trail grade is closer to the fall line, the 10 percent average guideline, and maximum grades by soil type (rocky up to 15 percent, loamy up to 10 percent, sandy up to 5 percent)."
+      },
+      {
+        "title": "USGS — What is a topographic map?",
+        "url": "https://www.usgs.gov/faqs/what-a-topographic-map",
+        "note": "Supports contour lines as lines connecting points of equal elevation, and that contours show the steepness of slopes."
+      }
+    ]
+  },
+  {
+    "id": "branch-collar-not-flush-cut",
+    "category": "Trees, Plants & Rivers",
+    "title": "Cut Outside the Branch Collar, Not Flush",
+    "level": "intermediate",
+    "estimatedMinutes": 15,
+    "addedBy": "Land, Plants & Water Tutor",
+    "dateAdded": "2026-12-24",
+    "keyPoints": [
+      "A proper removal cut starts just outside the branch bark ridge and angles down outside the branch collar, so only branch tissue is removed.",
+      "A flush cut goes inside the ridge or collar and injures stem tissue. A stub cut stops too far out, and the leftover branch tissue dies.",
+      "To shorten a limb, a reduction cut goes back to a side branch at least one-third the diameter of the stem being cut. Topping cuts between branches and leaves stubs.",
+      "A tree does not heal a wound the way skin heals. It walls the injured wood off, and the branch collar holds the branch's own protective zone.",
+      "This is paper and diagram theory, not a cue to climb or cut. Large limbs, work above the ground, chainsaws, and anything near power lines belong with an ISA-certified arborist, and the utility company for power lines."
+    ],
+    "content": "A branch does not join the trunk like a peg in a hole. Look at the union where a branch meets the trunk or a larger stem. On top, a ridge of bark usually runs along the angle where branch and stem press together. That is the **branch bark ridge**. On the underside, the stem often swells into a shoulder around the base of the branch. That is the **branch collar**. At the union, branch tissue and stem tissue stay separate, even though they sit side by side. That separation is why the cut can take the branch and leave the stem alone.\n\n## What you do\n\nThe ridge and the collar are the landmarks for a **removal cut**, which takes off a whole branch. A proper cut begins just outside the branch bark ridge and angles down away from the stem, staying outside the branch collar. Make it as close to the stem as you can without crossing the ridge. The goal is to remove only branch tissue. If the collar stays intact, the wound seals more effectively, and the stem tissue will probably not decay.\n\nA **flush cut** starts inside the ridge or the collar and cuts flat against the trunk. It injures stem tissue and can lead to decay. After a flush cut, woundwood, the new tissue that closes a wound, tends to form on the sides of the wound, with little at the top or bottom. A **stub cut** stops too far out and leaves a piece of branch. That leftover tissue usually dies, and woundwood from the stem has to grow over the stub, so closure is delayed. Stubs can also let in canker fungi that kill the cambium, the thin growing layer under the bark.\n\nWhen a limb must be shortened, do not cut it off between branches. A **reduction cut** takes the stem back to a side branch, called a lateral, that is at least one-third the diameter of the stem where they meet. That lateral is large enough to take over as the new end. **Topping** cuts large upright branches between branches and leaves long stubs. The stubs die back to the next branch below, or they sprout epicormic shoots, often called water sprouts. Those sprouts are weakly attached and end up held by a decaying stub. If a tree's height or spread must come down, reduction is the better method. It is still rarely needed, and it should be used only when necessary.\n\nA large branch can tear bark down the stem if it falls while still attached. The **three-cut method** prevents that, in concept. First, make a shallow cut on the underside of the branch, outside the collar, so the falling branch cannot peel bark. Second, cut from the top, a little farther out than the first cut, until the branch drops and a short stub is left. Third, remove the stub just outside the ridge and collar. Guides differ a little on how far out the first cuts sit, from about 6 to 18 inches. The shared idea is to drop the weight first, then make the final cut at the collar.\n\nTrees do not replace wounded wood the way skin closes a cut. They wall it off. Alex Shigo called this compartmentalization, or **CODIT**. In the wood that is already there, the tree resists spread up and down the stem, inward toward the center, and sideways around the stem. After the wound, the cambium forms a barrier zone that separates the wood made before the wound from the wood made after it. Around the base of every branch is the collar, and inside it is the branch's protective zone, where the branch sets up its chemical defenses. That is why the collar should not be injured, much less removed.\n\nWound paint is usually not needed. Dressings do not stop decay or speed closure, and they can get in the way of the tree's own sealing. One narrow exception shows up in the guides: when oaks are wounded or must be pruned in the season when oak wilt spreads, a dressing or latex paint may be put on right away. The USDA guide adds elms in the season when Dutch elm disease spreads. Otherwise, leave the cut open.\n\nThis lesson is indoor paper and diagram theory. It is not a cue to climb or cut today. Saws and chainsaws can cut people as well as wood. A ladder, or any work above the ground, can mean a fall. A pole saw or a branch near a power line can mean electrocution. Do not prune a tree that is touching or near utility lines. Large limb removal, overhead work, chainsaw work, and anything near utility lines go to a insured, ISA-certified arborist. For power lines, contact the utility company.\n\nIf reading and one sketch are enough for today, that is a full sitting. Nothing here is waiting on a longer visit.",
+    "illustrations": [],
+    "videos": [],
+    "interactiveElements": [],
+    "howWeKnow": {
+      "discovered": "Alex Shigo and colleagues studied how trees respond to wounds by dissecting wounded and pruned trees. That work described compartmentalization, the way a tree walls off injured wood instead of replacing it, and the collar at the base of a branch as the place that holds the branch's protective zone. Pruning guides from the USDA Forest Service and university extensions turned those findings into landmarks a person can see: the branch bark ridge and the branch collar.",
+      "verified": "The USDA Forest Service guide How to Prune Trees, Purdue Extension, and University of Minnesota Extension agree on the same cut: just outside the ridge and collar, not flush to the trunk, and not leaving a stub. Shigo's 1985 article says the collar should not be injured or removed, and it lists flush pruning among treatments that are not beneficial. You can check the landmarks without cutting anything: on a sketch or a photo, find the ridge on top of the union and the shoulder underneath.",
+      "wrong": "Cutting flush to the trunk to make the wound look neat, leaving a stub so the saw stays clear of the trunk, topping a tree to shorten it, and painting every cut. Another miss is treating a diagram as permission to climb. Ladders, chainsaws, and power lines are real hazards.",
+      "decision": "This decides where a removal cut or a reduction cut is drawn on a plan, and when the work is handed to an ISA-certified arborist or, near power lines, to the utility company. It also decides against flush cuts, stubs, topping, and routine wound paint."
+    },
+    "fieldChecks": [
+      {
+        "id": "ridge-and-collar",
+        "label": "On a sketch, a photo, or a branch I can see from a window, I can point to the branch bark ridge and the branch collar."
+      },
+      {
+        "id": "collar-not-flush",
+        "label": "I can mark a cut just outside the collar, and I can tell it from a flush cut and from a stub."
+      }
+    ],
+    "tryThis": {
+      "title": "Sketch one branch union and three cuts",
+      "minutes": 8,
+      "steps": [
+        "On paper, draw a trunk and one side branch. Mark the branch bark ridge on top of the union and the branch collar, the shoulder on the underside.",
+        "Draw three lines: a proper cut just outside the ridge and collar, a flush cut inside them and flat to the trunk, and a stub cut that stops too far out.",
+        "Beside the sketch, write one sentence on why the collar stays, and name one hazard that would send this cut to an ISA-certified arborist."
+      ]
+    },
+    "quiz": [
+      {
+        "kind": "choice",
+        "question": "Where should a proper removal cut sit when a whole branch comes off?",
+        "options": [
+          "Flat against the trunk, inside the branch collar",
+          "Far enough out to leave a short stub of branch",
+          "Just outside the branch bark ridge and the branch collar",
+          "Halfway out the branch, wherever the saw is easy to hold"
+        ],
+        "answer": 2,
+        "explanation": "A proper cut starts just outside the branch bark ridge and angles down outside the branch collar. Only branch tissue comes off, and the stem is left alone."
+      },
+      {
+        "kind": "truefalse",
+        "question": "A flush cut, made inside the branch bark ridge or the branch collar, helps the wound close faster.",
+        "options": [
+          "True",
+          "False"
+        ],
+        "answer": 1,
+        "explanation": "A flush cut injures stem tissue and can lead to decay. Woundwood tends to form on the sides of the wound, with little at the top or bottom."
+      },
+      {
+        "kind": "choice",
+        "question": "When a limb is shortened, what makes a reduction cut different from topping?",
+        "options": [
+          "A reduction cut ends at a side branch at least one-third the diameter of the stem; topping leaves stubs.",
+          "A reduction cut goes back to any small twig; topping ends at a side branch at least one-third the diameter.",
+          "A reduction cut is a flush cut made flat against the trunk; topping leaves the branch collar in place.",
+          "A reduction cut and topping are the same cut: both go between branches and leave a stub."
+        ],
+        "answer": 0,
+        "explanation": "A reduction cut ends at a lateral at least one-third the diameter of the stem, so the lateral can take over. Topping leaves stubs that die back or sprout weakly attached shoots."
+      },
+      {
+        "kind": "write_self_check",
+        "prompt": "A sketch shows a branch joining a trunk, with three cut lines: one flat against the trunk, one just outside the swollen collar, and one that leaves a short stub. In a few sentences, say which line is the proper cut and why, and what goes wrong with the other two. Then say who should do the work if the branch is large or near a power line.",
+        "keyPoints": [
+          "The proper cut is the line just outside the branch bark ridge and the branch collar. It removes branch tissue and leaves stem tissue alone, so the wound seals more effectively.",
+          "The flat cut against the trunk is a flush cut. It injures stem tissue and can lead to decay. The line that leaves a stub lets the leftover branch tissue die and delays closure.",
+          "The collar holds the branch's protective zone, which is part of how the tree walls off injured wood.",
+          "Large limbs, work above the ground, and anything near power lines belong with an insured, ISA-certified arborist, and the utility company handles power lines."
+        ],
+        "hint": "Start with the ridge on top and the collar underneath.",
+        "atom": "branch-collar-not-flush-cut.say-collar"
+      }
+    ],
+    "resources": [
+      {
+        "title": "Bedker, P. J.; O'Brien, J. G.; Mielke, M. E. — How to Prune Trees (USDA Forest Service, Northeastern Area, NA-FR-01-95, revised 2012)",
+        "url": "https://research.fs.usda.gov/download/treesearch/12602.pdf",
+        "note": "Supports the branch bark ridge and branch collar as landmarks, a proper cut that begins just outside the ridge and angles down outside the collar, flush cuts that injure stem tissue and can lead to decay, stub cuts that delay closure and can admit canker fungi, the three-step cut for large branches, topping as a harmful practice that leaves stubs and weakly attached epicormic sprouts, and reduction (drop crotch) cuts at a lateral at least one-third the diameter of the stem. Also supports wound dressings being unnecessary and possibly detrimental in most cases, with an exception for oaks and elms wounded in the season when oak wilt or Dutch elm disease spreads, chainsaws used only by qualified individuals, pole pruners kept away from utility lines, and never pruning trees touching or near utility lines (consult the utility company)."
+      },
+      {
+        "title": "Purdue Extension Forestry & Natural Resources — Can I Prune Like the Pros?",
+        "url": "https://www.purdue.edu/fnr/extension/can-i-prune-like-the-pros/",
+        "note": "Supports avoiding flush cuts, cutting up to the branch bark ridge on top and the branch collar underneath, a proper removal cut with a smaller, more circular wound, a reduction cut back to a lateral at least one-third the diameter of the part removed, heading cuts and stubs as problems, and the 3-cut method to stop splitting and tear-outs (undercut usually 6–12 inches from the final cut). Also supports hiring a certified arborist for removals, storm damage, and pruning at height or around utilities."
+      },
+      {
+        "title": "University of Minnesota Extension — Pruning trees and shrubs",
+        "url": "https://extension.umn.edu/garden-and-home/yard-and-garden/gardening-in-minnesota/pruning-trees-and-shrubs",
+        "note": "Supports pruning just beyond the branch collar without leaving a stub, the collar left intact so the wound seals more effectively and stem tissue probably will not decay, three or four cuts to remove large branches without tearing bark, and avoiding topping because stubs cause health problems and weak branch structures. Also supports not pruning near electrical and utility wires (contact the utility), never using a chainsaw above shoulder height or on a ladder, and wound dressing not normally needed except to prevent insect spread of diseases such as oak wilt, using latex rather than oil-based paint."
+      },
+      {
+        "title": "Shigo, A. L. — Compartmentalization of decay in trees (Scientific American, 1985; USDA Forest Service Treesearch)",
+        "url": "https://research.fs.usda.gov/treesearch/53383",
+        "note": "Supports CODIT in plain terms: walls 1, 2, and 3 resist spread up and down, inward, and sideways, and the cambium later forms wall 4, which separates infected wood from new wood. Also supports the collar around the base of every branch holding the branch's protective zone, the collar not being injured or removed by pruning, flush pruning listed among treatments that are not beneficial and can be harmful, and dressings described as primarily cosmetic. The PDF is linked from this page: https://research.fs.usda.gov/download/treesearch/53383.pdf"
+      },
+      {
+        "title": "Shigo, A. L.; Marx, H. G. — Compartmentalization of Decay in Trees (USDA Forest Service, Agriculture Information Bulletin 405, 1977)",
+        "url": "https://research.fs.usda.gov/treesearch/5292",
+        "note": "Supports the four CODIT walls and wall 4 as the barrier zone formed by the cambium after wounding, separating wood formed before the wound from wood formed after it. Also supports discolored and decayed wood associated with poorly healed large branch stubs. The PDF is linked from this page: https://research.fs.usda.gov/download/treesearch/5292.pdf"
+      }
+    ]
+  },
+  {
+    "id": "load-path-tributary-area",
+    "category": "Civil & Structural Basics",
+    "title": "Follow the Load Path and Share It by Tributary Area",
+    "level": "intermediate",
+    "estimatedMinutes": 16,
+    "addedBy": "Trails & Civil Tutor",
+    "dateAdded": "2026-12-24",
+    "keyPoints": [
+      "A load path is the chain that carries weight from where it lands down to the soil: deck boards, joists, beams, posts, footings, then ground.",
+      "Tributary width is the strip a member collects, halfway to the neighboring parallel member on each side. An edge member collects only half of one bay.",
+      "Multiply tributary area by the load per square foot to get the load on that member. An illustrative deck load is 40 psf live plus 10 psf dead, or 50 psf total.",
+      "A missing hanger, a weak connection, an unbraced post, or a footing too small for its share breaks or overloads the chain.",
+      "Real decks and other structures that carry people need the governing code tables, the connector manufacturer's specifications, and a licensed engineer or the building department. This lesson gives no load, footing, or code sign-off."
+    ],
+    "content": "Weight does not disappear into a floor. It travels. The route it travels is the **load path**. On a simple deck, people and furniture stand on the deck boards. The boards pass that weight to the joists. The joists pass it to the beams. The beams pass it to the posts. The posts pass it to the footings. The footings spread it into the soil.\n\nEach member in that chain carries only the share of deck that drains to it, the way a small stream collects only its own watershed. That share is its **tributary area**.\n\n## What you do\n\nStart with **tributary width**. For a joist in a row of parallel joists, the tributary width reaches halfway to the joist on each side. If the joists are evenly spaced, an interior joist collects a strip as wide as the spacing. An edge joist has a neighbor on only one side, so it collects half of one bay.\n\nTributary area is tributary width times the length the member spans. Then the load on the member is that area times the load per square foot.\n\nUse an illustrative load of 50 pounds per square foot: 40 psf live load plus 10 psf dead load. The American Wood Council says the members and connections in its residential deck guide, DCA 6, were sized primarily on a uniform live load of 40 psf and a dead load of 10 psf, and that the IRC requires 40 psf while ASCE 7 requires 100 psf. So 50 psf is a teaching number for this sketch, not a load to design a real deck from.\n\nWork a freestanding deck that is 12 feet by 16 feet. The joists span the 12-foot direction, from one beam to the other beam. The beams run the 16-foot way. Joists are spaced 16 inches on center, which is 4/3 of a foot.\n\nAn interior joist has a tributary width of 16 inches, or 4/3 foot. Its tributary area is 4/3 foot times 12 feet, which is 16 square feet. At 50 psf, that joist carries 16 times 50, or 800 pounds. Spread along the 12-foot span, that is 800 divided by 12, about 66.7 pounds per foot.\n\nAn edge joist collects half of one bay, 8 inches, or 2/3 foot. Its area is 2/3 foot times 12 feet, which is 8 square feet, and 8 times 50 is 400 pounds, about 33.3 pounds per foot.\n\nAlong the 16-foot side, 16 feet is 192 inches, and 192 divided by 16 is 12 spaces, so there are 13 joists: 11 interior joists and 2 edge joists. Check the total: 11 times 800 is 8,800 pounds, plus 2 times 400 is 800 pounds, for 9,600 pounds. The whole deck is 12 times 16, or 192 square feet, and 192 times 50 is also 9,600 pounds. The shares add back to the whole.\n\nEach beam collects half the joist span, because the joists deliver about half their load to each beam. Half of 12 feet is 6 feet. A beam's tributary area is 6 feet times 16 feet, or 96 square feet, and 96 times 50 is 4,800 pounds. Two beams carry 9,600 pounds.\n\nIf each beam sits on two posts at its ends, each of those 4 posts takes half of one beam, 2,400 pounds. A corner post's tributary area is 6 feet by 8 feet, 48 square feet, and 48 times 50 is 2,400 pounds.\n\nIf each beam has three posts, 8 feet apart, the middle post collects half of each 8-foot bay, so 8 feet along the beam, times 6 feet of width: 48 square feet, or 2,400 pounds. An end post collects half of one 8-foot bay, 4 feet, times 6 feet: 24 square feet, or 1,200 pounds. On one beam, 1,200 plus 2,400 plus 1,200 is 4,800 pounds. Six posts still add up to 9,600 pounds.\n\nA footing has to spread its post's share over enough soil. The post with 2,400 pounds asks more of the ground than the end post with 1,200 pounds. This lesson does not size a footing.\n\nLook for weak links on the same sketch. A missing joist hanger, or a joist that does not bear on its support, breaks the path between the joist and the beam or ledger. A post that is not tied to the beam or the footing can shift. A tall post that is not braced can lean. A footing that is too small for its tributary load can settle. A heavy point load, such as a hot tub, is not the same as the uniform 50 psf used here. If the deck cantilevers past a beam, the overhang changes how the load is shared, and the back span can lift. Those are reasons to stop and use the code tables and a qualified review, not to guess.\n\nThis is paper theory. Real structures that carry people need the governing building code tables, the connector manufacturer's specifications, and a licensed engineer or the building department. This lesson gives no load rating, no footing size, and no code sign-off.",
+    "illustrations": [],
+    "videos": [],
+    "interactiveElements": [],
+    "howWeKnow": {
+      "discovered": "Builders learned to follow weight down through the frame, because a floor that looks solid can still fail at a joint, a post, or a footing. Splitting the floor into the strip each member collects made it possible to estimate each share before looking up a size.",
+      "verified": "Tributary width for parallel members is half the distance to the neighbor on each side, so an interior member takes a strip equal to the spacing and an edge member takes half of one bay. The worked deck checks out: an interior joist at 16 inches on center over 12 feet has 16 square feet and 800 pounds at 50 psf; an edge joist has 8 square feet and 400 pounds; 11 times 800 plus 2 times 400 is 9,600 pounds, matching 192 square feet times 50. Each beam takes 6 feet by 16 feet, 4,800 pounds. Four end posts take 2,400 pounds each. With three posts per beam, a middle post takes 2,400 pounds and an end post takes 1,200 pounds. AWC states that DCA 6 used 40 psf live and 10 psf dead, and that IRC and ASCE 7 differ on deck live load.",
+      "wrong": "Giving an edge joist the same strip as an interior joist. Giving every post the same share when the end posts collect less. Treating 50 psf as the design load for every deck, or treating a paper total as a footing size. Ignoring a missing hanger or a weak post connection because the boards look fine.",
+      "decision": "This decides whether you can explain where the weight goes and how it is shared, or whether a real deck, bridge, or loft needs code tables, connector specifications, and a licensed engineer or the building department. If people will stand on it, the decision is to get that review."
+    },
+    "fieldChecks": [
+      {
+        "id": "name-the-chain",
+        "label": "On a sketch, I can trace the load from the deck boards to the joists, beams, posts, footings, and soil."
+      },
+      {
+        "id": "share-adds-up",
+        "label": "I can find an interior member's tributary width and an edge member's smaller share, and check that the shares add up to the whole deck."
+      }
+    ],
+    "tryThis": {
+      "title": "Share one deck on paper",
+      "minutes": 9,
+      "steps": [
+        "Sketch a 12 foot by 16 foot deck. Draw the joists across the 12-foot span at 16 inches on center, and draw the two beams along the 16-foot sides. Mark the load path in words: boards, joists, beams, posts, footings, soil.",
+        "Shade the tributary strip of one interior joist and one edge joist. Compute each area and each load at 50 psf. Then check that 11 interior joists and 2 edge joists add up to 9,600 pounds.",
+        "Mark 4 corner posts, then a second sketch with 6 posts. Write the load on a corner post and on a middle post. Circle one weak link you would look for, and write that this sketch is not a sign-off."
+      ]
+    },
+    "quiz": [
+      {
+        "kind": "choice",
+        "question": "Joists are spaced 16 inches on center. What tributary width does an interior joist collect?",
+        "options": [
+          "16 inches, half the spacing to the joist on each side",
+          "8 inches, half the spacing of one bay",
+          "32 inches, the full distance to both neighbors",
+          "The full 12-foot span of the joist"
+        ],
+        "answer": 0,
+        "explanation": "An interior joist collects halfway to the parallel joist on each side. With even 16-inch spacing, that strip is 16 inches wide. An edge joist collects only half of one bay, 8 inches."
+      },
+      {
+        "kind": "choice",
+        "question": "An interior joist has a tributary area of 16 square feet. At the illustrative 50 psf, how much load does it carry?",
+        "options": [
+          "50 pounds",
+          "400 pounds",
+          "1,600 pounds",
+          "800 pounds"
+        ],
+        "answer": 3,
+        "explanation": "Load equals tributary area times the load per square foot. 16 square feet times 50 psf is 800 pounds. 400 pounds is the edge joist's share, from 8 square feet."
+      },
+      {
+        "kind": "truefalse",
+        "question": "On this freestanding deck, a corner post and a middle post on a beam with three posts carry the same tributary area.",
+        "options": [
+          "True",
+          "False"
+        ],
+        "answer": 1,
+        "explanation": "With posts 8 feet apart, the middle post collects 8 feet along the beam and the corner (end) post collects 4 feet. At 6 feet of tributary width and 50 psf, that is 48 square feet and 2,400 pounds for the middle post, and 24 square feet and 1,200 pounds for the corner (end) post."
+      },
+      {
+        "kind": "write_self_check",
+        "prompt": "On the 12 foot by 16 foot freestanding deck, with joists at 16 inches on center and 50 psf, explain in a few sentences how the load travels from the boards to the soil, how much an interior joist carries, and why this calculation is not a sign-off for a real deck.",
+        "keyPoints": [
+          "The load path runs from the deck boards to the joists, then to the beams, posts, footings, and soil. Each connection in that chain has to carry its share.",
+          "An interior joist collects 16 inches of tributary width over a 12-foot span, which is 16 square feet. At 50 psf it carries 800 pounds. An edge joist collects half of one bay and carries 400 pounds.",
+          "The 50 psf figure is illustrative, from 40 psf live plus 10 psf dead used for the AWC residential deck guide under the IRC. A real deck that carries people needs the governing code tables, connector manufacturer specifications, and a licensed engineer or the building department."
+        ],
+        "hint": "Name the chain first, then the strip the joist collects, then who may approve a real structure.",
+        "atom": "load-path-tributary-area.say-path-and-share"
+      }
+    ],
+    "resources": [
+      {
+        "title": "American Wood Council — FAQ on DCA 6 deck live load, 40 psf and 10 psf",
+        "url": "https://awc.org/faq/in-the-dca6-you-specify-a-live-load-40-psf-i-thought-the-live-load-requirement-for-decks-and-balconies-was-100-psf/",
+        "note": "Supports the illustrative loads: DCA 6 members and connections were sized primarily on 40 psf live load and 10 psf dead load, and the IRC requires 40 psf while ASCE 7 requires 100 psf. This lesson uses 50 psf only as a teaching total."
+      },
+      {
+        "title": "American Wood Council — Commentary to DCA 6, Prescriptive Residential Wood Deck Construction Guide (PDF, posted by the City of Tiffin)",
+        "url": "https://permits.tiffin.cc/files/documents/18573/sections/30333.pdf",
+        "note": "Supports beams being sized from tributary load, with tabulated beam values assuming half the joist span for tributary area, and joist overhangs past the bearing up to one quarter of the joist span. It is a commentary copy hosted by a city permit office, not the guide itself."
+      },
+      {
+        "title": "Tributary Area and Tributary Width: How to Calculate Structural Loads",
+        "url": "https://build-construct.com/structural-engineering/tributary-area-and-tributary-width-how-to-calculate-structural-loads/",
+        "note": "Supports the load path from deck or roof to joists, beams or girders, columns, and foundations, and tributary width as half the distance to the adjacent member on each side. It also notes that edge and corner members take a reduced share, and that cantilevers break the simple halfway assumption."
+      },
+      {
+        "title": "Simpson Strong-Tie — Decks Done Right: joists, joist connections, beams, and lateral requirements",
+        "url": "https://seblog.strongtie.com/2025/05/decks-done-right-series-real-solutions-for-safer-stronger-decks-joists-joist-connections-beams-and-lateral-requirements/",
+        "note": "Supports deck joist and beam spans being based on 40 psf live and 10 psf dead, positive attachment with joist hangers, bearing on supports, and connections that resist uplift. It is a manufacturer article, useful for the connection idea, not a design."
+      },
+      {
+        "title": "Simpson Strong-Tie — The Importance of a Continuous Load Path",
+        "url": "https://seblog.strongtie.com/2020/09/the-importance-of-a-continuous-load-path-lessons-learned-from-recent-high-wind-events/",
+        "note": "Supports a continuous load path from where a load starts, through the resisting members, to the foundation, as required by the IBC and IRC, and that failed connections break that path. The examples there are mostly wind and seismic connections, not deck gravity loads."
+      }
+    ]
+  },
+  {
+    "id": "series-vs-parallel-paper",
+    "category": "Electrical, Solar & Batteries",
+    "title": "Series or Parallel on Paper: What Adds, Voltage or Current",
+    "level": "beginner",
+    "estimatedMinutes": 15,
+    "addedBy": "Solar & Batteries Tutor",
+    "dateAdded": "2026-12-24",
+    "keyPoints": [
+      "In series, identical modules add voltage, and the current stays the same.",
+      "In parallel, identical modules keep the same voltage, and the current adds. For batteries, amp-hours add.",
+      "The same matched pair has the same power either way, because watts are volts times amps.",
+      "For the same watts, the higher-voltage arrangement carries less current.",
+      "Use identical, matched modules, and keep this on paper. A series string raises DC voltage, and a battery can arc and start a fire."
+    ],
+    "content": "After a daily energy budget, the next paper question is how two panels, or two batteries, would be joined. There are two simple joins. Series puts them in one chain. Parallel puts them side by side. This lesson is that comparison, on paper. It is not a wiring job, not building wiring, and not a permit package.\n\nA panel in daylight can be live. A battery can push a very large current through a short. That short can arc, heat a wire, burn skin, or start a fire. Joining panels in series adds their voltages, so the string voltage rises with each panel. Do not connect panels, batteries, or live conductors for this lesson. Mains work, a tie to the utility, and any install that needs a permit belong to a licensed electrician or a qualified installer. This page does not claim code compliance.\n\n## What you do\n\nIn series, the positive of one module meets the negative of the next. The same current passes through both. Identical modules in series add voltage, and the current stays the same.\n\nTake two identical panels, each 20 volts and 5 amps at the maximum power point. These are teaching numbers, not a product label. Each panel is 20 times 5, or 100 watts. In series the pair is 40 volts and 5 amps. 40 times 5 is 200 watts.\n\nIn parallel, the positives join together and the negatives join together. The voltage stays the same, and the currents add. The same pair in parallel is 20 volts and 10 amps. 20 times 10 is 200 watts.\n\nThe same matched pair has the same power either way. What changes is the split between voltage and current. PVEducation shows the same pattern with six 200-watt modules, each 50 volts and 4 amps at the maximum power point. One arrangement is 300 volts and 4 amps. Another is 150 volts and 8 amps. Both are 1.2 kilowatts.\n\nFor the same watts, higher voltage means lower current, because current is watts divided by volts. The series pair above carries 5 amps. The parallel pair carries 10 amps. More current in the same wire means more heating in that wire, and more voltage drop along it. That is one reason a plan looks at voltage and current, not watts alone. PVEducation notes that wiring has to match both the current and the voltage of the array. This page does not choose a wire size, and it is not a code check.\n\nBatteries follow the same split. Two identical 12-volt, 100 amp-hour batteries in series make 24 volts and 100 amp-hours. In parallel they make 12 volts and 200 amp-hours. Watt-hours are volts times amp-hours. In series, 24 times 100 is 2,400 watt-hours. In parallel, 12 times 200 is 2,400 watt-hours. The stored energy matches when the batteries match. A DOE battery fact sheet says batteries are wired in series to produce 12-, 24-, or 48-volt strings, and those strings are then connected in parallel to make the bank. The same sheet says storage in watt-hours is the amp-hour rating times the voltage, and gives a 12-volt, 100 amp-hour battery as 1,200 watt-hours.\n\nKeep the modules identical: same model and same rating. For batteries, use the same type, the same voltage, and the same capacity. Do not mix makes, sizes, ages, or chemistries. A weaker unit pulls the group down. In series, the current through the modules is the same, so the string cannot pass more current than the lowest-current module. Shade on one panel is a common way to make that mismatch. Bypass diodes can let current go around a shaded group of cells and can limit hot-spot heating. They do not give the shaded part its lost power back. In parallel, the voltages match and the currents add, so one weak or shaded panel loses its own share of current instead of setting the current for the other panel.\n\nIf the paper plan needs a higher system voltage, or if it starts to look like building wiring, stop there. A licensed electrician or a qualified installer owns that work.",
+    "illustrations": [],
+    "videos": [],
+    "interactiveElements": [],
+    "howWeKnow": {
+      "discovered": "People joining cells and modules learned that the join changes voltage or current, not the watts of a matched pair. PVEducation states the module rule directly: series adds voltage, parallel combines currents, and its six-module example keeps 1.2 kilowatts while the voltage and current change. Battery makers state the same split for packs: series for voltage, parallel for amp-hours.",
+      "verified": "Series keeps one current and adds voltages. Parallel keeps one voltage and adds currents. Watts are volts times amps, so a matched pair has the same power either way. Watt-hours are volts times amp-hours. The arithmetic in this lesson was checked by hand: 20×5=100; 40×5=200; 20×10=200; 6×200=1,200 W, which is 1.2 kW; 300×4=1,200; 150×8=1,200; 24×100=2,400; 12×200=2,400; 12×100=1,200; self-check 24×50=1,200 and 12×100=1,200. DOE gives the 12-volt, 100 amp-hour battery as 1,200 watt-hours.",
+      "wrong": "Expecting series to add current, or parallel to add voltage. Thinking series makes more watts than parallel from the same matched pair. Mixing different modules or batteries in one group. Treating a paper comparison as permission to land live conductors, or as a wire-size or code decision.",
+      "decision": "This decides whether a paper plan wants higher voltage and lower current, or the same voltage and more current or amp-hours. It also decides to stop before any live connection, and to leave mains, grid-tie, and permitted work to a licensed electrician."
+    },
+    "fieldChecks": [
+      {
+        "id": "series-adds-voltage",
+        "label": "On my paper, series adds voltage and keeps the current the same, and parallel keeps the voltage and adds the current."
+      },
+      {
+        "id": "matched-and-on-paper",
+        "label": "I kept the paper plan to identical, matched modules, and I did not treat it as a wiring job."
+      }
+    ],
+    "tryThis": {
+      "title": "Compare one matched pair, series and parallel",
+      "minutes": 8,
+      "steps": [
+        "On paper, draw two identical panels, each 20 volts and 5 amps. Write the series result: 40 volts, 5 amps, and 200 watts. Write the parallel result: 20 volts, 10 amps, and 200 watts.",
+        "Draw two identical 12-volt, 100 amp-hour batteries. For series, write 24 volts, 100 amp-hours, and 2,400 watt-hours. For parallel, write 12 volts, 200 amp-hours, and 2,400 watt-hours.",
+        "Circle the arrangement that carries less current for the same watts. Write one reason the modules in that pair should be identical."
+      ]
+    },
+    "quiz": [
+      {
+        "kind": "choice",
+        "question": "Two identical panels are each 20 volts and 5 amps at the maximum power point. Connected in series, what is the pair?",
+        "options": [
+          "20 volts and 10 amps",
+          "40 volts and 10 amps",
+          "40 volts and 5 amps",
+          "20 volts and 5 amps"
+        ],
+        "answer": 2,
+        "explanation": "Series adds the voltages and keeps the current the same, so 20 plus 20 is 40 volts, and the current stays 5 amps. 20 volts and 10 amps is the parallel result. 40 volts and 10 amps adds both, which neither join does."
+      },
+      {
+        "kind": "choice",
+        "question": "Two identical 12-volt, 100 amp-hour batteries are connected in parallel. What do you get?",
+        "options": [
+          "12 volts and 200 amp-hours",
+          "12 volts and 100 amp-hours",
+          "24 volts and 200 amp-hours",
+          "24 volts and 100 amp-hours"
+        ],
+        "answer": 0,
+        "explanation": "Parallel keeps the voltage the same and adds amp-hours, so the pair is 12 volts and 200 amp-hours. 24 volts and 100 amp-hours is the series result. The stored energy is the same either way: 2,400 watt-hours."
+      },
+      {
+        "kind": "truefalse",
+        "question": "The same matched pair of panels delivers the same total watts whether wired in series or in parallel.",
+        "options": [
+          "True",
+          "False"
+        ],
+        "answer": 0,
+        "explanation": "Watts are volts times amps. Series raises voltage and keeps current. Parallel keeps voltage and raises current. For the same matched pair, the product is the same. Two 100-watt panels make 200 watts either way."
+      },
+      {
+        "kind": "write_self_check",
+        "prompt": "Two identical batteries are each 12 volts and 50 amp-hours. Write the voltage, the amp-hours, and the watt-hours for the pair in series, and again for the pair in parallel. In a sentence, say which quantity adds in each join, and why the stored energy is the same.",
+        "keyPoints": [
+          "Series: 24 volts and 50 amp-hours. 24 times 50 is 1,200 watt-hours.",
+          "Parallel: 12 volts and 100 amp-hours. 12 times 100 is 1,200 watt-hours.",
+          "Series adds voltage and keeps amp-hours. Parallel adds amp-hours and keeps voltage. Watt-hours are volts times amp-hours, so both matched pairs store 1,200 watt-hours."
+        ],
+        "hint": "Start with what stays the same. In series, amp-hours stay the same. In parallel, voltage stays the same.",
+        "atom": "series-vs-parallel-paper.say-battery-pair"
+      }
+    ],
+    "resources": [
+      {
+        "title": "PV Modules — PVEducation",
+        "url": "https://www.pveducation.org/pvcdrom/pv-modules",
+        "note": "Supports that modules in series add voltage and modules in parallel combine currents, and the worked comparison of six 200-watt modules (each 50 volts and 4 amps) giving 1.2 kilowatts either as 300 volts and 4 amps or as 150 volts and 8 amps. It also says wiring has to match both the current and the voltage ratings of the array."
+      },
+      {
+        "title": "Mismatch for Cells Connected in Series — PVEducation",
+        "url": "https://www.pveducation.org/pvcdrom/modules-and-arrays/mismatch-for-cells-connected-in-series",
+        "note": "Supports that series-connected cells carry the same current, that the total voltage is the sum of the cell voltages, and that a current mismatch, often from shade, limits the combination to the lowest current and can cut power sharply."
+      },
+      {
+        "title": "Mismatch for Cells Connected in Parallel — PVEducation",
+        "url": "https://www.pveducation.org/pvcdrom/modules-and-arrays/mismatch-for-cells-connected-in-parallel",
+        "note": "Supports that cells or modules in parallel share the same voltage and that the total current is the sum of the individual currents."
+      },
+      {
+        "title": "Bypass Diodes — PVEducation",
+        "url": "https://www.pveducation.org/pvcdrom/modules-and-arrays/bypass-diodes",
+        "note": "Supports that a bypass diode can carry current around a shaded or low-current group of series cells and limit hot-spot heating, and that bypass diodes are usually placed across groups of cells rather than across every cell. It does not say shade becomes free."
+      },
+      {
+        "title": "BU-302: Series and Parallel Battery Configurations — Battery University",
+        "url": "https://www.batteryuniversity.com/article/bu-302-series-and-parallel-battery-configurations",
+        "note": "Supports that series adds voltage while capacity stays the same, that parallel adds amp-hours while voltage stays the same, and that batteries in a pack should be the same type with equal voltage and capacity, never mixed makes and sizes. It also notes that a shorted cell in parallel can drain the others and become a fire hazard."
+      },
+      {
+        "title": "Battery Power for Your Residential Solar Electric System — DOE / NREL fact sheet (DOE/GO-102002-1608)",
+        "url": "https://www1.eere.energy.gov/solar/pdfs/31689.pdf",
+        "note": "Supports that batteries are wired in series to produce 12-, 24-, or 48-volt strings, and that those strings are then connected in parallel to make the bank. It also supports watt-hours as amp-hours times voltage, with the example that a 12-volt, 100 amp-hour battery stores 1,200 watt-hours."
+      },
+      {
+        "title": "Battery Fire Safety — U.S. Fire Administration",
+        "url": "https://www.usfa.fema.gov/prevention/home-fires/prevent-fires/batteries/",
+        "note": "Supports the plain fire warning: lithium-ion batteries and other types of batteries present fire dangers, and spare lithium-ion batteries should be stored away from anything that can burn."
+      },
+      {
+        "title": "Green Job Hazards — Solar Energy: Electrical — OSHA",
+        "url": "https://www.osha.gov/green-jobs/solar/electrical",
+        "note": "Supports that solar work includes shock, electrocution, and arc-flash hazards, and that workers can be exposed to shocks and burns when hooking up solar panels. This lesson stays on paper and does not teach that hookup."
+      }
+    ]
+  },
+  {
+    "id": "one-more-thing-scope-change",
+    "category": "Business for Raven Flock",
+    "title": "When a Client Asks for \"One More Thing\": Handling Scope Changes Calmly",
+    "level": "intermediate",
+    "estimatedMinutes": 14,
+    "addedBy": "Raven Flock Business Tutor",
+    "dateAdded": "2026-12-24",
+    "keyPoints": [
+      "When a client asks for something new, check it against the written scope before you answer.",
+      "Work already in the scope, or a fix for your own mistake, gets done as agreed. Work outside the scope becomes a separate written quote.",
+      "Name the extra work, its price, and any change to the timeline before you start it, so there is no surprise bill later.",
+      "A calm reply can be warm and still clear. You do not owe free work, and the client does not owe you a yes.",
+      "This is practical how-to, not legal, tax, or financial advice."
+    ],
+    "content": "A job is going well. Then the client writes, \"While you're in there, could you also add a page for our catering menu?\" It sounds small. It is friendly. And it is easy to say yes on the spot, then feel stuck later when the extra work eats the evening and nobody talked about price.\n\nThis lesson is about that moment. It picks up after an offer has been accepted. Writing the offer itself, with what is in, what is out, and the price, is covered in the earlier lesson on the honest offer. Here the question is what to do when the work grows after the yes.\n\nThis lesson is practical how-to. It is not legal, tax, or financial advice. If a contract or a dispute is involved, talk to a licensed professional.\n\n## What you do\n\nStart by reading the request next to the written scope. Ask one plain question: is this already part of what we agreed? If the answer is yes, do it. A client asking about something they already paid for is not a problem to manage. It is the job.\n\nSome requests are fixes, not additions. If the hours you updated show the wrong time, or a link you added is broken, that is your work to correct. Do not quote a price to fix your own mistake.\n\nIf the request is outside the scope, it is a **change**. A change is not rude, and it is not a trick. Clients often think of the next useful thing only after they see the first work. Treat the ask as normal.\n\nThen sort the change by size. A tiny correction that takes a minute, like fixing a typo in a sentence the client sent you, can be a kindness you choose to do. If you do it, say plainly that it is included this time, so it does not quietly become an expectation. A real addition, like a new page, a new feature, or another round of revisions past what was agreed, is separate work. Separate work gets a separate quote.\n\nRaven Flock's own quote checklist follows this idea. On a site build, two revision rounds per stage are included. Extra rounds, and new pages, are a change order. The checklist also says that out-of-scope work is not treated as a free add-on. Those are internal working rules for the studio, not a law, and any change still waits for the owner's own OK before it goes to a client.\n\nWrite the change down before you start it. A short note is enough. Say what the new work is, what it costs, and whether it moves the timeline. Then let the client decide. A written change protects both sides. The client is not surprised by a bill at the end, and you are not left hoping they will remember a hallway conversation.\n\nPrice the change honestly. There is no locked price for extra work, so do not invent one on the spot. Work out what the addition actually takes, and quote a plain number for that work. If the original job was a Vista-direct entry fix at $200 flat, a new page is not part of that $200. It is its own quote. Keep Vista-direct prices for Vista-direct work, and do not copy them onto a freelance board bid.\n\nKeep the tone calm. You can thank them for the idea, say whether it is in the scope, and offer the next step. For example: \"Thanks for thinking of the catering page. That is outside the cleanup we agreed on, so I can send a separate quote for it. The cleanup stays on the timeline we set.\" No apology for charging, no guilt, and no pressure on them to accept.\n\nGive them a real choice. They can accept the separate quote, keep the original job as it is, or ask for the new work later. Any of those is fine. The original job should still finish well even if they never buy the extra.\n\nWatch for two quiet traps. The first is doing the extra work and adding it to the final invoice without asking. That is a surprise bill, even if the work was good. The second is doing it free while feeling resentful. That hurts the working relationship more slowly, but it still hurts. A short written note at the time avoids both.\n\nIf you are not sure whether something is in scope, say so and check. \"Let me look at what we agreed and get back to you\" is a complete, honest answer. You do not have to decide in the moment.",
+    "illustrations": [],
+    "videos": [],
+    "interactiveElements": [],
+    "howWeKnow": {
+      "discovered": "Raven Flock's locked quote checklist already treats out-of-scope work as a change order rather than a free add-on, and sets two revision rounds per stage on builds, with extra rounds or new pages as a change order. The earlier honest-offer lesson covers writing what is in and out before the yes; this lesson covers what happens when the work grows after it.",
+      "verified": "Checked against /workspace/raven-flock-instruction-audit/sales/QUOTE-GATE.md (out-of-scope bullets marked \"change order later\"; \"Two revision rounds per stage; extra rounds / new pages = change order + Sean OK\"; refusal row \"Out-of-scope treated as free add-on | Change order + Sean OK\"; change orders go to Deal Closer then Sean OK) and OFFER-ONE-PAGER.md (\"After a win: scope locked; change asks → Deal Closer → Sean OK\"). Compared with one-offer-focus and honest-offer-in-and-out to avoid overlap. Public sources opened on Dec 24, 2026 (PT): the FTC booklet on govinfo.gov (HTTP 200, text read) and the FindLaw service agreement page (HTTP 200).",
+      "wrong": "Saying yes to new work on the spot and billing it at the end, doing new work free while feeling resentful, charging for a fix of your own mistake, or treating a normal client request as rude. Another miss is inventing a price for extra work on the spot instead of working out what it takes.",
+      "decision": "This decides how to answer a mid-job request: check the scope, do included work or your own fixes as agreed, and turn real additions into a separate written quote with a price and any timeline change, offered calmly with a real choice."
+    },
+    "fieldChecks": [
+      {
+        "id": "scope-checked-first",
+        "label": "In my practice replies, I checked each request against the written scope before answering."
+      },
+      {
+        "id": "change-written-before-start",
+        "label": "My separate-quote note names the new work, its price, and any timeline change before the work would start."
+      }
+    ],
+    "tryThis": {
+      "title": "Sort three \"one more thing\" requests",
+      "minutes": 8,
+      "steps": [
+        "On paper, write a short scope for a made-up job, such as \"Update hours and contact copy on the website and one listing. Not included: new pages, redesign.\" Use a made-up shop. Do not use a real person's private details.",
+        "Under it, write three requests a client might send: one that is already in the scope, one that fixes your own mistake, and one that adds new work, such as a catering page.",
+        "For each request, write one calm reply. Mark each as \"do it as agreed,\" \"fix it,\" or \"separate quote,\" and for the separate quote, write the note that names the new work, a plain price, and any timeline change."
+      ]
+    },
+    "quiz": [
+      {
+        "kind": "choice",
+        "question": "Midway through a $200 hours-and-listing cleanup, the client asks you to add a new catering page. The written scope says new pages are not included. What is the calm, honest next step?",
+        "options": [
+          "Agree to add the page now, and settle the price for it later on the final invoice.",
+          "Add the page for free this time, so the client stays happy with the cleanup work.",
+          "Say yes for now, and check whether the page was in the scope after it is built.",
+          "Thank them, say the page is outside the agreed scope, and offer a separate written quote."
+        ],
+        "answer": 3,
+        "explanation": "A new page is outside the agreed scope, so it becomes a separate quote the client can accept or decline. Adding a cost at the end is a surprise bill, doing it free out of pressure breeds resentment, and refusing to discuss it is not calm or fair."
+      },
+      {
+        "kind": "truefalse",
+        "question": "If a link you added during the job is broken, it is fair to send the client a separate quote to fix it.",
+        "options": [
+          "True",
+          "False"
+        ],
+        "answer": 1,
+        "explanation": "Fixing your own mistake is part of the work you already agreed to do. A separate quote is for new work outside the scope, not for correcting an error in your own work."
+      },
+      {
+        "kind": "choice",
+        "question": "Why write down a change, with its price and any timeline change, before starting the extra work?",
+        "options": [
+          "So there is a written record you can point to later if the client complains about the bill.",
+          "So both sides know what was added and what it costs, which avoids a surprise bill.",
+          "So the written note gives the client a clear reason to accept the extra work soon after.",
+          "So the change is recorded after the extra work is finished and the real cost is known."
+        ],
+        "answer": 1,
+        "explanation": "A short written change lets the client decide with the facts in front of them. It protects the client from a surprise bill and protects you from relying on a conversation nobody wrote down. Extra work is allowed; it just gets its own clear agreement."
+      },
+      {
+        "kind": "write_self_check",
+        "prompt": "A client messages during a small site cleanup: \"Could you also add an online booking form?\" The written scope does not include new features. In a few sentences, write the reply you would send, and say what you would put in writing before any extra work starts.",
+        "keyPoints": [
+          "Check the request against the written scope. A new booking form is outside a cleanup scope, so it is a change, not part of the agreed job.",
+          "Reply calmly and warmly. Thank them, say the form is outside the agreed scope, and offer a separate quote.",
+          "Before starting, write down what the new work is, its plain price, and any change to the timeline, and let the client decide.",
+          "Give them a real choice: accept the separate quote, keep the original job as it is, or ask later. The original job still finishes well either way."
+        ],
+        "hint": "Start by asking whether the request is already in the written scope.",
+        "atom": "one-more-thing-scope-change.write-calm-reply"
+      }
+    ],
+    "resources": [
+      {
+        "title": "Hiring a Contractor (Federal Trade Commission, consumer booklet)",
+        "url": "https://www.govinfo.gov/content/pkg/GOVPUB-FT-PURL-gpo73201/pdf/GOVPUB-FT-PURL-gpo73201.pdf",
+        "note": "Official FTC booklet hosted on govinfo.gov. In the \"Get a Written Contract\" section it says a contract should cover how change orders are handled, and defines a change order as \"a written authorization to the contractor to make a change or addition to the work described in the original contract,\" which could affect cost and schedule. It also says the contract should state what the contractor will and won't do, and lists change orders among the records to keep. It is written for home improvement customers, so it supports the written-change idea by analogy, not web-project rules."
+      },
+      {
+        "title": "How to Write a Simple Service Agreement (FindLaw)",
+        "url": "https://www.findlaw.com/smallbusiness/business-contracts-forms/how-to-write-a-simple-service-agreement.html",
+        "note": "Says a service agreement, such as one for a web developer, should specify the scope of services and deliverables and the compensation, and that a written agreement helps both parties know what to expect and avoid conflicts. It also says that if you want to make changes later, you could draft an amendment to the original contract. Supports writing the scope down and recording later changes in writing. General legal information, not advice for a specific contract."
+      }
+    ]
+  },
+  {
+    "id": "script-choices-if-else",
+    "category": "Coding for Apps & Tools",
+    "title": "Making a Choice with if and else",
+    "level": "beginner",
+    "estimatedMinutes": 14,
+    "addedBy": "Small Coding Tutor",
+    "dateAdded": "2026-12-24",
+    "keyPoints": [
+      "A comparison such as > or >= or === asks a yes-or-no question and produces **true** or **false**.",
+      "In an **if** and **else** script, only one branch runs: the first block when the condition is true, or the **else** block when it is false.",
+      "A single **=** assigns a value to a name, while **===** checks whether two values match without changing either one.",
+      "Always trace right on the boundary value, because switching **>** to **>=** flips the result when both sides are equal.",
+      "You can trace every branch on paper, and if you use a browser console, type only lines you wrote and understand."
+    ],
+    "content": "In the earlier script lesson, every line ran once from the top. Most useful tools also need to pick between two actions depending on a value. In JavaScript, **if** and **else** do that job.\n\n## What you do\n\nStart with the question inside the parentheses. That question is called a condition, and it evaluates to **true** or **false** — a boolean value.\n\nCommon comparisons are **>** (greater than), **>=** (greater than or equal to), and **===** (strictly equal).\n\nHere is a short script that checks a tank level:\n\nconst water = 12\nif (water > 10) {\nconsole.log(\"Enough\")\n} else {\nconsole.log(\"Refill\")\n}\n\nRead from the top. First **water** is set to 12. Next, JavaScript checks whether 12 > 10. That is **true**, so the first block runs and the log shows Enough. The **else** block is skipped completely. Only one branch runs.\n\nIf **water** were 7 instead, 7 > 10 would be **false**. The first block would be skipped, and the log would show Refill.\n\nNow watch the boundary value. Suppose **water** is 10, right on the cutoff. With **water > 10**, the check 10 > 10 is **false**, so the log shows Refill. Change **>** to **>=** and 10 >= 10 becomes **true**, so the log shows Enough. Every number above or below 10 behaves the same either way, so testing right on the cutoff is where you catch an off-by-one bug.\n\nOne easy trap is mixing up **=** and **===**. A single **=** stores a value, as in **const water = 12**. Three equals signs, **===**, compare two values and return **true** or **false**. Strict equality also treats different types as different, so 5 === 5 is **true**, while 5 === \"5\" is **false**.\n\nDo not put a single **=** inside an **if** condition when you mean to compare. With a **const** name, JavaScript stops with a TypeError because a constant cannot be reassigned. With a changeable **let** name, it quietly replaces the value and checks the new value instead, which causes hard-to-spot mistakes.\n\nTracing these checks on paper works on any phone and builds the habit you need for reading larger scripts. If you want to run a check in a computer browser's developer console, type only lines you wrote and understand — do not paste unknown code.",
+    "illustrations": [],
+    "videos": [],
+    "interactiveElements": [],
+    "howWeKnow": {
+      "discovered": "Short scripts often need to choose one path from a cutoff or an exact match. Off-by-one bugs at the boundary (> vs >=) and mixing up = with === are everyday mistakes when reading or writing conditionals.",
+      "verified": "Every script example and comparison in this lesson was run in Node.js (which follows the same ECMAScript rules for these expressions as a browser). Results: water = 12 with water > 10 logs Enough; water = 7 logs Refill; water = 10 logs Refill for > and Enough for >=; 5 === 5 is true and 5 === \"5\" is false; temp = 32 with temp > 32 logs Watch; jars = 6 logs Full batch for >= and Short batch for >; bolts = 8 logs Ready for >= and Short for >; assigning inside if with const throws TypeError (\"Assignment to constant variable.\") while assigning with let updates the variable and evaluates to the assigned value. All six MDN reference links returned HTTP 200 and match the claims noted above.",
+      "wrong": "Assuming both blocks of an if and else run. Forgetting to test right on the cutoff value (such as 10 or 32 or 8). Using = instead of === inside a condition. Thinking 5 and \"5\" are equal under ===.",
+      "decision": "Before guessing what an if and else script does, test the condition first, trace the exact cutoff value, and check whether any equals sign means assignment (=) or strict comparison (===)."
+    },
+    "fieldChecks": [
+      {
+        "id": "traced-boundary",
+        "label": "I traced the exact cutoff value on paper for both > and >=."
+      },
+      {
+        "id": "checked-equals",
+        "label": "I checked that my condition used === to compare rather than = to assign."
+      }
+    ],
+    "tryThis": {
+      "title": "Trace the boundary on paper",
+      "minutes": 6,
+      "steps": [
+        "Write this short script on paper: const jars = 6 then if (jars >= 6) { console.log(\"Full batch\") } else { console.log(\"Short batch\") }.",
+        "Before checking anything, write which single line prints when jars is 6. Then write what changes if you replace >= with > on the if line.",
+        "Repeat the same trace with jars set to 5. If you are at a computer browser, you may type your own lines into the developer console to confirm; staying on paper is enough."
+      ]
+    },
+    "quiz": [
+      {
+        "kind": "choice",
+        "question": "What runs when an if and else script checks a condition that turns out to be false?",
+        "options": [
+          "Both blocks run, one after the other",
+          "Neither block runs, and the script stops with an error",
+          "Only the else block runs, and the if block is skipped",
+          "Only the if block runs, and the else block is skipped"
+        ],
+        "answer": 2,
+        "explanation": "An if and else picks one branch. When the condition is false, JavaScript skips the if block and runs only the else block."
+      },
+      {
+        "kind": "choice",
+        "question": "What does this script show in the log? const temp = 32; if (temp > 32) { console.log(\"Clear\") } else { console.log(\"Watch\") }",
+        "options": [
+          "Clear",
+          "Watch",
+          "Clear, then Watch",
+          "Nothing is logged"
+        ],
+        "answer": 1,
+        "explanation": "At the boundary, 32 > 32 is false because 32 is equal to 32, not greater than it. So the if block is skipped and the else block logs Watch."
+      },
+      {
+        "kind": "choice",
+        "question": "You want an if line to check whether a variable named day matches the number 7, without changing day. Which comparison belongs inside the parentheses?",
+        "options": [
+          "day = 7",
+          "7 = day",
+          "day > 7",
+          "day === 7"
+        ],
+        "answer": 3,
+        "explanation": "Strict equality (===) compares two values and returns true or false without changing either side. A single = assigns a value instead of comparing, and > only checks whether day is larger than 7."
+      },
+      {
+        "kind": "write_self_check",
+        "prompt": "Here is a short script. In a few sentences, say what the log shows when bolts is 8, and what changes if you change >= to > on the if line. const bolts = 8; if (bolts >= 8) { console.log(\"Ready\") } else { console.log(\"Short\") }.",
+        "keyPoints": [
+          "With bolts set to 8, the comparison 8 >= 8 is true, so only the first branch runs and the log shows Ready.",
+          "Because an if and else runs only one branch, Short is skipped when the condition is true.",
+          "Changing >= to > makes 8 > 8 false, so Ready is skipped and the log shows Short instead.",
+          "Testing right on the cutoff tells you which branch owns the exact boundary value."
+        ],
+        "hint": "Ask whether 8 is greater than or equal to 8, then ask whether 8 is strictly greater than 8.",
+        "atom": "script-choices-if-else.trace-boundary"
+      }
+    ],
+    "resources": [
+      {
+        "title": "if...else — JavaScript reference, MDN",
+        "url": "https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Statements/if...else",
+        "note": "Supports that if...else runs one statement when a condition is truthy and runs the optional else clause when the condition is falsy."
+      },
+      {
+        "title": "Making decisions in your code — conditionals, MDN",
+        "url": "https://developer.mozilla.org/en-US/docs/Learn_web_development/Core/Scripting/Conditionals",
+        "note": "Supports the overview of how conditional statements let code choose between different actions based on conditions."
+      },
+      {
+        "title": "Greater than (>) — JavaScript reference, MDN",
+        "url": "https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Operators/Greater_than",
+        "note": "Supports that > returns true when the left operand is greater than the right operand, and false otherwise (so 10 > 10 and 32 > 32 are false)."
+      },
+      {
+        "title": "Greater than or equal (>=) — JavaScript reference, MDN",
+        "url": "https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Operators/Greater_than_or_equal",
+        "note": "Supports that >= returns true when the left operand is greater than or equal to the right operand, and false otherwise (so 10 >= 10 and 8 >= 8 are true)."
+      },
+      {
+        "title": "Strict equality (===) — JavaScript reference, MDN",
+        "url": "https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Operators/Strict_equality",
+        "note": "Supports that === returns a Boolean checking whether two operands are equal and always treats operands of different types as different (such as 5 and \"5\")."
+      },
+      {
+        "title": "Assignment (=) — JavaScript reference, MDN",
+        "url": "https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Operators/Assignment",
+        "note": "Supports that single = assigns a value to a variable rather than comparing values, and that the assignment expression itself evaluates to the assigned value."
+      }
+    ]
   }
 ]

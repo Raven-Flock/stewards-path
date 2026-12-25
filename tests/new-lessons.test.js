@@ -1,4 +1,4 @@
-// node --test tests/*.test.js — no dependencies. New Short lessons (Dec 3 2026 batch) and the write_self_check practice kind.
+// node --test tests/*.test.js — no dependencies. New Short lessons (Batch 1, Dec 3 2026; Batch 2, Dec 24 2026) and the write_self_check practice kind.
 // Rules: P&A LESSON-HOOKS-LOCK §7 (labels "Got it" / "Got some" / "Need another look"; key points offered without
 // writing; nothing typed or marked is stored; practice logs only les.<id>.quiz.q<n>, source learning, no outcome).
 const test = require("node:test");
@@ -18,11 +18,23 @@ const base = JSON.parse(baseRaw);
 const added = JSON.parse(addedRaw);
 const all = Shelf.mergeLessons(base, added);
 const NOW = "2026-12-04T05:30:00.000Z";
-const NEW_IDS = ["getting-water-off-the-edge", "mulch-ring-not-volcano", "why-span-and-depth-matter", "daily-energy-budget", "honest-offer-in-and-out", "script-runs-top-to-bottom"];
+const BATCH1_IDS = ["getting-water-off-the-edge", "mulch-ring-not-volcano", "why-span-and-depth-matter", "daily-energy-budget", "honest-offer-in-and-out", "script-runs-top-to-bottom"];
+const BATCH2_IDS = ["half-rule-and-fall-line", "branch-collar-not-flush-cut", "load-path-tributary-area", "series-vs-parallel-paper", "one-more-thing-scope-change", "script-choices-if-else"];
+const NEW_IDS = BATCH1_IDS.concat(BATCH2_IDS);
+const batch1 = added.filter((l) => BATCH1_IDS.includes(l.id));
+const batch2 = added.filter((l) => BATCH2_IDS.includes(l.id));
 const TUTORS = {
   "getting-water-off-the-edge": "Trails & Civil Tutor", "mulch-ring-not-volcano": "Land, Plants & Water Tutor",
   "why-span-and-depth-matter": "Trails & Civil Tutor", "daily-energy-budget": "Solar & Batteries Tutor",
   "honest-offer-in-and-out": "Raven Flock Business Tutor", "script-runs-top-to-bottom": "Small Coding Tutor",
+  "half-rule-and-fall-line": "Trails & Civil Tutor", "branch-collar-not-flush-cut": "Land, Plants & Water Tutor",
+  "load-path-tributary-area": "Trails & Civil Tutor", "series-vs-parallel-paper": "Solar & Batteries Tutor",
+  "one-more-thing-scope-change": "Raven Flock Business Tutor", "script-choices-if-else": "Small Coding Tutor",
+};
+const TOPICS2 = {
+  "half-rule-and-fall-line": "trail.edge_drainage", "branch-collar-not-flush-cut": "plants.rootzone",
+  "load-path-tributary-area": "civil.span", "series-vs-parallel-paper": "solar.offgrid",
+  "one-more-thing-scope-change": "biz.offer", "script-choices-if-else": "code.script",
 };
 
 class FakeStorage {
@@ -51,8 +63,10 @@ test("original 9-lesson source file is untouched; the added file is pinned by RE
   assert.equal(Shelf.DATA_URL, "data/lessons/lessons.v1.source.json?v=aacc63f8");
 });
 
-test("added lessons fit the schema: 6 new kebab-case ids, existing shelves, 10-20 min, tutor in addedBy, dateAdded set", () => {
+test("added lessons fit the schema: 12 kebab-case ids (Batch 1 then Batch 2), existing shelves, 10-20 min, tutor in addedBy, dateAdded set", () => {
   assert.deepEqual(added.map((l) => l.id), NEW_IDS);
+  assert.deepEqual(added.slice(0, 6).map((l) => l.id), BATCH1_IDS);
+  assert.deepEqual(added.slice(6).map((l) => l.id), BATCH2_IDS);
   const cats = new Set(base.map((l) => l.category));
   const ids = new Set(base.map((l) => l.id));
   for (const l of added) {
@@ -61,7 +75,7 @@ test("added lessons fit the schema: 6 new kebab-case ids, existing shelves, 10-2
     assert.ok(cats.has(l.category), l.id);
     assert.ok(Number.isInteger(l.estimatedMinutes) && l.estimatedMinutes >= 10 && l.estimatedMinutes <= 20, l.id);
     assert.equal(l.addedBy, TUTORS[l.id]);
-    assert.equal(l.dateAdded, "2026-12-03");
+    assert.equal(l.dateAdded, BATCH1_IDS.includes(l.id) ? "2026-12-03" : "2026-12-24", l.id);
     assert.ok(["beginner", "intermediate"].includes(l.level));
     assert.ok(l.keyPoints.length >= 3 && l.content.includes("## What you do"));
     assert.ok(l.tryThis && l.tryThis.steps.length >= 2);
@@ -69,8 +83,10 @@ test("added lessons fit the schema: 6 new kebab-case ids, existing shelves, 10-2
     assert.ok(l.resources.length >= 1 && l.resources.every((r) => /^https:\/\//.test(r.url) && r.note));
     assert.equal(Shelf.TOPICS[l.id] != null, true, l.id);
   }
-  // one new lesson per shelf
-  assert.equal(new Set(added.map((l) => l.category)).size, 6);
+  // one lesson per shelf in each batch
+  assert.equal(new Set(batch1.map((l) => l.category)).size, 6);
+  assert.equal(new Set(batch2.map((l) => l.category)).size, 6);
+  for (const l of batch2) assert.equal(Shelf.TOPICS[l.id], TOPICS2[l.id], l.id);
 });
 
 test("practice items: 2-3 choice/true-false with a numeric answer, and one write_self_check with a prompt and 2-4 key points", () => {
@@ -86,7 +102,9 @@ test("practice items: 2-3 choice/true-false with a numeric answer, and one write
     for (const x of wsc) { assert.ok(x.q.prompt && x.q.keyPoints.length >= 2 && x.q.keyPoints.length <= 4); assert.equal(x.q.options, undefined); assert.equal(x.q.answer, undefined); }
     n += pr.length;
   }
-  assert.equal(n, 24);
+  assert.equal(n, 48);
+  assert.equal(batch1.flatMap((l) => Shelf.practiceOf(l)).length, 24);
+  assert.equal(batch2.flatMap((l) => Shelf.practiceOf(l)).length, 24);
   assert.equal(base.flatMap((l) => Shelf.practiceOf(l)).length, 17); // the original 9 render the same 17 as before
   assert.ok(!Shelf.isSelfCheck({ kind: "write_self_check", prompt: "x", keyPoints: ["one"] }));
   assert.ok(!Shelf.isSelfCheck({ kind: "write_self_check", prompt: "x", keyPoints: ["1", "2", "3", "4", "5"] }));
@@ -100,8 +118,8 @@ test("tone: no streaks, 'made with care', 'Not yet' or Scripture in the added le
   assert.ok(!/\bESV\b|Crossway|scripture/i.test(text));
 });
 
-test("mergeLessons: 15 lessons, original 9 keep their order, new ones sit in their own shelf, duplicates skipped, added file optional", () => {
-  assert.equal(all.length, 15);
+test("mergeLessons: 21 lessons, original 9 keep their order, new ones sit in their own shelf, duplicates skipped, added file optional", () => {
+  assert.equal(all.length, 21);
   assert.deepEqual(all.filter((l) => !NEW_IDS.includes(l.id)).map((l) => l.id), base.map((l) => l.id));
   const cats = all.map((l) => l.category);
   for (let i = 1; i < cats.length; i++) if (cats[i] !== cats[i - 1]) assert.ok(!cats.slice(0, i - 1).includes(cats[i]), "shelf split: " + cats[i]);
@@ -110,13 +128,13 @@ test("mergeLessons: 15 lessons, original 9 keep their order, new ones sit in the
   assert.equal(Shelf.mergeLessons(base, [base[0]]).length, 9);
 });
 
-test("shelf shows all 15; the 9 seeded show 'Completed earlier', the 6 new show no mark", () => {
+test("shelf shows all 21; the 9 seeded show 'Completed earlier', the 12 added show no mark", () => {
   const s = seeded();
   const html = Shelf.shelfHtml(all, v2(s));
-  assert.equal(html.split('<button type="button" class="sp-row"').length - 1, 15);
+  assert.equal(html.split('<button type="button" class="sp-row"').length - 1, 21);
   assert.equal((html.match(/class="sp-mark"/g) || []).length, 9);
   for (const l of added) {
-    const row = html.split('<button type="button" class="sp-row"').find((r) => r.includes(">" + l.title.replace(/&/g, "&amp;").replace(/'/g, "&#39;") + "<"));
+    const row = html.split('<button type="button" class="sp-row"').find((r) => r.includes(">" + l.title.replace(/&/g, "&amp;").replace(/'/g, "&#39;").replace(/"/g, "&quot;") + "<"));
     assert.ok(row, l.id);
     assert.ok(!row.includes("sp-mark") && !row.includes("Completed earlier"), l.id);
   }
@@ -135,7 +153,7 @@ test("new lessons are never seeded as complete and show as not completed", () =>
   for (const l of added) assert.ok(!rows.some((r) => r.lesson === l.id), l.id);
 });
 
-test("every one of the 15 lessons opens; new ones offer 'Mark as done'; write_self_check renders box, Show key points, three marks and plain copy", () => {
+test("every one of the 21 lessons opens; added ones offer 'Mark as done'; write_self_check renders box, Show key points, three marks and plain copy", () => {
   const s = seeded();
   for (const l of all) {
     const html = Shelf.lessonHtml(l, v2(s));
@@ -231,9 +249,9 @@ test("Labs v1 and events.v1 stay byte-identical across every new-lesson action (
   for (const id of NEW_IDS) assert.equal(v2(s).lessons[id].source, "lesson");
 });
 
-test("choice answers in the 6 new lessons do not all share one option index", () => {
+test("choice answers in the added lessons do not all share one option index", () => {
   const idx = added.flatMap((l) => l.quiz.filter((q) => q.kind === "choice").map((q) => q.answer));
-  assert.equal(idx.length, 12);
+  assert.equal(idx.length, 25);
   const uniq = new Set(idx);
   assert.ok(uniq.size >= 3, "spread across at least 3 positions, got " + [...uniq]);
   assert.ok(![0, 1, 2, 3].some((i) => idx.every((x) => x === i)));
@@ -258,4 +276,68 @@ test("practice events keep hook quiz.q<n> and log atom: item.atom ?? lessonId.q<
   assert.equal(b.atom, choice.id + ".q0");
   assert.equal("outcome" in a, false);
   assert.equal("outcome" in b, false);
+});
+
+test("Batch 2: one lesson per shelf sits right after that shelf's Batch 1 lesson; Batch 1 lessons stay intact", () => {
+  assert.equal(batch2.length, 6);
+  for (const l of batch2) {
+    const shelf = all.filter((x) => x.category === l.category).map((x) => x.id);
+    assert.equal(shelf[shelf.length - 1], l.id, l.id);
+    assert.ok(BATCH1_IDS.includes(shelf[shelf.length - 2]), l.id + " follows Batch 1: " + shelf.join(","));
+  }
+  const biz = all.filter((x) => x.category === "Business for Raven Flock").map((x) => x.id);
+  assert.deepEqual(biz.slice(-2), ["honest-offer-in-and-out", "one-more-thing-scope-change"]);
+  // Batch 1 content pins: ids, dates, and the frozen Trails atom
+  assert.deepEqual(batch1.map((l) => l.dateAdded), Array(6).fill("2026-12-03"));
+  const trails = batch1.find((l) => l.id === "getting-water-off-the-edge");
+  assert.equal(trails.quiz.find((q) => q.kind === "write_self_check").atom, "getting-water-off-the-edge.say-inslope-dip-outlet");
+});
+
+test("Batch 2 practice: choice answers spread 4/3/3/3, true/false is 2 True and 3 False, self-check atoms unchanged", () => {
+  const choice = batch2.flatMap((l) => l.quiz.filter((q) => q.kind === "choice").map((q) => q.answer));
+  assert.equal(choice.length, 13);
+  assert.deepEqual([0, 1, 2, 3].map((i) => choice.filter((x) => x === i).length), [4, 3, 3, 3]);
+  const tf = batch2.flatMap((l) => l.quiz.filter((q) => q.kind === "truefalse"));
+  assert.equal(tf.length, 5);
+  assert.equal(tf.filter((q) => q.answer === 0).length, 2);
+  assert.equal(tf.filter((q) => q.answer === 1).length, 3);
+  for (const q of tf) assert.deepEqual(q.options, ["True", "False"]);
+  const atoms = batch2.map((l) => l.quiz.find((q) => q.kind === "write_self_check").atom).sort();
+  assert.deepEqual(atoms, [
+    "branch-collar-not-flush-cut.say-collar", "half-rule-and-fall-line.say-half-rule", "load-path-tributary-area.say-path-and-share",
+    "one-more-thing-scope-change.write-calm-reply", "script-choices-if-else.trace-boundary", "series-vs-parallel-paper.say-battery-pair",
+  ]);
+  const text = JSON.stringify(batch2);
+  assert.ok(!/\bSean\b/.test(batch2.map((l) => l.content + " " + JSON.stringify(l.quiz) + " " + l.keyPoints.join(" ")).join(" ")));
+  assert.ok(batch2.find((l) => l.id === "one-more-thing-scope-change").content.includes("the owner's own OK"));
+  assert.ok(batch2.find((l) => l.id === "one-more-thing-scope-change").content.includes("$200 flat"));
+  assert.ok(!/first option|second option|third option|fourth option/i.test(text));
+});
+
+test("Batch 2 write_self_check stores no text and no mark", () => {
+  const l = batch2.find((x) => x.id === "one-more-thing-scope-change");
+  const n = l.quiz.findIndex((q) => q.kind === "write_self_check");
+  const name = "pq-" + l.id + "-" + n;
+  const s = seeded();
+  const before = { v1: s.getItem(V1), ev: s.getItem(EVENTS), v2: s.getItem(V2) };
+  const dom = fakeDom(name);
+  dom.els[name + "-text"].value = "SECRET-BATCH2-REPLY";
+  const g = globalThis; const saved = { document: g.document, localStorage: g.localStorage };
+  g.document = dom.document; g.localStorage = s;
+  try {
+    Shelf._setData(all);
+    Shelf.reveal(l.id, n);
+    assert.equal(dom.els[name + "-kp"].hidden, false);
+    assert.equal(s.writes.length, 0);
+    Shelf.selfMark(l.id, n, "got");
+  } finally { g.document = saved.document; g.localStorage = saved.localStorage; }
+  const raw = s.getItem(V2);
+  for (const bad of ["SECRET-BATCH2-REPLY", "Got it", '"got"', "mark"]) assert.ok(!raw.includes(bad), bad);
+  const evs = v2(s).events.filter((e) => e.track === "lesson" && e.lesson === l.id);
+  assert.equal(evs.length, 1);
+  assert.equal(evs[0].atom, "one-more-thing-scope-change.write-calm-reply");
+  assert.equal("outcome" in evs[0], false);
+  assert.equal(s.getItem(V1), before.v1);
+  assert.equal(s.getItem(EVENTS), before.ev);
+  assert.equal(v2(s).lessons[l.id], undefined);
 });
